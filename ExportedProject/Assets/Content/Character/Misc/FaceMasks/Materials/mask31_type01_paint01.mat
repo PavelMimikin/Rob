@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: mask31_type01_paint01
+  m_Shader: {fileID: 4800000, guid: f49d4b8e94dcc0f408dc0d6bd0ff647f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 97fecb7a0fa65bd4eae5caf1dbec8da8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 81aed6a007d946245b701bc985989dc2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: d68ba28d71d8e1948953b4b6975f416f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WaterNoiseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AlphaClipping: 0
+      _Cutoff: 0.5
+      _DitherAlpha: 0.35876048
+      _GlitterAddCorrection: 0.2
+      _GlitterFreq: 0.2
+      _GlitterIntensity: 0
+      _GlitterMultCorrection: 0.2
+      _GlitterPower: 0
+      _HeightLimitEvaluate: 0
+      _IsCharacterDithering: 0
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _WaterAmount: 0
+      _WaterBaseHeight: 1.8
+      _WaterDarkening: 0.2
+      _WaterGradientMultiplier: 1
+      _WaterGradientPower: 1
+      _WaterNoiseMaxLevel: 1
+      _WaterNoiseMidPointLevel: 0.5
+      _WaterNoiseMinLevel: 0
+    m_Colors:
+      _HeightLimitNormalWS: {r: 0, g: 0, b: 0, a: 0}
+      _HeightLimitPositionWS: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

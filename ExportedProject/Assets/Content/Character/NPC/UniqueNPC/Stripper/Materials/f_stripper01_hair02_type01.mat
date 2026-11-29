@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: f_stripper01_hair02_type01
+  m_Shader: {fileID: 4800000, guid: 0232e69dd94d8834cb7d9834ad85bb12, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 43b0348c17d3f1e408621da4e69550f3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 042731c635544314b89037523d42f4db, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FlowMap:
+        m_Texture: {fileID: 2800000, guid: f543bfff516599642ad2a8ba9e8fb25a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 7daa14711fcec6442a44ea10d43d85f1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SpecularShiftMap:
+        m_Texture: {fileID: 2800000, guid: 17c61e7e6d1741a4e908245932983cde, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AdditionalLightSpecularBoost: 1
+      _AnisotropicBrightness: 0.5
+      _AnisotropicPrimaryShift: 0
+      _AnisotropicPrimarySmoothnessMultiply: 0.907
+      _AnisotropicSecondaryShift: 0
+      _AnisotropicSecondarySmoothnessMultiply: 0.396
+      _BaldDebugView: 0
+      _BaldViewFactor: 0.07
+      _BaldViewMax: 2
+      _BaldViewMin: -1
+      _BaseMapAsSecondMask: 0
+      _Cutoff: 1
+      _CutoffShadow: 1
+      _DirectLightPowerInShadows: 0.242
+      _DitherAlpha: 1
+      _EdgeFresnelIntensity: 0
+      _EdgeFresnelPower: 2.61
+      _FinalColorMultiplier: 1
+      _HairAlpha: 1
+      _HairPaintOption: 1
+      _HeightLimitEvaluate: 0
+      _IgnoreVertexColorBSmoothness: 0
+      _IsCharacterDithering: 1
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightWrap: 0.185
+      _MelaninAddsToAlpha: 0
+      _MelaninGradientByUV: 1
+      _MelaninLoss: 1
+      _MelaninProgressByStep: 0
+      _MelaninStep: 0
+      _ReflectionProbeFresnel: 1
+      _ReflectionProbeIntensity: 1
+      _RimLightIntensity: 1
+      _RimLightPower: 11
+      _RimLightScale: 37.78
+      _SpecularShiftFactor: 0.13
+      _SpecularShiftMapTile: 1
+      _UseEdgeFresnel: 0
+      _UseFlowMap: 1
+      _UseZInFlowMap: 1
+    m_Colors:
+      _HairColorA: {r: 0.3, g: 0.3, b: 0.3, a: 0.29411766}
+      _HairColorB: {r: 0.25690982, g: 0.29803923, b: 0.2949926, a: 0.29411766}
+      _HairColorG: {r: 0.29700002, g: 0.18203229, b: 0.13412906, a: 1}
+      _HairColorR: {r: 0.06799573, g: 0.073658, b: 0.0754717, a: 1}
+      _HairSecondColorA: {r: 0.29803923, g: 0.24469021, b: 0.24539217, a: 0}
+      _HairSecondColorB: {r: 0.0893617, g: 0.1510638, b: 0.3, a: 0}
+      _HairSecondColorG: {r: 0, g: 0, b: 0, a: 1}
+      _HairSecondColorR: {r: 0, g: 0, b: 0, a: 1}
+      _HeightLimitNormalWS: {r: 0, g: 0, b: 0, a: 0}
+      _HeightLimitPositionWS: {r: 0, g: 0, b: 0, a: 0}
+      _ScatterColor: {r: 0.9919999, g: 0.808, b: 0.518, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

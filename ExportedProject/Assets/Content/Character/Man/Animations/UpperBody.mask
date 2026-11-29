@@ -1,0 +1,195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UpperBody
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path:
+    m_Weight: 1
+  - m_Path: mainRigBody
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/M_neck_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/M_neck_jnt/M_head_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/M_neck_jnt/M_head_1_jnt/M_head_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/M_neck_jnt/M_head_1_jnt/L_head01_eye_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/M_neck_jnt/M_head_1_jnt/R_head01_eye_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/M_neck_jnt/M_head_1_jnt/L_head02_eye_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/M_neck_jnt/M_head_1_jnt/R_head02_eye_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_index_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_index_1_jnt/L_index_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_index_1_jnt/L_index_2_jnt/L_index_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_middle_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_middle_1_jnt/L_middle_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_middle_1_jnt/L_middle_2_jnt/L_middle_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_ring_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_ring_1_jnt/L_ring_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_ring_1_jnt/L_ring_2_jnt/L_ring_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_pinky_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_pinky_1_jnt/L_pinky_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_pinky_1_jnt/L_pinky_2_jnt/L_pinky_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_thumb_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_thumb_1_jnt/L_thumb_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_arm_3_jnt/L_thumb_1_jnt/L_thumb_2_jnt/L_thumb_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/L_arm_0_jnt/L_arm_1_jnt/L_arm_2_jnt/L_armTwist_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_index_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_index_1_jnt/R_index_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_index_1_jnt/R_index_2_jnt/R_index_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_middle_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_middle_1_jnt/R_middle_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_middle_1_jnt/R_middle_2_jnt/R_middle_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_ring_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_ring_1_jnt/R_ring_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_ring_1_jnt/R_ring_2_jnt/R_ring_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_pinky_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_pinky_1_jnt/R_pinky_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_pinky_1_jnt/R_pinky_2_jnt/R_pinky_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_thumb_1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_thumb_1_jnt/R_thumb_2_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/R_thumb_1_jnt/R_thumb_2_jnt/R_thumb_3_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/Weapone1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_arm_3_jnt/Weapone1_jnt/Magazine1_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/M_spine_3_jnt/R_arm_0_jnt/R_arm_1_jnt/R_arm_2_jnt/R_armTwist_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/M_spine_2_jnt/bag_jnt
+    m_Weight: 1
+  - m_Path: mainRigBody/M_spine_1_jnt/L_leg_1_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/L_leg_1_jnt/L_leg_2_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/L_leg_1_jnt/L_leg_2_jnt/L_leg_3_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/L_leg_1_jnt/L_leg_2_jnt/L_leg_3_jnt/L_foot_1_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/L_leg_1_jnt/L_leg_2_jnt/L_leg_3_jnt/L_foot_1_jnt/L_foot_2_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/R_leg_1_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/R_leg_1_jnt/R_leg_2_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/R_leg_1_jnt/R_leg_2_jnt/R_leg_3_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/R_leg_1_jnt/R_leg_2_jnt/R_leg_3_jnt/R_foot_1_jnt
+    m_Weight: 0
+  - m_Path: mainRigBody/M_spine_1_jnt/R_leg_1_jnt/R_leg_2_jnt/R_leg_3_jnt/R_foot_1_jnt/R_foot_2_jnt
+    m_Weight: 0
+  - m_Path: m_geo
+    m_Weight: 0
+  - m_Path: m_geo/m_bodies_grp
+    m_Weight: 0
+  - m_Path: m_geo/m_bodies_grp/m_body01
+    m_Weight: 0
+  - m_Path: m_geo/m_bodies_grp/m_body02
+    m_Weight: 0
+  - m_Path: m_geo/m_bodies_grp/m_body03
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head01_grp
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head01_grp/m_head01
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head01_grp/m_head01_beard01
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head01_grp/m_head01_eyebrow01
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head02_grp
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head02_grp/m_head02
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head02_grp/m_head02_beard01
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head02_grp/m_head02_eyebrow02
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head03_grp
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head03_grp/m_head03
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head03_grp/m_head03_beard01
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head03_grp/m_head03_eyebrow03
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head04_grp
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head04_grp/m_head04
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head04_grp/m_head04_beard01
+    m_Weight: 0
+  - m_Path: m_geo/m_heads_grp/m_head04_grp/m_head04_eyebrow04
+    m_Weight: 0
+  - m_Path: m_geo/m_hairs_grp
+    m_Weight: 0
+  - m_Path: m_geo/m_hairs_grp/m_hair01
+    m_Weight: 0
+  - m_Path: m_geo/m_bags
+    m_Weight: 0
+  - m_Path: m_geo/m_bags/m_bag01
+    m_Weight: 0
+  - m_Path: m_geo/m_bags/m_strap02
+    m_Weight: 0

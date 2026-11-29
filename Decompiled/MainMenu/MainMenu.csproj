@@ -1,0 +1,73 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>MainMenu</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Global">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Global.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Content">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Content.dll</HintPath>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Inputs">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Inputs.dll</HintPath>
+    </Reference>
+    <Reference Include="Network">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Network.dll</HintPath>
+    </Reference>
+    <Reference Include="UI">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Models">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Models.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="UiState">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\UiState.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="Kefir.Framework.Http">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.API.WwiseTypes">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\AK.Wwise.Unity.API.WwiseTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Localization">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.Localization.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Tools.InspectorAttributes">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Tools.InspectorAttributes.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

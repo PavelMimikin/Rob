@@ -1,0 +1,74 @@
+using System;
+using Content.ContentWrappers;
+using Core;
+using Framework.Core.Identified;
+using Game.Battle.Entities.Car;
+using Game.Global.SkinCenter.ViewDescriptions.Base;
+using Game.Global.UI.SkinCenter;
+using Models.References.Car;
+using Models.References.Character.Customizer;
+using Models.References.Inventory;
+using UnityEngine;
+using UnityEngine.AddressableAssets;
+using UnityEngine.Localization;
+
+namespace Game.Global.SkinCenter.ViewDescriptions;
+
+[Serializable]
+public class CarSkinViewDescription : ISerializationCallbackReceiver, ISkinCenterCellViewDescription, IIdentified, ILoadedContentScope
+{
+	[SerializeField]
+	private AssetReferenceT<GameObject> _decorativeVehicleView;
+
+	[SerializeField]
+	private AssetReferenceSprite _icon;
+
+	[field: SerializeField]
+	public IdentifiedProperty<CarDescription> Identified { get; private set; }
+
+	public string Id => null;
+
+	public bool Empty => false;
+
+	[field: SerializeField]
+	public RarityItem Rare { get; private set; }
+
+	[field: SerializeField]
+	public LocalizedString CarName { get; private set; }
+
+	[field: SerializeField]
+	public LocalizedString Name { get; private set; }
+
+	[field: SerializeField]
+	public LocalizedString Description { get; private set; }
+
+	[field: SerializeField]
+	public SkinCenterVehicleCameraType CameraType { get; private set; }
+
+	[field: SerializeField]
+	public Sprite KeysSprite { get; private set; }
+
+	public LoadedComponentContent<SkinCenterDecorativeCarView> DecorativeVehicleView { get; private set; }
+
+	public NotInstantiateLoadedContent<Sprite> Sprite { get; private set; }
+
+	public ILoadedContent[] Content { get; private set; }
+
+	public LoadedContent<Sprite> GetIconBySexData(CharacterSexDescription sexData)
+	{
+		return null;
+	}
+
+	public bool CanInteractWithSkin()
+	{
+		return false;
+	}
+
+	public void OnBeforeSerialize()
+	{
+	}
+
+	public void OnAfterDeserialize()
+	{
+	}
+}

@@ -1,0 +1,13 @@
+namespace Epic.OnlineServices.Auth;
+
+internal static class OnLogoutCallbackInternalImplementation
+{
+	private static OnLogoutCallbackInternal s_Delegate;
+
+	public static OnLogoutCallbackInternal Delegate => null;
+
+	[MonoPInvokeCallback(typeof(OnLogoutCallbackInternal))]
+	public static void EntryPoint(ref LogoutCallbackInfoInternal data)
+	{
+	}
+}

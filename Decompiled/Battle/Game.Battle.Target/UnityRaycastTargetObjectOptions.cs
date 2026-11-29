@@ -1,0 +1,25 @@
+using System;
+using Game.Targets;
+using UnityEngine;
+using UnityEngine.Localization;
+
+namespace Game.Battle.Target;
+
+[Serializable]
+public class UnityRaycastTargetObjectOptions : UnityTargetObjectOptions
+{
+	public UnityRaycastTargetObjectOptions(int entityId, LocalizedString targetName, Transform interactPosition, OptionsType byEntity, RaycastTargetOptions raycastTargetOptions, Collider[] colliders, float distance)
+		: base(0, null, null, OptionsType.ByDistance, default, null, 0f)
+	{
+	}
+
+	public override ITargetObject Build(int entityId, TargetHintObject targetHintObject)
+	{
+		return null;
+	}
+
+	public override ITargetObject Build(TargetHintObject targetHintObject)
+	{
+		return null;
+	}
+}

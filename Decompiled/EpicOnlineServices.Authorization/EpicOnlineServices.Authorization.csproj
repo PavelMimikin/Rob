@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>EpicOnlineServices.Authorization</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="EpicOnlineServices.SDK">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\EpicOnlineServices.SDK.dll</HintPath>
+    </Reference>
+    <Reference Include="Steam">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Steam.dll</HintPath>
+    </Reference>
+    <Reference Include="EpicOnlineServices.Utils.Runtime">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\EpicOnlineServices.Utils.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

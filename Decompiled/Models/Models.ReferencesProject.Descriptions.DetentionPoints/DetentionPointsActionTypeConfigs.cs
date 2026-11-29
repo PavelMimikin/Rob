@@ -1,0 +1,13 @@
+using Models.References.DetentionPoints;
+
+namespace Models.ReferencesProject.Descriptions.DetentionPoints;
+
+public static class DetentionPointsActionTypeConfigs
+{
+	public static DetentionPointsActionTypeConfig Default { get; }
+
+	private static DetentionPointsActionTypeConfig New(DetentionPointsActionTypeDescription knockdownCopWithArrestingState, DetentionPointsActionTypeDescription knockdownRobberWithSurrenderState, DetentionPointsActionTypeDescription knockdownRobber, DetentionPointsActionTypeDescription knockdownCitizenByCop, DetentionPointsActionTypeDescription knockdownCitizenByCitizen, DetentionPointsActionTypeDescription knockdownCopByCop, DetentionPointsActionTypeDescription knockdownCopByCitizen, DetentionPointsActionTypeDescription breakCollider, DetentionPointsActionTypeDescription blockEntitiesWithVehicleFunc)
+	{
+		return null;
+	}
+}

@@ -1,0 +1,8 @@
+public enum AkMotionInputProfile
+{
+	AkMotionInputProfile_GenericRumble,
+	AkMotionInputProfile_GenericLoResHaptics,
+	AkMotionInputProfile_GenericHiResHaptics,
+	AkMotionInputProfile_MetaQuestHaptics,
+	AkMotionInputProfile_Last
+}

@@ -1,0 +1,59 @@
+namespace UnityEngine.Rendering;
+
+public class SphericalHarmonicsL2Utils
+{
+	public static void GetL1(SphericalHarmonicsL2 sh, out Vector3 L1_R, out Vector3 L1_G, out Vector3 L1_B)
+	{
+		//IL_0001: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0008: Unknown result type (might be due to invalid IL or missing references)
+		//IL_000f: Unknown result type (might be due to invalid IL or missing references)
+		L1_R = default;
+		L1_G = default;
+		L1_B = default;
+	}
+
+	public static void GetL2(SphericalHarmonicsL2 sh, out Vector3 L2_0, out Vector3 L2_1, out Vector3 L2_2, out Vector3 L2_3, out Vector3 L2_4)
+	{
+		//IL_0001: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0008: Unknown result type (might be due to invalid IL or missing references)
+		//IL_000f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0017: Unknown result type (might be due to invalid IL or missing references)
+		//IL_001f: Unknown result type (might be due to invalid IL or missing references)
+		L2_0 = default;
+		L2_1 = default;
+		L2_2 = default;
+		L2_3 = default;
+		L2_4 = default;
+	}
+
+	public static void SetL0(ref SphericalHarmonicsL2 sh, Vector3 L0)
+	{
+	}
+
+	public static void SetL1R(ref SphericalHarmonicsL2 sh, Vector3 L1_R)
+	{
+	}
+
+	public static void SetL1G(ref SphericalHarmonicsL2 sh, Vector3 L1_G)
+	{
+	}
+
+	public static void SetL1B(ref SphericalHarmonicsL2 sh, Vector3 L1_B)
+	{
+	}
+
+	public static void SetL1(ref SphericalHarmonicsL2 sh, Vector3 L1_R, Vector3 L1_G, Vector3 L1_B)
+	{
+	}
+
+	public static void SetCoefficient(ref SphericalHarmonicsL2 sh, int index, Vector3 coefficient)
+	{
+	}
+
+	public static Vector3 GetCoefficient(SphericalHarmonicsL2 sh, int index)
+	{
+		//IL_0002: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0008: Unknown result type (might be due to invalid IL or missing references)
+		return default;
+	}
+}

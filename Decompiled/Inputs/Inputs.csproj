@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Inputs</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+  </ItemGroup>
+</Project>

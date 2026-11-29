@@ -1,0 +1,10 @@
+using System.Net;
+using Framework.Async.Awaiter;
+using Framework.Core.Either;
+
+namespace Framework.Http.Ping;
+
+public interface IPing
+{
+	IAwaiter<IEither<PingError, long>> GetPing(IPAddress ipAddress);
+}

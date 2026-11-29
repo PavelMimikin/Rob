@@ -1,0 +1,38 @@
+using Game.Global.Inventory;
+using Models.References.Inventory;
+using UnityEngine;
+using UnityEngine.Localization;
+
+namespace Game.Battle.Inventory;
+
+[CreateAssetMenu(fileName = "WeaponItemTypeViewDescription", menuName = "ScriptableObjects/ViewDescription/WeaponItemTypeDescription")]
+public class WeaponItemTypeViewDescription : InventoryItemTypeViewDescription
+{
+	private enum WeaponType
+	{
+		AssaultRifle,
+		Handgun,
+		Shotgun,
+		Smg
+	}
+
+	[SerializeField]
+	private WeaponType weaponType;
+
+	[field: SerializeField]
+	public LocalizedString Damage { get; private set; }
+
+	[field: SerializeField]
+	public LocalizedString DamageValue { get; private set; }
+
+	[field: SerializeField]
+	public LocalizedString FireRate { get; private set; }
+
+	[field: SerializeField]
+	public LocalizedString Magazine { get; private set; }
+
+	[field: SerializeField]
+	public string AmmoSymbol { get; private set; }
+
+	public override InventoryItemType Type => InventoryItemType.Ammo;
+}

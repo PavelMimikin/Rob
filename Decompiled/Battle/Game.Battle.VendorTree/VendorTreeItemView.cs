@@ -1,0 +1,69 @@
+using Game.Battle.Inventory;
+using Game.Global.UI;
+using UI;
+using UnityEngine;
+using UnityEngine.Localization.Components;
+using Utils.UiState;
+
+namespace Game.Battle.VendorTree;
+
+public class VendorTreeItemView : MonoBehaviour
+{
+	public enum UnlockState
+	{
+		Locked,
+		Available,
+		Passed,
+		BlockedByImprisonmentYears
+	}
+
+	public enum TierState
+	{
+		HasTier,
+		Empty
+	}
+
+	public enum ItemType
+	{
+		Default,
+		Weapon,
+		Handgun
+	}
+
+	private RectTransform _rectTransform;
+
+	[field: SerializeField]
+	public CompositeButtonView Button { get; private set; }
+
+	[field: SerializeField]
+	public InventoryIconView Icon { get; private set; }
+
+	[field: SerializeField]
+	public InventorySlotGlowView Selection { get; private set; }
+
+	[field: SerializeField]
+	public EnumStateElement<UnlockState> IconState { get; private set; }
+
+	[field: SerializeField]
+	public EnumStateElement<ItemType> TypeState { get; private set; }
+
+	[field: SerializeField]
+	public EnumStateElement<TierState> TierStateElement { get; private set; }
+
+	[field: SerializeField]
+	public RectTransform TopPort { get; private set; }
+
+	[field: SerializeField]
+	public RectTransform BottomPort { get; private set; }
+
+	[field: SerializeField]
+	public LocalizeStringEvent Tier { get; private set; }
+
+	[field: SerializeField]
+	public NewContentIndicatorView NewIndicator { get; private set; }
+
+	[field: SerializeField]
+	public float TooltipMarginScale { get; private set; }
+
+	public RectTransform RectTransform => null;
+}

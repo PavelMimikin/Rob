@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Grass</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="InstancedRenderer">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\InstancedRenderer.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="Content">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Content.dll</HintPath>
+    </Reference>
+    <Reference Include="Geometry">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Geometry.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Models">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Models.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.Collections.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

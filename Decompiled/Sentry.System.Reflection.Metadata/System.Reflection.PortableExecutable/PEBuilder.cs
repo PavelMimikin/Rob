@@ -1,0 +1,328 @@
+using System.Collections;
+using System.Collections.Generic;
+using System.Collections.Immutable;
+using System.Diagnostics;
+using System.Reflection.Metadata;
+using System.Runtime.CompilerServices;
+
+namespace System.Reflection.PortableExecutable;
+
+internal abstract class PEBuilder
+{
+	protected readonly struct Section(string name, SectionCharacteristics characteristics)
+	{
+		public readonly string Name = null;
+
+		public readonly SectionCharacteristics Characteristics = SectionCharacteristics.TypeReg;
+	}
+
+	private readonly struct SerializedSection(BlobBuilder builder, string name, SectionCharacteristics characteristics, int relativeVirtualAddress, int sizeOfRawData, int pointerToRawData)
+	{
+		public readonly BlobBuilder Builder = null;
+
+		public readonly string Name = null;
+
+		public readonly SectionCharacteristics Characteristics = SectionCharacteristics.TypeReg;
+
+		public readonly int RelativeVirtualAddress = 0;
+
+		public readonly int SizeOfRawData = 0;
+
+		public readonly int PointerToRawData = 0;
+
+		public int VirtualSize => 0;
+	}
+
+	[CompilerGenerated]
+	private sealed class _003CGetContentToSign_003Ed__29 : IEnumerable<Blob>, IEnumerable, IEnumerator<Blob>, IEnumerator, IDisposable
+	{
+		private int _003C_003E1__state;
+
+		private Blob _003C_003E2__current;
+
+		private int _003C_003El__initialThreadId;
+
+		private int peHeadersSize;
+
+		public int _003C_003E3__peHeadersSize;
+
+		private int peHeaderAlignment;
+
+		public int _003C_003E3__peHeaderAlignment;
+
+		private BlobBuilder peImage;
+
+		public BlobBuilder _003C_003E3__peImage;
+
+		private Blob strongNameSignatureFixup;
+
+		public Blob _003C_003E3__strongNameSignatureFixup;
+
+		private int _003CremainingHeaderToSign_003E5__2;
+
+		private int _003CremainingHeader_003E5__3;
+
+		private BlobBuilder.Blobs _003C_003E7__wrap3;
+
+		private Blob _003Cblob_003E5__5;
+
+		private int _003CblobStart_003E5__6;
+
+		private int _003CblobLength_003E5__7;
+
+		private int _003Clength_003E5__8;
+
+		Blob IEnumerator<Blob>.Current
+		{
+			[DebuggerHidden]
+			get
+			{
+				return default;
+			}
+		}
+
+		object IEnumerator.Current
+		{
+			[DebuggerHidden]
+			get
+			{
+				return null;
+			}
+		}
+
+		[DebuggerHidden]
+		public _003CGetContentToSign_003Ed__29(int _003C_003E1__state)
+		{
+		}
+
+		[DebuggerHidden]
+		void IDisposable.Dispose()
+		{
+		}
+
+		private bool MoveNext()
+		{
+			return false;
+		}
+
+		bool IEnumerator.MoveNext()
+		{
+			//ILSpy generated this explicit interface implementation from .override directive in MoveNext
+			return this.MoveNext();
+		}
+
+		private void _003C_003Em__Finally1()
+		{
+		}
+
+		[DebuggerHidden]
+		void IEnumerator.Reset()
+		{
+		}
+
+		[DebuggerHidden]
+		IEnumerator<Blob> IEnumerable<Blob>.GetEnumerator()
+		{
+			return null;
+		}
+
+		[DebuggerHidden]
+		IEnumerator IEnumerable.GetEnumerator()
+		{
+			return null;
+		}
+	}
+
+	[CompilerGenerated]
+	private sealed class _003CGetContentToChecksum_003Ed__32 : IEnumerable<Blob>, IEnumerable, IEnumerator<Blob>, IEnumerator, IDisposable
+	{
+		private int _003C_003E1__state;
+
+		private Blob _003C_003E2__current;
+
+		private int _003C_003El__initialThreadId;
+
+		private BlobBuilder peImage;
+
+		public BlobBuilder _003C_003E3__peImage;
+
+		private Blob checksumFixup;
+
+		public Blob _003C_003E3__checksumFixup;
+
+		private BlobBuilder.Blobs _003C_003E7__wrap1;
+
+		private Blob _003Cblob_003E5__3;
+
+		Blob IEnumerator<Blob>.Current
+		{
+			[DebuggerHidden]
+			get
+			{
+				return default;
+			}
+		}
+
+		object IEnumerator.Current
+		{
+			[DebuggerHidden]
+			get
+			{
+				return null;
+			}
+		}
+
+		[DebuggerHidden]
+		public _003CGetContentToChecksum_003Ed__32(int _003C_003E1__state)
+		{
+		}
+
+		[DebuggerHidden]
+		void IDisposable.Dispose()
+		{
+		}
+
+		private bool MoveNext()
+		{
+			return false;
+		}
+
+		bool IEnumerator.MoveNext()
+		{
+			//ILSpy generated this explicit interface implementation from .override directive in MoveNext
+			return this.MoveNext();
+		}
+
+		private void _003C_003Em__Finally1()
+		{
+		}
+
+		[DebuggerHidden]
+		void IEnumerator.Reset()
+		{
+		}
+
+		[DebuggerHidden]
+		IEnumerator<Blob> IEnumerable<Blob>.GetEnumerator()
+		{
+			return null;
+		}
+
+		[DebuggerHidden]
+		IEnumerator IEnumerable.GetEnumerator()
+		{
+			return null;
+		}
+	}
+
+	private readonly Lazy<ImmutableArray<Section>> _lazySections;
+
+	private Blob _lazyChecksum;
+
+	private static readonly byte[] s_dosHeader;
+
+	internal static int DosHeaderSize;
+
+	public PEHeaderBuilder Header { get; }
+
+	public Func<IEnumerable<Blob>, BlobContentId> IdProvider { get; }
+
+	public bool IsDeterministic { get; }
+
+	protected PEBuilder(PEHeaderBuilder header, Func<IEnumerable<Blob>, BlobContentId>? deterministicIdProvider)
+	{
+	}
+
+	protected ImmutableArray<Section> GetSections()
+	{
+		return default;
+	}
+
+	protected abstract ImmutableArray<Section> CreateSections();
+
+	protected abstract BlobBuilder SerializeSection(string name, SectionLocation location);
+
+	protected internal abstract PEDirectoriesBuilder GetDirectories();
+
+	public BlobContentId Serialize(BlobBuilder builder)
+	{
+		return default;
+	}
+
+	private ImmutableArray<SerializedSection> SerializeSections()
+	{
+		return default;
+	}
+
+	private void WritePESignature(BlobBuilder builder)
+	{
+	}
+
+	private void WriteCoffHeader(BlobBuilder builder, ImmutableArray<SerializedSection> sections, out Blob stampFixup)
+	{
+		stampFixup = default;
+	}
+
+	private void WritePEHeader(BlobBuilder builder, PEDirectoriesBuilder directories, ImmutableArray<SerializedSection> sections)
+	{
+	}
+
+	private void WriteSectionHeaders(BlobBuilder builder, ImmutableArray<SerializedSection> serializedSections)
+	{
+	}
+
+	private static void WriteSectionHeader(BlobBuilder builder, SerializedSection serializedSection)
+	{
+	}
+
+	private static int IndexOfSection(ImmutableArray<SerializedSection> sections, SectionCharacteristics characteristics)
+	{
+		return 0;
+	}
+
+	private static int SumRawDataSizes(ImmutableArray<SerializedSection> sections, SectionCharacteristics characteristics)
+	{
+		return 0;
+	}
+
+	[IteratorStateMachine(typeof(_003CGetContentToSign_003Ed__29))]
+	internal static IEnumerable<Blob> GetContentToSign(BlobBuilder peImage, int peHeadersSize, int peHeaderAlignment, Blob strongNameSignatureFixup)
+	{
+		return null;
+	}
+
+	internal static Blob GetPrefixBlob(Blob container, Blob blob)
+	{
+		return default;
+	}
+
+	internal static Blob GetSuffixBlob(Blob container, Blob blob)
+	{
+		return default;
+	}
+
+	[IteratorStateMachine(typeof(_003CGetContentToChecksum_003Ed__32))]
+	internal static IEnumerable<Blob> GetContentToChecksum(BlobBuilder peImage, Blob checksumFixup)
+	{
+		return null;
+	}
+
+	internal void Sign(BlobBuilder peImage, Blob strongNameSignatureFixup, Func<IEnumerable<Blob>, byte[]> signatureProvider)
+	{
+	}
+
+	internal static uint CalculateChecksum(BlobBuilder peImage, Blob checksumFixup)
+	{
+		return 0u;
+	}
+
+	private static uint CalculateChecksum(IEnumerable<Blob> blobs)
+	{
+		return 0u;
+	}
+
+	private static uint AggregateChecksum(uint checksum, ushort value)
+	{
+		return 0u;
+	}
+}

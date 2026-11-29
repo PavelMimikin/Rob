@@ -1,0 +1,18 @@
+using Framework.Core.BinaryStream;
+using Framework.Replication.Enum;
+using Models.References.Tattoo;
+
+namespace Models.References.Character.Customizer;
+
+public static class CustomizationConfigBinarySerializer
+{
+	public static void WriteCustomizationConfig(this IBinaryWriteStream stream0, CustomizationConfig value)
+	{
+	}
+
+	public static bool TryReadCustomizationConfig(this IBinaryReadStream stream0, ReadOnlyEnum<CharacterBagDescription> CharacterBagDescriptionEnum, ReadOnlyEnum<CharacterBeardDescription> CharacterBeardDescriptionEnum, ReadOnlyEnum<CharacterBodyDescription> CharacterBodyDescriptionEnum, ReadOnlyEnum<CharacterEyeColorDescription> CharacterEyeColorDescriptionEnum, ReadOnlyEnum<CharacterFBodyDescription> CharacterFBodyDescriptionEnum, ReadOnlyEnum<CharacterFHairDescription> CharacterFHairDescriptionEnum, ReadOnlyEnum<CharacterFHeadDescription> CharacterFHeadDescriptionEnum, ReadOnlyEnum<CharacterFMakeupDescription> CharacterFMakeupDescriptionEnum, ReadOnlyEnum<CharacterFMakeupEyeColorDescription> CharacterFMakeupEyeColorDescriptionEnum, ReadOnlyEnum<CharacterFMakeupLipColorDescription> CharacterFMakeupLipColorDescriptionEnum, ReadOnlyEnum<CharacterFMarkDescription> CharacterFMarkDescriptionEnum, ReadOnlyEnum<CharacterHairColorDescription> CharacterHairColorDescriptionEnum, ReadOnlyEnum<CharacterHairDescription> CharacterHairDescriptionEnum, ReadOnlyEnum<CharacterHeadDescription> CharacterHeadDescriptionEnum, ReadOnlyEnum<CharacterKeychainDescription> CharacterKeychainDescriptionEnum, ReadOnlyEnum<CharacterMarkDescription> CharacterMarkDescriptionEnum, ReadOnlyEnum<CharacterMaskDescription> CharacterMaskDescriptionEnum, ReadOnlyEnum<CharacterSexDescription> CharacterSexDescriptionEnum, ReadOnlyEnum<CharacterSkinColorDescription> CharacterSkinColorDescriptionEnum, ReadOnlyEnum<TattooDescription> TattooDescriptionEnum, out CustomizationConfig value0)
+	{
+		value0 = null;
+		return false;
+	}
+}

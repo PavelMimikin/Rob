@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Network</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Kefir.Framework.Http">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Analytics">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Analytics.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Value">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Value.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Network.Client">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Network.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Ecs">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Ecs.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

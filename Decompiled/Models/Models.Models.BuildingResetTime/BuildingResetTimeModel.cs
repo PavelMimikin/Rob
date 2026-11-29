@@ -1,0 +1,34 @@
+using Framework.Replication.Data.Primitive;
+
+namespace Models.Models.BuildingResetTime;
+
+public class BuildingResetTimeModel
+{
+	private readonly IPrimitiveData<long> _ts;
+
+	private readonly IPrimitiveData<int> _resetEmptyAttempts;
+
+	private readonly long _time;
+
+	public long Ts => 0L;
+
+	public bool IsStarted => false;
+
+	public bool IsMaxResetEmptyAttempts => false;
+
+	public BuildingResetTimeModel(IPrimitiveData<long> ts, IPrimitiveData<int> resetEmptyAttempts, long time)
+	{
+	}
+
+	public void Start(long now)
+	{
+	}
+
+	public void Prolong()
+	{
+	}
+
+	public void Stop()
+	{
+	}
+}

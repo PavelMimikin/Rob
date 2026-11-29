@@ -1,0 +1,83 @@
+using System;
+using System.Collections.Generic;
+using System.Reflection;
+using System.Reflection.Emit;
+using System.Runtime.Serialization;
+
+namespace Tripolygon.UModelerX.Runtime.MessagePack.Internal;
+
+internal class ObjectSerializationInfo
+{
+	public class EmittableMember
+	{
+		public bool IsProperty => false;
+
+		public bool IsField => false;
+
+		public bool IsWritable { get; set; }
+
+		public bool IsReadable { get; set; }
+
+		public int IntKey { get; set; }
+
+		public string StringKey { get; set; }
+
+		public Type Type => null;
+
+		public FieldInfo FieldInfo { get; set; }
+
+		public PropertyInfo PropertyInfo { get; set; }
+
+		public string Name => null;
+
+		public bool IsValueType => false;
+
+		public MessagePackFormatterAttribute GetMessagePackFormatterAttribute()
+		{
+			return null;
+		}
+
+		public DataMemberAttribute GetDataMemberAttribute()
+		{
+			return null;
+		}
+
+		public void EmitLoadValue(ILGenerator il)
+		{
+		}
+
+		public void EmitStoreValue(ILGenerator il)
+		{
+		}
+	}
+
+	public Type Type { get; set; }
+
+	public bool IsIntKey { get; set; }
+
+	public bool IsStringKey => false;
+
+	public bool IsClass { get; set; }
+
+	public bool IsStruct => false;
+
+	public ConstructorInfo BestmatchConstructor { get; set; }
+
+	public EmittableMember[] ConstructorParameters { get; set; }
+
+	public EmittableMember[] Members { get; set; }
+
+	private ObjectSerializationInfo()
+	{
+	}
+
+	public static ObjectSerializationInfo CreateOrNull(Type type, bool forceStringKey, bool contractless, bool allowPrivate)
+	{
+		return null;
+	}
+
+	private static bool TryGetNextConstructor(IEnumerator<ConstructorInfo> ctorEnumerator, ref ConstructorInfo ctor)
+	{
+		return false;
+	}
+}

@@ -1,0 +1,11 @@
+using Game.Global.Inventory;
+using Models.References.Inventory;
+using UnityEngine;
+
+namespace Game.Battle.ItemType;
+
+[CreateAssetMenu(fileName = "FurnitureItemTypeViewDescription", menuName = "ScriptableObjects/ViewDescription/ItemType/FurnitureItemTypeViewDescription")]
+public class FurnitureItemTypeViewDescription : InventoryItemTypeViewDescription
+{
+	public override InventoryItemType Type => InventoryItemType.Ammo;
+}

@@ -1,0 +1,26 @@
+using Models.Data;
+
+namespace Models.Models.CharacterLaundering;
+
+public class CharacterLaunderingModel
+{
+	private readonly CharacterLaunderingData _data;
+
+	public int DirtyAmount => 0;
+
+	public int CleanAmount => 0;
+
+	public long LastTickTs => 0L;
+
+	public CharacterLaunderingModel(CharacterLaunderingData data)
+	{
+	}
+
+	public void Set(int dirtyAmount, int cleanAmount, long lastTickTs)
+	{
+	}
+
+	public void Clear()
+	{
+	}
+}

@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SoftwareOcclusionCulling</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="RenderersCullingSystem">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\RenderersCullingSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="RealtimeLights">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\RealtimeLights.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Geometry">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Geometry.dll</HintPath>
+    </Reference>
+    <Reference Include="LightProbesManager">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\LightProbesManager.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Unity.Burst.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

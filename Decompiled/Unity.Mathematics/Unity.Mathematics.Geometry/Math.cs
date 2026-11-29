@@ -1,0 +1,24 @@
+using System.Runtime.CompilerServices;
+
+namespace Unity.Mathematics.Geometry;
+
+public static class Math
+{
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static MinMaxAABB Transform(RigidTransform transform, MinMaxAABB aabb)
+	{
+		return default;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static MinMaxAABB Transform(float4x4 transform, MinMaxAABB aabb)
+	{
+		return default;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static MinMaxAABB Transform(float3x3 transform, MinMaxAABB aabb)
+	{
+		return default;
+	}
+}

@@ -1,0 +1,226 @@
+using System.Collections;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using System.Text.Encodings.Web;
+using System.Text.Json.Serialization;
+
+namespace System.Text.Json;
+
+internal static class JsonHelpers
+{
+	[StructLayout(LayoutKind.Auto)]
+	private struct DateTimeParseData
+	{
+		public int Year;
+
+		public int Month;
+
+		public int Day;
+
+		public bool IsCalendarDateOnly;
+
+		public int Hour;
+
+		public int Minute;
+
+		public int Second;
+
+		public int Fraction;
+
+		public int OffsetHours;
+
+		public int OffsetMinutes;
+
+		public byte OffsetToken;
+
+		public bool OffsetNegative => false;
+	}
+
+	private static ReadOnlySpan<int> DaysToMonth365 => default;
+
+	private static ReadOnlySpan<int> DaysToMonth366 => default;
+
+	public static bool TryAdd<TKey, TValue>(this Dictionary<TKey, TValue> dictionary, TKey key, TValue value)
+	{
+		return false;
+	}
+
+	public static bool TryDequeue<T>(this Queue<T> queue, [NotNullWhen(true)] out T result)
+	{
+		result = default;
+		return false;
+	}
+
+	internal static bool RequiresSpecialNumberHandlingOnWrite(JsonNumberHandling? handling)
+	{
+		return false;
+	}
+
+	internal static void StableSortByKey<T, TKey>(this List<T> items, Func<T, TKey> keySelector) where TKey : struct, IComparable<TKey>
+	{
+	}
+
+	public static T[] TraverseGraphWithTopologicalSort<T>(T entryNode, Func<T, ICollection<T>> getChildren, IEqualityComparer<T> comparer = null)
+	{
+		return null;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static ReadOnlySpan<byte> GetSpan(this scoped ref Utf8JsonReader reader)
+	{
+		return default;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static bool IsValidUnicodeScalar(uint value)
+	{
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static bool IsInRangeInclusive(uint value, uint lowerBound, uint upperBound)
+	{
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static bool IsInRangeInclusive(int value, int lowerBound, int upperBound)
+	{
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static bool IsInRangeInclusive(long value, long lowerBound, long upperBound)
+	{
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static bool IsInRangeInclusive(JsonTokenType value, JsonTokenType lowerBound, JsonTokenType upperBound)
+	{
+		return false;
+	}
+
+	public static bool IsDigit(byte value)
+	{
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static void ReadWithVerify(this ref Utf8JsonReader reader)
+	{
+	}
+
+	public static string Utf8GetString(ReadOnlySpan<byte> bytes)
+	{
+		return null;
+	}
+
+	public static Dictionary<TKey, TValue> CreateDictionaryFromCollection<TKey, TValue>(IEnumerable<KeyValuePair<TKey, TValue>> collection, IEqualityComparer<TKey> comparer)
+	{
+		return null;
+	}
+
+	public static bool IsFinite(double value)
+	{
+		return false;
+	}
+
+	public static bool IsFinite(float value)
+	{
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static void ValidateInt32MaxArrayLength(uint length)
+	{
+	}
+
+	public static bool HasAllSet(this BitArray bitArray)
+	{
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static bool IsValidDateTimeOffsetParseLength(int length)
+	{
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static bool IsValidUnescapedDateTimeOffsetParseLength(int length)
+	{
+		return false;
+	}
+
+	public static bool TryParseAsISO(ReadOnlySpan<byte> source, out DateTime value)
+	{
+		value = default;
+		return false;
+	}
+
+	public static bool TryParseAsISO(ReadOnlySpan<byte> source, out DateTimeOffset value)
+	{
+		value = default;
+		return false;
+	}
+
+	private static bool TryParseDateTimeOffset(ReadOnlySpan<byte> source, out DateTimeParseData parseData)
+	{
+		parseData = default;
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	private static bool TryGetNextTwoDigits(ReadOnlySpan<byte> source, ref int value)
+	{
+		return false;
+	}
+
+	private static bool TryCreateDateTimeOffset(DateTime dateTime, ref DateTimeParseData parseData, out DateTimeOffset value)
+	{
+		value = default;
+		return false;
+	}
+
+	private static bool TryCreateDateTimeOffset(ref DateTimeParseData parseData, out DateTimeOffset value)
+	{
+		value = default;
+		return false;
+	}
+
+	private static bool TryCreateDateTimeOffsetInterpretingDataAsLocalTime(DateTimeParseData parseData, out DateTimeOffset value)
+	{
+		value = default;
+		return false;
+	}
+
+	private static bool TryCreateDateTime(DateTimeParseData parseData, DateTimeKind kind, out DateTime value)
+	{
+		value = default;
+		return false;
+	}
+
+	[MethodImpl(MethodImplOptions.AggressiveInlining)]
+	public static byte[] GetEscapedPropertyNameSection(ReadOnlySpan<byte> utf8Value, JavaScriptEncoder encoder)
+	{
+		return null;
+	}
+
+	public static byte[] EscapeValue(ReadOnlySpan<byte> utf8Value, int firstEscapeIndexVal, JavaScriptEncoder encoder)
+	{
+		return null;
+	}
+
+	private static byte[] GetEscapedPropertyNameSection(ReadOnlySpan<byte> utf8Value, int firstEscapeIndexVal, JavaScriptEncoder encoder)
+	{
+		return null;
+	}
+
+	private static byte[] GetPropertyNameSection(ReadOnlySpan<byte> utf8Value)
+	{
+		return null;
+	}
+}

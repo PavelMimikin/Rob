@@ -1,0 +1,29 @@
+using System.Resources;
+
+namespace System;
+
+internal static class SR
+{
+	private static readonly bool s_usingResourceKeys;
+
+	private static ResourceManager s_resourceManager;
+
+	internal static ResourceManager ResourceManager => null;
+
+	internal static string UnflushedBytesNotSupported => null;
+
+	private static bool GetUsingResourceKeysSwitchValue()
+	{
+		return false;
+	}
+
+	internal static bool UsingResourceKeys()
+	{
+		return false;
+	}
+
+	private static string GetResourceString(string resourceKey)
+	{
+		return null;
+	}
+}

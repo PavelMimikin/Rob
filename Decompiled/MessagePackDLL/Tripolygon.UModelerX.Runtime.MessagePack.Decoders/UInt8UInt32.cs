@@ -1,0 +1,16 @@
+namespace Tripolygon.UModelerX.Runtime.MessagePack.Decoders;
+
+internal sealed class UInt8UInt32 : IUInt32Decoder
+{
+	internal static readonly IUInt32Decoder Instance;
+
+	private UInt8UInt32()
+	{
+	}
+
+	public uint Read(byte[] bytes, int offset, out int readSize)
+	{
+		readSize = default;
+		return 0u;
+	}
+}

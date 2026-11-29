@@ -1,0 +1,21 @@
+using Framework.Replication.Data.Primitive;
+using Models.References.Inventory;
+
+namespace Models.Messages.Inventory.UnloadAmmo;
+
+public class EquipUnloadAmmoMessage : UnloadAmmoMessage
+{
+	private readonly IPrimitiveData<EquipSlotDescription> _slot;
+
+	public EquipSlotDescription Slot => null;
+
+	public override string Type => null;
+
+	public EquipUnloadAmmoMessage(EquipSlotDescription slot)
+	{
+	}
+
+	public EquipUnloadAmmoMessage()
+	{
+	}
+}

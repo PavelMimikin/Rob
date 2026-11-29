@@ -1,0 +1,13 @@
+namespace Epic.OnlineServices.TitleStorage;
+
+internal static class OnQueryFileListCompleteCallbackInternalImplementation
+{
+	private static OnQueryFileListCompleteCallbackInternal s_Delegate;
+
+	public static OnQueryFileListCompleteCallbackInternal Delegate => null;
+
+	[MonoPInvokeCallback(typeof(OnQueryFileListCompleteCallbackInternal))]
+	public static void EntryPoint(ref QueryFileListCallbackInfoInternal data)
+	{
+	}
+}

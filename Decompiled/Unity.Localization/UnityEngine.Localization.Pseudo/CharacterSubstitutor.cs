@@ -1,0 +1,97 @@
+using System;
+using System.Collections.Generic;
+
+namespace UnityEngine.Localization.Pseudo;
+
+[Serializable]
+public class CharacterSubstitutor : IPseudoLocalizationMethod, ISerializationCallbackReceiver
+{
+	public enum SubstitutionMethod
+	{
+		ToUpper,
+		ToLower,
+		List,
+		Map
+	}
+
+	[Serializable]
+	private struct CharReplacement
+	{
+		public char original;
+
+		public char replacement;
+	}
+
+	public enum ListSelectionMethod
+	{
+		Random,
+		LoopFromPrevious,
+		LoopFromStart
+	}
+
+	[SerializeField]
+	private SubstitutionMethod m_SubstitutionMethod;
+
+	[SerializeField]
+	private ListSelectionMethod m_ListMode;
+
+	[SerializeField]
+	private List<CharReplacement> m_ReplacementsMap;
+
+	[SerializeField]
+	private List<char> m_ReplacementList;
+
+	internal int m_ReplacementsPosition;
+
+	public SubstitutionMethod Method
+	{
+		get
+		{
+			return SubstitutionMethod.ToUpper;
+		}
+		set
+		{
+		}
+	}
+
+	public Dictionary<char, char> ReplacementMap { get; private set; }
+
+	public ListSelectionMethod ListMode
+	{
+		get
+		{
+			return ListSelectionMethod.Random;
+		}
+		set
+		{
+		}
+	}
+
+	public List<char> ReplacementList => null;
+
+	private int GetRandomSeed(string input)
+	{
+		return 0;
+	}
+
+	internal char ReplaceCharFromMap(char value)
+	{
+		return '\0';
+	}
+
+	public void OnBeforeSerialize()
+	{
+	}
+
+	public void OnAfterDeserialize()
+	{
+	}
+
+	private void TransformFragment(WritableMessageFragment writableFragment)
+	{
+	}
+
+	public void Transform(Message message)
+	{
+	}
+}

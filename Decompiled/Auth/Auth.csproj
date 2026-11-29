@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Auth</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Client">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Models">
+      <HintPath>..\..\ExportedProject\Assets\Plugins\Models.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

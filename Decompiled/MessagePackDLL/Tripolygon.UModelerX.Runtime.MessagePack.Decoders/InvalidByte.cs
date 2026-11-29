@@ -1,0 +1,16 @@
+namespace Tripolygon.UModelerX.Runtime.MessagePack.Decoders;
+
+internal sealed class InvalidByte : IByteDecoder
+{
+	internal static readonly IByteDecoder Instance;
+
+	private InvalidByte()
+	{
+	}
+
+	public byte Read(byte[] bytes, int offset, out int readSize)
+	{
+		readSize = default;
+		return 0;
+	}
+}

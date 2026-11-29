@@ -1,0 +1,16 @@
+namespace UnityEngine.InputSystem.Processors;
+
+public class NormalizeVector3Processor : InputProcessor<Vector3>
+{
+	public override Vector3 Process(Vector3 value, InputControl control)
+	{
+		//IL_0002: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0008: Unknown result type (might be due to invalid IL or missing references)
+		return default;
+	}
+
+	public override string ToString()
+	{
+		return null;
+	}
+}

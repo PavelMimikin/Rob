@@ -1,0 +1,18 @@
+using System;
+
+namespace Epic.OnlineServices.Sessions;
+
+internal struct StartSessionOptionsInternal : ISettable<StartSessionOptions>, IDisposable
+{
+	private int m_ApiVersion;
+
+	private IntPtr m_SessionName;
+
+	public void Set(ref StartSessionOptions other)
+	{
+	}
+
+	public void Dispose()
+	{
+	}
+}

@@ -1,0 +1,16 @@
+namespace Tripolygon.UModelerX.Runtime.MessagePack.Decoders;
+
+internal sealed class UInt64UInt64 : IUInt64Decoder
+{
+	internal static readonly IUInt64Decoder Instance;
+
+	private UInt64UInt64()
+	{
+	}
+
+	public ulong Read(byte[] bytes, int offset, out int readSize)
+	{
+		readSize = default;
+		return 0uL;
+	}
+}

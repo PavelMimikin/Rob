@@ -1,0 +1,12 @@
+namespace Game.Global.PlayerPrefsFile;
+
+public enum PlayerPrefsConfirmationFlag
+{
+	RefreshCollectionPopup,
+	MoveBuilderSlotWithLootWithoutConfirmation,
+	BuyCargoFromCargoSellerWithoutConfirmationDialog,
+	DropItemAwayFromInventoryWithoutConfirmationDialog,
+	SwitchPaidCopPresetWithoutConfirmation,
+	FinishCopJobWithoutConfirmation,
+	FinishPartyCopJobWithoutConfirmation
+}

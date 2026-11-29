@@ -1,0 +1,13 @@
+namespace Epic.OnlineServices.RTCData;
+
+internal static class OnUpdateReceivingCallbackInternalImplementation
+{
+	private static OnUpdateReceivingCallbackInternal s_Delegate;
+
+	public static OnUpdateReceivingCallbackInternal Delegate => null;
+
+	[MonoPInvokeCallback(typeof(OnUpdateReceivingCallbackInternal))]
+	public static void EntryPoint(ref UpdateReceivingCallbackInfoInternal data)
+	{
+	}
+}

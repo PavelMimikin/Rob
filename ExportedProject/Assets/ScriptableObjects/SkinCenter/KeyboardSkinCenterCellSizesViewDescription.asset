@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1296306745, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: KeyboardSkinCenterCellSizesViewDescription
+  m_EditorClassIdentifier:
+  <CharacterCellSize>k__BackingField: {x: 110, y: 120}
+  <VehicleCellSize>k__BackingField: {x: 230, y: 140}
+  <WeaponCellSize>k__BackingField:
+  - <Type>k__BackingField: 0
+    <CellSize>k__BackingField: {x: 230, y: 140}
+  - <Type>k__BackingField: 1
+    <CellSize>k__BackingField: {x: 150, y: 140}
+  - <Type>k__BackingField: 2
+    <CellSize>k__BackingField: {x: 230, y: 140}
+  - <Type>k__BackingField: 3
+    <CellSize>k__BackingField: {x: 230, y: 140}
+  <CharacterNavigationCellSize>k__BackingField: {x: 110, y: 110}
+  <VehicleNavigationCellSize>k__BackingField: {x: 230, y: 140}
+  <WeaponNavigationCellSize>k__BackingField:
+  - <Type>k__BackingField: 0
+    <CellSize>k__BackingField: {x: 230, y: 140}
+  - <Type>k__BackingField: 1
+    <CellSize>k__BackingField: {x: 150, y: 140}
+  - <Type>k__BackingField: 2
+    <CellSize>k__BackingField: {x: 230, y: 140}
+  - <Type>k__BackingField: 3
+    <CellSize>k__BackingField: {x: 230, y: 140}
+  _cellSizes:
+  - <Type>k__BackingField:
+      _id: head
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: hair
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: beard
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -4, y: -4}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: mark
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: body
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 10, y: 10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: mask
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -10, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: bag
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -2, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: keychain
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -12, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: -6}
+  - <Type>k__BackingField:
+      _id: tattoo
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -10, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <EmotionsCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -12, y: -12}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <CarCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: 0, y: 0}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <HelicopterCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: 60, y: 0}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <WeaponCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -50, y: -50}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <WeaponHandgunCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -50, y: -50}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <CryptoCoinsCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -50, y: -50}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  _navigationCellSizes:
+  - <Type>k__BackingField:
+      _id: head
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: -12}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: hair
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: -8}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: beard
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: mark
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: body
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: mask
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: bag
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -2, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: keychain
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -8, y: -8}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: tattoo
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <EmotionsNavigationCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -14, y: -14}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <CarNavigationCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -12, y: -12}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: -10}
+  <HelicopterNavigationCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: 80, y: 50}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: -6}
+  <WeaponNavigationCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -50, y: -50}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: -4}
+  <WeaponNavigationHandgunCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -50, y: -50}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: -4}

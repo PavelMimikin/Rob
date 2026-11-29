@@ -1,0 +1,352 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 508750775, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: TierViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: tier_1
+    <Symbol>k__BackingField: ⅰ
+    <SymbolLabel>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7475125513907392723
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7439313481337720980
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementBonusDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementCardSprite>k__BackingField: {fileID: 21300000, guid: 72ff20eff8f329d4f8204a59e25b7437, type: 2}
+  - <Identified>k__BackingField:
+      _id: tier_2
+    <Symbol>k__BackingField: ⅱ
+    <SymbolLabel>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7475125511030100180
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7439314090350661781
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementBonusDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7292522167943088634
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementCardSprite>k__BackingField: {fileID: 21300000, guid: 77a02a4bededc9f44b1bd03dc71bf021, type: 2}
+  - <Identified>k__BackingField:
+      _id: tier_3
+    <Symbol>k__BackingField: ⅲ
+    <SymbolLabel>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7475125516558192853
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7439314104997171350
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementBonusDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 314574894839726080
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <SettlementCardSprite>k__BackingField: {fileID: 21300000, guid: f268dc8befd4d3644b3a5c830f3a8a61, type: 2}
+  _defaultCellColor:
+    Guid: 8faac267-0131-4ae3-88bf-cb52e24ee7dd
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _buildingCellColor:
+    Guid: 9793d7b9-1586-4609-b1e9-e9cce402da0b
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _ownedCellColor:
+    Guid: 70809a4a-df55-4471-87d0-e86459e3bbf7
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _playerOwnedCellColor:
+    Guid: 59c136e9-04e6-4b9f-b28c-da3de8bc99c7
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _sectorCenterCellColor:
+    Guid: 4fbf4fbb-e9e7-44cc-8d55-79c0814b79d7
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _locationCellColor:
+    Guid: 23a92821-4678-45df-88cf-af65fabdc598
+    OriginalColor: {r: 1, g: 0.8784314, b: 0.38039216, a: 0.2}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _hoverLocationCellColor:
+    Guid: 2ba2bed3-aa23-4aa3-ad1e-e9682c42e167
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _burningCellColor:
+    Guid: 930d52be-4131-43f5-816e-fa76367d64d8
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _burnedCellColor:
+    Guid: 958d9985-8470-40ce-b714-0ca65af16ce2
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _defaultOutlineColor:
+    Guid: 84498875-f8ba-4611-8418-07abd3827138
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _ownedOutlineColor:
+    Guid: 0a6dac2e-ee5a-46a6-90f1-e38c3a14b546
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _sectorCenterOutlineColor:
+    Guid: 77ae9155-2e32-47df-9ad3-041357a62187
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _hoverOutlineColor:
+    Guid: b3f47de4-9775-4bab-b391-9e5f1f0cda7e
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _cameraHoverOutlineColor:
+    Guid: 3076198f-019c-46ec-9237-fd93df6f4387
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _selectedOutlineColor:
+    Guid: 6bb44654-2b87-4f64-8acf-5d5c90db93f3
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _hoverBuildingOutlineColor:
+    Guid: b49bdb79-d4e2-40b9-9b84-58d2d655809c
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _selectedBuildingOutlineColor:
+    Guid: b49bdb79-d4e2-40b9-9b84-58d2d655809c
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _burnOutlineColor:
+    Guid: d0b8e66d-48a9-4a24-a4b1-f95472ff208e
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  _defaultEdgesColor:
+    Guid: d0b8e66d-48a9-4a24-a4b1-f95472ff208e
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  <OutlineSize>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.03
+      inSlope: 0.071546376
+      outSlope: 0.071546376
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5980469
+      value: 0.07278809
+      inSlope: 0.071546376
+      outSlope: 0.071546376
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  <BurnOutlineSize>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.03
+      inSlope: 0.071546376
+      outSlope: 0.071546376
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5980469
+      value: 0.07278809
+      inSlope: 0.071546376
+      outSlope: 0.071546376
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  <CellColorAlphaMultiplier>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 2
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0.8
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  <EdgeSize>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: -0.004283905
+      value: 0.032308348
+      inSlope: 0.016934177
+      outSlope: 0.016934177
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.9977722
+      value: 0.049277343
+      inSlope: 0.016934177
+      outSlope: 0.016934177
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _defaultPopulationMaterial:
+    m_AssetGUID: 1d6d6a4c5d206774287ae9f1b91c2f66
+    m_SubObjectName:
+    m_SubObjectType:
+  _selfPopulationMaterial:
+    m_AssetGUID: cfd544d287b08034d8200b20bf96a939
+    m_SubObjectName:
+    m_SubObjectType:
+  <DetailAlphaAnimation>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.2
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  references:
+    version: 2
+    RefIds: []

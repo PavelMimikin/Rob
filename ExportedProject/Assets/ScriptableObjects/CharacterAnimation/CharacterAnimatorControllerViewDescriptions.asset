@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -444670714, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: CharacterAnimatorControllerViewDescriptions
+  m_EditorClassIdentifier:
+  _male:
+  - _layer:
+      Id: unarmed
+    _controller: {fileID: 9100000, guid: 0f80a9fb06f6fe84988ea34223673dd6, type: 2}
+  - _layer:
+      Id: rifle
+    _controller: {fileID: 9100000, guid: b7737b57bf5b40e4aab6d7a9081d5156, type: 2}
+  - _layer:
+      Id: pistol
+    _controller: {fileID: 9100000, guid: 3ac4351a19cd3a24580c6a1ed42c7e5f, type: 2}
+  - _layer:
+      Id: usable_item
+    _controller: {fileID: 9100000, guid: 39f024ab62a95304d94682ef96bceb4a, type: 2}
+  - _layer:
+      Id: cargo_bags
+    _controller: {fileID: 9100000, guid: 6660d8b739e32fb4cb90b6d202607a7b, type: 2}
+  - _layer:
+      Id: cargo_box
+    _controller: {fileID: 9100000, guid: 2208ce9175bf09c4db30edcaf18a917b, type: 2}
+  - _layer:
+      Id: cargo_bushes
+    _controller: {fileID: 9100000, guid: db329735cd231394e8f978f9ac904a33, type: 2}
+  - _layer:
+      Id: boxing_unarmed
+    _controller: {fileID: 9100000, guid: d4536f5e359255248bb594f04a90a52a, type: 2}
+  - _layer:
+      Id: knockout
+    _controller: {fileID: 9100000, guid: 1976231ae29994345b782c7480d140a4, type: 2}
+  _female:
+  - _layer:
+      Id: unarmed
+    _controller: {fileID: 22100000, guid: 43bd0fa016db20c4bade4ef705fe3eab, type: 2}
+  - _layer:
+      Id: rifle
+    _controller: {fileID: 22100000, guid: 4f6515fe22361974f98776fdbbc9d169, type: 2}
+  - _layer:
+      Id: pistol
+    _controller: {fileID: 22100000, guid: ade002975962f9445a64f792846083c6, type: 2}
+  - _layer:
+      Id: usable_item
+    _controller: {fileID: 22100000, guid: 26a462dc9560eb7438cb83438959cb1f, type: 2}
+  - _layer:
+      Id: cargo_bags
+    _controller: {fileID: 22100000, guid: b8845309e7de9a4449d9728f031b44ec, type: 2}
+  - _layer:
+      Id: cargo_box
+    _controller: {fileID: 22100000, guid: 526a51e175f1859458d0fdc33aabbc54, type: 2}
+  - _layer:
+      Id: cargo_bushes
+    _controller: {fileID: 22100000, guid: bbbf2ade48e05bd47a316e39aad24a44, type: 2}
+  - _layer:
+      Id: boxing_unarmed
+    _controller: {fileID: 22100000, guid: 2ad35d700f6f51045a95d27620246eb2, type: 2}
+  - _layer:
+      Id: knockout
+    _controller: {fileID: 22100000, guid: 4bde9160162a4a64da103393b181ba10, type: 2}

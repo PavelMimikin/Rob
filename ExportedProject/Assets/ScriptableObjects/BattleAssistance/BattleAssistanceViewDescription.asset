@@ -1,0 +1,219 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1290723166, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: BattleAssistanceViewDescription
+  m_EditorClassIdentifier:
+  <AimAssistViewDescription>k__BackingField: {fileID: 11400000, guid: 8ff8c3fc0b5ca8b4ebd148c1284edc5a, type: 2}
+  <AutoAimViewDescription>k__BackingField: {fileID: 11400000, guid: 9e72264b11990704fb0ab5ee12639f27, type: 2}
+  <MinDistance>k__BackingField: 1.25
+  <RegularGridCellSize>k__BackingField: 30
+  _targetPointDistances:
+  - Range: 0
+    Distance: 25
+  - Range: 1
+    Distance: 60
+  - Range: 2
+    Distance: 125
+  _rectScaleDistances:
+  - Distance: 25
+    Scale: 1
+  - Distance: 35
+    Scale: 1.1
+  - Distance: 50
+    Scale: 1.2
+  - Distance: 100
+    Scale: 1.65
+  _battleAssistanceWeaponDescriptionNodes:
+  - _id: jp_7_m_1
+    <WeaponDescription>k__BackingField:
+      _id: jp_7_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 49cad62f6db67b24c90f835a04eb46f9, type: 2}
+  - _id: jp_7_m_2
+    <WeaponDescription>k__BackingField:
+      _id: jp_7_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 49cad62f6db67b24c90f835a04eb46f9, type: 2}
+  - _id: jp_7_m_3
+    <WeaponDescription>k__BackingField:
+      _id: jp_7_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 49cad62f6db67b24c90f835a04eb46f9, type: 2}
+  - _id: dp_9_m_1
+    <WeaponDescription>k__BackingField:
+      _id: dp_9_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: c55838e8c89ccf446bfd657aeaa387a7, type: 2}
+  - _id: dp_9_m_2
+    <WeaponDescription>k__BackingField:
+      _id: dp_9_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: c55838e8c89ccf446bfd657aeaa387a7, type: 2}
+  - _id: kl_545_m_1
+    <WeaponDescription>k__BackingField:
+      _id: kl_545_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: kl_545_m_2
+    <WeaponDescription>k__BackingField:
+      _id: kl_545_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: kl_545_m_3
+    <WeaponDescription>k__BackingField:
+      _id: kl_545_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: cb_45_m_1
+    <WeaponDescription>k__BackingField:
+      _id: cb_45_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 49cad62f6db67b24c90f835a04eb46f9, type: 2}
+  - _id: cb_45_m_2
+    <WeaponDescription>k__BackingField:
+      _id: cb_45_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 49cad62f6db67b24c90f835a04eb46f9, type: 2}
+  - _id: cb_45_m_3
+    <WeaponDescription>k__BackingField:
+      _id: cb_45_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 49cad62f6db67b24c90f835a04eb46f9, type: 2}
+  - _id: harris_500_m_1
+    <WeaponDescription>k__BackingField:
+      _id: harris_500_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: f6a66ad53b2666644902896ee2c86efa, type: 2}
+  - _id: harris_500_m_2
+    <WeaponDescription>k__BackingField:
+      _id: harris_500_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: f6a66ad53b2666644902896ee2c86efa, type: 2}
+  - _id: harris_500_m_3
+    <WeaponDescription>k__BackingField:
+      _id: harris_500_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: f6a66ad53b2666644902896ee2c86efa, type: 2}
+  - _id: rc_556_m_1
+    <WeaponDescription>k__BackingField:
+      _id: rc_556_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: rc_556_m_2
+    <WeaponDescription>k__BackingField:
+      _id: rc_556_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: rc_556_m_3
+    <WeaponDescription>k__BackingField:
+      _id: rc_556_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: star_h_m_1
+    <WeaponDescription>k__BackingField:
+      _id: star_h_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: star_h_m_2
+    <WeaponDescription>k__BackingField:
+      _id: star_h_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: star_h_m_3
+    <WeaponDescription>k__BackingField:
+      _id: star_h_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: sr_reaper_m_1
+    <WeaponDescription>k__BackingField:
+      _id: sr_reaper_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: sr_reaper_m_2
+    <WeaponDescription>k__BackingField:
+      _id: sr_reaper_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: sr_reaper_m_3
+    <WeaponDescription>k__BackingField:
+      _id: sr_reaper_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: e06b8851ab8925743a4bd8e6aa65a1b3, type: 2}
+  - _id: pdw_90_m_1
+    <WeaponDescription>k__BackingField:
+      _id: pdw_90_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 49cad62f6db67b24c90f835a04eb46f9, type: 2}
+  - _id: pdw_90_m_2
+    <WeaponDescription>k__BackingField:
+      _id: pdw_90_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: pdw_90_m_3
+    <WeaponDescription>k__BackingField:
+      _id: pdw_90_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: ap_scalar_m_1
+    <WeaponDescription>k__BackingField:
+      _id: ap_scalar_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: ap_scalar_m_2
+    <WeaponDescription>k__BackingField:
+      _id: ap_scalar_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: ap_scalar_m_3
+    <WeaponDescription>k__BackingField:
+      _id: ap_scalar_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: ordr_12_m_1
+    <WeaponDescription>k__BackingField:
+      _id: ordr_12_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: ordr_12_m_2
+    <WeaponDescription>k__BackingField:
+      _id: ordr_12_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: ordr_12_m_3
+    <WeaponDescription>k__BackingField:
+      _id: ordr_12_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: lbr_44_m_1
+    <WeaponDescription>k__BackingField:
+      _id: lbr_44_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: bca5b9cad889ad848a6173293cb48073, type: 2}
+  - _id: lbr_44_m_2
+    <WeaponDescription>k__BackingField:
+      _id: lbr_44_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: bca5b9cad889ad848a6173293cb48073, type: 2}
+  - _id: tag_12k_m_1
+    <WeaponDescription>k__BackingField:
+      _id: tag_12k_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: tag_12k_m_2
+    <WeaponDescription>k__BackingField:
+      _id: tag_12k_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: tag_12k_m_3
+    <WeaponDescription>k__BackingField:
+      _id: tag_12k_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: drm_14_m_1
+    <WeaponDescription>k__BackingField:
+      _id: drm_14_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: drm_14_m_2
+    <WeaponDescription>k__BackingField:
+      _id: drm_14_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: drm_14_m_3
+    <WeaponDescription>k__BackingField:
+      _id: drm_14_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: mc_10_m_1
+    <WeaponDescription>k__BackingField:
+      _id: mc_10_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: mc_10_m_2
+    <WeaponDescription>k__BackingField:
+      _id: mc_10_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: mc_10_m_3
+    <WeaponDescription>k__BackingField:
+      _id: mc_10_m_3
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: vulture_50_m_1
+    <WeaponDescription>k__BackingField:
+      _id: vulture_50_m_1
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: vulture_50_m_2
+    <WeaponDescription>k__BackingField:
+      _id: vulture_50_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}
+  - _id: lmg_m_2
+    <WeaponDescription>k__BackingField:
+      _id: lmg_m_2
+    <ViewDescription>k__BackingField: {fileID: 11400000, guid: 1c167e931cf60154f97bd01178a6cfd4, type: 2}

@@ -1,0 +1,2165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1142590942, guid: f87ec08a5c4912a95f364e930066509b, type: 3}
+  m_Name: Lenny
+  m_EditorClassIdentifier:
+  <Value>k__BackingField:
+    rid: 1000
+  references:
+    version: 2
+    RefIds:
+    - rid: 1000
+      type: {class: StartTalkNode, ns: TalkSystem.TalkSystem.Runtime.Nodes, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1001
+        - rid: 1002
+        - rid: 1003
+    - rid: 1001
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1004
+        <Outputs>k__BackingField:
+        - rid: 1005
+        - rid: 1006
+        - rid: 1007
+        - rid: 1008
+        - rid: 1009
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453355257253908275
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356072068763444
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356081736634165
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1002
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1010
+        <Outputs>k__BackingField:
+        - rid: 1011
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 525199835745873920
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 11400000, guid: 654aefe52d491f546a58701452ac3675, type: 2}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1003
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1012
+        <Outputs>k__BackingField:
+        - rid: 1013
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 522305638420312064
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 11400000, guid: 55b5d22b9563a654a91c5f7ff6428e8a, type: 2}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1004
+      type: {class: BooleanNode, ns: TalkSystem.TalkSystem.Runtime.Conditions, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1014
+        <Outputs>k__BackingField: []
+        <Type>k__BackingField: 2
+    - rid: 1005
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1015
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357392779595601
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1006
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1016
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357486920748887
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1007
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1017
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357572065120104
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1008
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1018
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 530998390687395840
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1009
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1010
+      type: {class: BooleanNode, ns: TalkSystem.TalkSystem.Runtime.Conditions, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1019
+        - rid: 1014
+        <Outputs>k__BackingField: []
+        <Type>k__BackingField: 1
+    - rid: 1011
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1020
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 525200161244835840
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1012
+      type: {class: BooleanNode, ns: TalkSystem.TalkSystem.Runtime.Conditions, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1021
+        - rid: 1014
+        <Outputs>k__BackingField: []
+        <Type>k__BackingField: 1
+    - rid: 1013
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1022
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 522305820188864512
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1014
+      type: {class: BooleanNode, ns: TalkSystem.TalkSystem.Runtime.Conditions, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1021
+        - rid: 1019
+        <Outputs>k__BackingField: []
+        <Type>k__BackingField: 0
+    - rid: 1015
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1023
+        - rid: 1024
+        - rid: 1025
+        - rid: 1026
+        - rid: 1027
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356194257227574
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1016
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1028
+        - rid: 1029
+        - rid: 1030
+        - rid: 1031
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356498885332796
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1017
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1032
+        - rid: 1033
+        - rid: 1034
+        - rid: 1035
+        - rid: 1036
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356961747750733
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1018
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1028
+        - rid: 1023
+        - rid: 1037
+        - rid: 1038
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 530998316687290368
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1019
+      type: {class: ComparerNode, ns: TalkSystem.TalkSystem.Runtime.Conditions, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1039
+        - rid: 1040
+        <Outputs>k__BackingField: []
+        <Type>k__BackingField: 4
+    - rid: 1020
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1041
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 525199837490704384
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 11400000, guid: 2820e5947e63d024abd4750123ceb691, type: 2}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1021
+      type: {class: ComparerNode, ns: TalkSystem.TalkSystem.Runtime.Conditions, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField:
+        - rid: 1042
+        - rid: 1039
+        <Outputs>k__BackingField: []
+        <Type>k__BackingField: 4
+    - rid: 1022
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1043
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 522305822319570944
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 11400000, guid: 0cdae3be92db1d44f82fa76a8a55a686, type: 2}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1023
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1044
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357551726940001
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1024
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1045
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357418859777874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1025
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1046
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357441173475155
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1026
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1027
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_money_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1028
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1047
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357517270732633
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1029
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1048
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357520902999899
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1030
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1049
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357519095254874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1031
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1032
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1050
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357583939194729
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1033
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1051
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357586258644842
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1034
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1052
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357589890912107
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1035
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1036
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_car_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1037
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1038
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610882932494501
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1039
+      type: {class: PlayerRefNode, ns: TalkSystem.TalkSystem.Runtime.Conditions, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Type>k__BackingField: 3
+    - rid: 1040
+      type: {class: ConstantNode`1[[TalkSystem.TalkSystem.Nodes.Primitives.ValueData, TalkSystem]], ns: TalkSystem.TalkSystem.Runtime.Nodes, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Value>k__BackingField:
+          _value: hub_finish_talk
+          <Type>k__BackingField: 3
+    - rid: 1041
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 525200164990349312
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField:
+        - hub_finish_talk
+    - rid: 1042
+      type: {class: ConstantNode`1[[TalkSystem.TalkSystem.Nodes.Primitives.ValueData, TalkSystem]], ns: TalkSystem.TalkSystem.Runtime.Nodes, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Value>k__BackingField:
+          _value: hub_start_talk
+          <Type>k__BackingField: 3
+    - rid: 1043
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1053
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 522305824370585600
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1044
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1054
+        - rid: 1055
+        - rid: 1056
+        - rid: 1057
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356796412481350
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1045
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1058
+        - rid: 1059
+        - rid: 1060
+        - rid: 1061
+        - rid: 1062
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356260736945975
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1046
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1063
+        - rid: 1064
+        - rid: 1065
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356264897695544
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1047
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1063
+        - rid: 1066
+        - rid: 1067
+        - rid: 1068
+        - rid: 1069
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356555286138686
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1048
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1030
+        - rid: 1070
+        - rid: 1071
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356570683428672
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1049
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1072
+        - rid: 1073
+        - rid: 1074
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356561795698495
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1050
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1034
+        - rid: 1075
+        - rid: 1076
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356971017162574
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1051
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1034
+        - rid: 1077
+        - rid: 1078
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356974448103247
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1052
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1028
+        - rid: 1030
+        - rid: 1079
+        - rid: 1080
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356980571787088
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1053
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1081
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 522305826463543296
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 11400000, guid: 68c44771b06200644920b6e954c703e7, type: 2}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1054
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1082
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357566402809702
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1055
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1083
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357561294147428
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1056
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1084
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357563928170341
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1057
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1058
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1085
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357442985414484
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1059
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1086
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357444898017109
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1060
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1087
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357446722539350
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1061
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_a_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1062
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_cargo_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1063
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1088
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357554981719906
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1064
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_a_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1065
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_money_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1066
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1089
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357546454699871
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1067
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1090
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357523490885468
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1068
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1069
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_home_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1070
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_b_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1071
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_market_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1072
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1091
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357540716891998
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1073
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1074
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_map_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1075
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1076
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_car_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1077
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_d_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1078
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_car_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1079
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1080
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_car_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1081
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 522305885074747392
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField:
+        - hub_start_talk
+    - rid: 1082
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1092
+        - rid: 1093
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356875571580747
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1083
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1024
+        - rid: 1094
+        - rid: 1060
+        - rid: 1095
+        - rid: 1096
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356856676241225
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1084
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1097
+        - rid: 1098
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356866578992970
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1085
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1028
+        - rid: 1099
+        - rid: 1100
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356274850778937
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1086
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1028
+        - rid: 1099
+        - rid: 1100
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356286754213690
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1087
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1023
+        - rid: 1028
+        - rid: 1099
+        - rid: 1100
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356292848537403
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1088
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1066
+        - rid: 1067
+        - rid: 1101
+        - rid: 1102
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356798371221319
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1089
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1063
+        - rid: 1103
+        - rid: 1104
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356782579666756
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1090
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1024
+        - rid: 1105
+        - rid: 1032
+        - rid: 1106
+        - rid: 1107
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356570624708417
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1091
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1023
+        - rid: 1030
+        - rid: 1108
+        - rid: 1066
+        - rid: 1109
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356746663841603
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1092
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_c_4
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1093
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_role_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1094
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1110
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357569464651623
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1095
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_c_4
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1096
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_role_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1097
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_c_4
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1098
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_role_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1099
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1100
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_cargo_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1101
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1102
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_home_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1103
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1104
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_map_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1105
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1111
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357525323796317
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1106
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1107
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_home_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1108
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1112
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357548962893664
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1109
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1110
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1108
+        - rid: 1023
+        - rid: 1113
+        - rid: 1114
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356878213992268
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1111
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1115
+        - rid: 1116
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356589129977666
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1112
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1030
+        - rid: 1117
+        - rid: 1063
+        - rid: 1118
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356786895605573
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1113
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_c_7
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1114
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610882932494501
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1115
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_b_6
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1116
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_end_home_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1117
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1119
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7453357558702067555
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1118
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610848941854874
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1119
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1023
+        - rid: 1120
+        - rid: 1121
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 7453356806298455880
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1120
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_hub_lenny_back_c_3
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1121
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472610882932494501
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []

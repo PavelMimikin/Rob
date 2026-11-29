@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1297705103, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: RegionNamesViewDescription
+  m_EditorClassIdentifier:
+  _regionNames:
+  - _id: eu-0
+    _name:
+      m_TableReference:
+        m_TableCollectionName: GUID:993ebde755ced9448a466b667b9ecfeb
+      m_TableEntryReference:
+        m_KeyId: 652968583479296
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _id: asia-0
+    _name:
+      m_TableReference:
+        m_TableCollectionName: GUID:993ebde755ced9448a466b667b9ecfeb
+      m_TableEntryReference:
+        m_KeyId: 1115745869840384
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _id: us-0
+    _name:
+      m_TableReference:
+        m_TableCollectionName: GUID:993ebde755ced9448a466b667b9ecfeb
+      m_TableEntryReference:
+        m_KeyId: 1115819911888896
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  _fallback:
+    m_TableReference:
+      m_TableCollectionName: GUID:993ebde755ced9448a466b667b9ecfeb
+    m_TableEntryReference:
+      m_KeyId: 653039219752960
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <DropdownRegionTextTemplate>k__BackingField:
+    _localizedString:
+      m_TableReference:
+        m_TableCollectionName: GUID:993ebde755ced9448a466b667b9ecfeb
+      m_TableEntryReference:
+        m_KeyId: 653411430678528
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1642606582, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: PlayerCameraViewDescription
+  m_EditorClassIdentifier:
+  <AnimCameraRotationTime>k__BackingField: 0.5
+  <AnimCameraMoveTime>k__BackingField: 3
+  <AnimCameraMoveHorizontalDistance>k__BackingField: 3
+  <HidePlayerCameraDistance>k__BackingField: 0.45
+  <CarCameraRotationDelay>k__BackingField: 2
+  <CarCameraRotationSpeed>k__BackingField: 3
+  <CarCameraRotationAngle>k__BackingField: 6
+  <DefaultNearClipPlane>k__BackingField: 0.1
+  <CarSpeedLimit>k__BackingField: 5
+  <MaxAmplitudeGain>k__BackingField: 2
+  <MaxFrequencyGain>k__BackingField: 1.5
+  <Duration>k__BackingField: 0.1
+  <AimedNearClipPlane>k__BackingField: 0.01
+  <AimModeSwitchTime>k__BackingField: 0.18
+  <MinimalAimingOutTime>k__BackingField: 0.18
+  <ShoulderSwitchCurve>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 10
+      outSlope: 10
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.0725
+    - serializedVersion: 3
+      time: 0.2
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  <CrouchDitheringStartPitch>k__BackingField: 50
+  <CrouchDitheringFullPitch>k__BackingField: 70
+  <CrouchDitheringMaxAmount>k__BackingField: 0.85

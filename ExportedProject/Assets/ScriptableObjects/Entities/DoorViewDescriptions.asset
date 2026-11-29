@@ -1,0 +1,3069 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1508401584, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: DoorViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: door_single_glass_01
+    <HasGlass>k__BackingField: 1
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 72c7a478f27481a42aa94c18abbfea7a, type: 2}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3401b903c1cb8474b9ec671c50d6bbd3, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 44286ea954c4f7b4791b8bb2ab5c0e48, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_metal_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_metal_02
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_metal_03
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: sectional_door_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_wooden_02
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: fa192402061660a4182926e8e59a4623, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 0961618e9a765164cb721ebe1a04a52b, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_metal_05
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.50007004
+        value: 0.500105
+        inSlope: 2.2790983
+        outSlope: 2.2790983
+        weightedMode: 0
+        inWeight: 0.053896032
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.50007004
+        value: 0.500105
+        inSlope: 2.2790983
+        outSlope: 2.2790983
+        weightedMode: 0
+        inWeight: 0.053896032
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_wooden_03
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.4998791
+        value: 0.49981862
+        inSlope: 3.2913015
+        outSlope: 3.2913015
+        weightedMode: 0
+        inWeight: 0.03204596
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: fa192402061660a4182926e8e59a4623, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 0961618e9a765164cb721ebe1a04a52b, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_wooden_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.4998791
+        value: 0.49981862
+        inSlope: 3.2913015
+        outSlope: 3.2913015
+        weightedMode: 0
+        inWeight: 0.03204596
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: fa192402061660a4182926e8e59a4623, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 0961618e9a765164cb721ebe1a04a52b, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_key
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 02eb5d5d2c976ac4a8b730f8bffe1ced, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: bank_storage_door
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_double_metal_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_double_metal_02
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_double_metal_03
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_double_metal_05
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_metal_06_dark
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3401b903c1cb8474b9ec671c50d6bbd3, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 44286ea954c4f7b4791b8bb2ab5c0e48, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_metal_06_light
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3401b903c1cb8474b9ec671c50d6bbd3, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 44286ea954c4f7b4791b8bb2ab5c0e48, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_double_glass_01
+    <HasGlass>k__BackingField: 1
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 72c7a478f27481a42aa94c18abbfea7a, type: 2}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3401b903c1cb8474b9ec671c50d6bbd3, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 44286ea954c4f7b4791b8bb2ab5c0e48, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_double_wooden_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: fa192402061660a4182926e8e59a4623, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 0961618e9a765164cb721ebe1a04a52b, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_grid_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 86918adfeaddbfb4a9ea34b286cbfae1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 0b906425752044d43959c49b0373cd53, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_grid_02
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 86918adfeaddbfb4a9ea34b286cbfae1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 0b906425752044d43959c49b0373cd53, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_grid_02_blue
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 86918adfeaddbfb4a9ea34b286cbfae1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 0b906425752044d43959c49b0373cd53, type: 2}
+  - <Identified>k__BackingField:
+      _id: compound_wall_door_single_stone_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: compound_wall_door_single_metal_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: slider_door_test
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7297592426257500771
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 67d39e41d35666a44833e3922a068691, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 282c6d1edf72afc4fa627d9ded186331, type: 2}
+  - <Identified>k__BackingField:
+      _id: window_double_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7297592426257500771
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: e2ae5737e13dd9146987c105984bed9f, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7df88c4726c42ef45833774fdfb416b6, type: 2}
+  - <Identified>k__BackingField:
+      _id: window_slider_single_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7297592426257500771
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 67d39e41d35666a44833e3922a068691, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 282c6d1edf72afc4fa627d9ded186331, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_metal_02_basement
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_trailer
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: window_slider_single_02
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7297592426257500771
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1b1c2e58551dc0a4694e4d4fc92427f1, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 19bba753084896140b2439a7cde83901, type: 2}
+  - <Identified>k__BackingField:
+      _id: window_single_01
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7297592426257500771
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: e2ae5737e13dd9146987c105984bed9f, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7df88c4726c42ef45833774fdfb416b6, type: 2}
+  - <Identified>k__BackingField:
+      _id: door_single_glass_02
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3401b903c1cb8474b9ec671c50d6bbd3, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 44286ea954c4f7b4791b8bb2ab5c0e48, type: 2}
+  - <Identified>k__BackingField:
+      _id: draft_door_double_container
+    <HasGlass>k__BackingField: 0
+    <BreakSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <NameString>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 79088019579731968
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20678402786119680
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <CloseActionHint>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 20679676885651456
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <OpenAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CloseAnimationCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <WwiseSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+    <Open>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: d955be28bbf526f48b6bfe55d2d43a4a, type: 2}
+    <Close>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7f0702def86d1d949ab546d75360e224, type: 2}
+  <KinematicDoorWwiseSwitch>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 62c912b805001944381351d520d5fa63, type: 2}
+  _animatedGlass:
+    m_AssetGUID: 800991ce0332a3545affdf189b46d641
+    m_SubObjectName:
+    m_SubObjectType:
+  _animatedGlassFrame:
+    m_AssetGUID: ea734f77d6ca9084e9cf72a8aa383ea9
+    m_SubObjectName:
+    m_SubObjectType:
+  <AnimatedGlassTime>k__BackingField: 5000
+  references:
+    version: 2
+    RefIds: []

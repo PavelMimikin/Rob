@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1593915284, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: ReportReasonViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: abusive_behavior
+    <Label>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7450193401605574272
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - <Identified>k__BackingField:
+      _id: abusive_name
+    <Label>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7450193419364257409
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - <Identified>k__BackingField:
+      _id: cheating
+    <Label>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7450193451261939330
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - <Identified>k__BackingField:
+      _id: fraud
+    <Label>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7450193449785544323
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - <Identified>k__BackingField:
+      _id: spamming
+    <Label>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7450193463211511428
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <ReportReasonModalHeader>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+    m_TableEntryReference:
+      m_KeyId: 7450195487508450949
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <ReportReasonModalDescription>k__BackingField:
+    _localizedString:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7450195508974898822
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <ReportReasonModalSend>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+    m_TableEntryReference:
+      m_KeyId: 7458146201383784457
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <SettlementNameReportModalDescription>k__BackingField:
+    _localizedString:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 545063895332544512
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <SettlementNameReportReasonLabel>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+    m_TableEntryReference:
+      m_KeyId: 545113915436032000
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

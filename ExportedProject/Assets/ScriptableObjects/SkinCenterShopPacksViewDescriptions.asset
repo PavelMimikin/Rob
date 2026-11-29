@@ -1,0 +1,1381 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 39262963, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: SkinCenterShopPacksViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: drift_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000110
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000111
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.16202943, g: 0.06124607, b: 0.4125427, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.21, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.116970696, g: 0.13013652, b: 0.14995982, a: 1}
+      <RightArea>k__BackingField: 0.44
+      <RightPosition>k__BackingField: {x: 1.34, y: -0.28}
+    _backgroundSprite:
+      m_AssetGUID: 2e1c94415668d794a8950f2c7a6fb028
+      m_SubObjectName: ShopPack_Drift
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: f01182a0964c82c47bd6c27018da3eef
+      m_SubObjectName: ShopPack_Drift_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: streetkid_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524426229583896576
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524426233333604352
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.8784314, g: 0.23137255, b: 0.16078432, a: 1}
+      <LeftArea>k__BackingField: 0.84
+      <LeftPosition>k__BackingField: {x: -0.17, y: 0.97}
+      <RightColor>k__BackingField: {r: 0.30588236, g: 0.24705882, b: 0.34901962, a: 1}
+      <RightArea>k__BackingField: 2.52
+      <RightPosition>k__BackingField: {x: 0.97, y: 0.09}
+    _backgroundSprite:
+      m_AssetGUID: 79215121e80c3a14889d308830affe28
+      m_SubObjectName: ShopPack_Streetkid
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: b98d07d131f693948bd579e85fdeefee
+      m_SubObjectName: ShopPack_Streetkid_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: vengeance_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524407313516126208
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524407465547063296
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.33333334, g: 0.1882353, b: 0.050980393, a: 1}
+      <LeftArea>k__BackingField: 0.52
+      <LeftPosition>k__BackingField: {x: -0.16, y: 0.73}
+      <RightColor>k__BackingField: {r: 0.9607843, g: 0.28235295, b: 0.2784314, a: 1}
+      <RightArea>k__BackingField: 1.57
+      <RightPosition>k__BackingField: {x: 1.11, y: -0.05}
+    _backgroundSprite:
+      m_AssetGUID: c61cc35cece31bf40959f943eec34246
+      m_SubObjectName: ShopPack_Vengeance
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 645340dc9fab77e489249e018597d404
+      m_SubObjectName: ShopPack_Vengeance_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: kingpin_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524493220747337728
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524493262270947328
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.07058824, g: 0.105882354, b: 0.10980392, a: 1}
+      <LeftArea>k__BackingField: 0.81
+      <LeftPosition>k__BackingField: {x: -0.29, y: 0.73}
+      <RightColor>k__BackingField: {r: 0.6117647, g: 0.69411767, b: 0.7490196, a: 1}
+      <RightArea>k__BackingField: 4
+      <RightPosition>k__BackingField: {x: 1.01, y: 0.12}
+    _backgroundSprite:
+      m_AssetGUID: 5dae6ef027a9d6a4fa4604981eacd854
+      m_SubObjectName: ShopPack_Kingpin
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: cb3e07304e385b54492af5a40fd6165b
+      m_SubObjectName: ShopPack_Kingpin_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: desert_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524426337272651776
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524426369472323584
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.9529412, g: 0.7254902, b: 0.9529412, a: 1}
+      <LeftArea>k__BackingField: 1.5
+      <LeftPosition>k__BackingField: {x: -0.17, y: 0.96}
+      <RightColor>k__BackingField: {r: 0.7254902, g: 0.43529412, b: 0.23529412, a: 1}
+      <RightArea>k__BackingField: 1.81
+      <RightPosition>k__BackingField: {x: 0.97, y: 0.09}
+    _backgroundSprite:
+      m_AssetGUID: 7aa40c75d9ee42c48bdc75ca7d8e8193
+      m_SubObjectName: ShopPack_Desert
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 2ee3d7b25b9f2514ba7aa32131fc4feb
+      m_SubObjectName: ShopPack_Desert_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: apex_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524407647814737920
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524407669885165568
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 7286302c23d16c244851769cd99143cd
+      m_SubObjectName: ShopPack_Apex
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 9e82dc895ef076b4e9b33a657f74fd37
+      m_SubObjectName: ShopPack_Apex_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: hooligan_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524426400241737728
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524426434811191296
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.5188679, g: 0.27188548, b: 0.20314167, a: 1}
+      <LeftArea>k__BackingField: 1.01
+      <LeftPosition>k__BackingField: {x: -0.04, y: 0.73}
+      <RightColor>k__BackingField: {r: 0.24470451, g: 0.27765965, b: 0.4433962, a: 1}
+      <RightArea>k__BackingField: 3.22
+      <RightPosition>k__BackingField: {x: 0.91, y: 0.05}
+    _backgroundSprite:
+      m_AssetGUID: 4b0b357fb768c25448bea1dbc44c91d7
+      m_SubObjectName: ShopPack_Hooligan
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 882fdb1c8dffb004eb3c271a4875d451
+      m_SubObjectName: ShopPack_Hooligan_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: agent_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000103
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000104
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.07058824, g: 0.105882354, b: 0.10980392, a: 1}
+      <LeftArea>k__BackingField: 0.81
+      <LeftPosition>k__BackingField: {x: -0.29, y: 0.73}
+      <RightColor>k__BackingField: {r: 0.37123778, g: 0.42326775, b: 0.45641106, a: 1}
+      <RightArea>k__BackingField: 4
+      <RightPosition>k__BackingField: {x: 1.01, y: 0.12}
+    _backgroundSprite:
+      m_AssetGUID: 9a9299005b2366643b5b010ac02a4651
+      m_SubObjectName: ShopPack_Agents
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 3791ed9d5e8ccbf4eacda0941e04cfb8
+      m_SubObjectName: ShopPack_Agents_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: red_hill_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000105
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000106
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.33333334, g: 0.1882353, b: 0.050980393, a: 1}
+      <LeftArea>k__BackingField: 0.52
+      <LeftPosition>k__BackingField: {x: -0.16, y: 0.73}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 1.57
+      <RightPosition>k__BackingField: {x: 1.11, y: -0.05}
+    _backgroundSprite:
+      m_AssetGUID: bcaa46e8ba9948d428e44ae174e87947
+      m_SubObjectName: ShopPack_RedHill
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 8d73fb5c4f3c110419a6b6fb8845703a
+      m_SubObjectName: ShopPack_RedHill_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: hustle_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000101
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000102
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.12213881, g: 0.31854683, b: 0.5583406, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.07036011, g: 0.10702311, b: 0.10946172, a: 1}
+      <RightArea>k__BackingField: 0.9
+      <RightPosition>k__BackingField: {x: 0.85, y: -0.11}
+    _backgroundSprite:
+      m_AssetGUID: b01a6b99226d3a84bb43d9088c6c274f
+      m_SubObjectName: ShopPack_Bikers
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 958b08ad6e025474ab1b718b0bfbb2f8
+      m_SubObjectName: ShopPack_Bikers_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: cozy_pink_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000112
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000113
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.30498737, g: 0.4125427, b: 0.6444799, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.8307701, g: 0.3467041, b: 0.6444799, a: 1}
+      <RightArea>k__BackingField: 1.41
+      <RightPosition>k__BackingField: {x: 0.99, y: -0.06}
+    _backgroundSprite:
+      m_AssetGUID: 1aa9601700425f04eadda7cb75952a93
+      m_SubObjectName: ShopPack_Kawai
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: aa8f3beae84b3994a8e4b6243dc3ff8f
+      m_SubObjectName: ShopPack_Kawai_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: line_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000108
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000109
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.11443538, g: 0.095307484, b: 0.16826946, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.23455065, g: 0.17788847, b: 0.2831488, a: 1}
+      <RightArea>k__BackingField: 2.38
+      <RightPosition>k__BackingField: {x: 0.99, y: 0}
+    _backgroundSprite:
+      m_AssetGUID: c4d6b69ada79fc747a95f6de06ae37bd
+      m_SubObjectName: ShopPack_Redline
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: b52015482ad21ad46b677c39745ab72d
+      m_SubObjectName: ShopPack_Redline_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: gasoline_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524401694528692224
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524401747817324544
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.23529412, g: 0.1882353, b: 0.69803923, a: 1}
+      <LeftArea>k__BackingField: 1.5
+      <LeftPosition>k__BackingField: {x: -0.11, y: 0.84}
+      <RightColor>k__BackingField: {r: 0.44313726, g: 0.21568628, b: 0.44313726, a: 1}
+      <RightArea>k__BackingField: 1.27
+      <RightPosition>k__BackingField: {x: 0.97, y: 0.24}
+    _backgroundSprite:
+      m_AssetGUID: 05188fb0fc9c9b7449f1f9997e6ece93
+      m_SubObjectName: ShopPack_Gasoline
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 659909e5008e33048bc8550b8d98b038
+      m_SubObjectName: ShopPack_Gasoline_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: wooden_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524407059362275328
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 524407079826284544
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.28627452, g: 0.24313726, b: 0.5568628, a: 1}
+      <LeftArea>k__BackingField: 0.39
+      <LeftPosition>k__BackingField: {x: -0.68, y: 0.89}
+      <RightColor>k__BackingField: {r: 0.72156864, g: 0.4, b: 0.1882353, a: 1}
+      <RightArea>k__BackingField: 2.7
+      <RightPosition>k__BackingField: {x: 0.97, y: 0.12}
+    _backgroundSprite:
+      m_AssetGUID: 0a71d676604231240aaae3b7d8c81aee
+      m_SubObjectName: ShopPack_Wooden
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 1c7fe153623d9754ba55c68c5fb7544a
+      m_SubObjectName: ShopPack_Wooden_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_16_type_1_paint_2_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7350862273447513105
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 7286302c23d16c244851769cd99143cd
+      m_SubObjectName: ShopPack_Apex
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 1410a9e02c1d64d439ab09a44c68186c
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_17_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 221513743601725440
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 6bdfbe9e55cb24d44ace89872ed9f0f0
+      m_SubObjectName: ShopPack_MaskPennywise
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: a7837cc84d360ae41ada80e093198dfb
+      m_SubObjectName: ShopPack_MaskPennywise_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_18_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 221513744289591296
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.1254902, g: 0.25490198, b: 0.5372549, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.25882354, g: 0.101960786, b: 0.5294118, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: f6b1462608d03c14e8a03de779b0895d
+      m_SubObjectName: ShopPack_MaskGoldJaw
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: eda392183c2fbfe42b5f3f3e87c85460
+      m_SubObjectName: ShopPack_MaskGoldJaw_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_21_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 221513849247854592
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.590619, g: 0.31854683, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.86
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.8148468, g: 0.32777813, b: 0.10946172, a: 1}
+      <RightArea>k__BackingField: 1.45
+      <RightPosition>k__BackingField: {x: 1.07, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 1573d5f275f579b438eb803e98a6c142
+      m_SubObjectName: ShopPack_MaskUnicorn
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 99de2dda83ec3074689b3505d52d35ca
+      m_SubObjectName: ShopPack_MaskUnicorn_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_13_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 221513333587537920
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.30054384, g: 0.04091521, b: 0.046665095, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.57758063, g: 0.21952623, b: 0, a: 1}
+      <RightArea>k__BackingField: 1.17
+      <RightPosition>k__BackingField: {x: 1.25, y: 0.13}
+    _backgroundSprite:
+      m_AssetGUID: 81bc39ed44f0f804b947cd8ea012a394
+      m_SubObjectName: ShopPack_MaskVenice
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 80a574be7b78bb94fb58826a2ce53643
+      m_SubObjectName: ShopPack_MaskVenice_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_9_type_1_paint_3_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 221513212313432064
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.09989874, g: 0.111932434, b: 0.14126332, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.13563336, g: 0.07618539, b: 0.22696589, a: 1}
+      <RightArea>k__BackingField: 1.04
+      <RightPosition>k__BackingField: {x: 1.08, y: -0.1}
+    _backgroundSprite:
+      m_AssetGUID: 9a9c218db859db64f8e29f6877931810
+      m_SubObjectName: ShopPack_MaskVenom
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 17de90be7e90f6945bda70f1f1f84103
+      m_SubObjectName: ShopPack_MaskVenom_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_6_type_1_paint_2_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 221512903289696256
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.1878208, g: 0.13843165, b: 0.11953845, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.6444799, g: 0.13286836, b: 0.082282715, a: 1}
+      <RightArea>k__BackingField: 1.31
+      <RightPosition>k__BackingField: {x: 1.14, y: -0.02}
+    _backgroundSprite:
+      m_AssetGUID: 99fb75359df68164aa90cb476219c75a
+      m_SubObjectName: ShopPack_MaskWelding
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 5e096dbaaf979274aa9c82ecc6937976
+      m_SubObjectName: ShopPack_MaskWelding_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_12_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 221513332845146112
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.13725491, g: 0, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: d1384cbb0e7cd0e4aa8c7e54fe1fab74
+      m_SubObjectName: ShopPack_MaskMonkey
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: b67f2e5347925d342b26da37f0a098bb
+      m_SubObjectName: ShopPack_MaskMonkey_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_15_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 221513335152013312
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.056128494, g: 0.056128494, b: 0.056128494, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5840786, g: 0.20507877, b: 0.06847818, a: 1}
+      <RightArea>k__BackingField: 1.47
+      <RightPosition>k__BackingField: {x: 1.01, y: -0.06}
+    _backgroundSprite:
+      m_AssetGUID: ca91297b302e85349a2414298403ff60
+      m_SubObjectName: ShopPack_MaskGoldenSkull
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 396346d98c31f7f46af7ce9b58c15404
+      m_SubObjectName: ShopPack_MaskGoldenSkull_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_36_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7350865034289400854
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 0f7b1e81ba91d0646a20aded3f14512a
+      m_SubObjectName: ShopPack_MaskCapYokel
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 9a472a55aec88c64abf915071c64eb97
+      m_SubObjectName: ShopPack_MaskCapYokel_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: mask_33_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7350864957445557268
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.1470273, g: 0.21586053, b: 0.35640025, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.29813182, g: 0.08321467, b: 0.3207547, a: 1}
+      <RightArea>k__BackingField: 1.74
+      <RightPosition>k__BackingField: {x: 0.92, y: -0.17}
+    _backgroundSprite:
+      m_AssetGUID: d4e9e596bc504ec4a9f30376927d7c95
+      m_SubObjectName: ShopPack_MaskWhiteBalaclava
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 89a712efdcbf8f446a20c223c2d09c09
+      m_SubObjectName: ShopPack_MaskWhiteBalaclava_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: bag_26_type_1_paint_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7350870392865082411
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 7286302c23d16c244851769cd99143cd
+      m_SubObjectName: ShopPack_Apex
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 23df47f6f56242f4095fd42ee959457b
+      m_SubObjectName:
+      m_SubObjectType:
+  - <Identified>k__BackingField:
+      _id: cb_45_s_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7434176747524378623
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 7286302c23d16c244851769cd99143cd
+      m_SubObjectName: ShopPack_Apex
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: dbf6c4f511349074bbddde63cf585c05
+      m_SubObjectName: cb_45_s_1
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: dp_9_s_2_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7434176792436985871
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.81960785, g: 0.31764707, b: 0.05882353, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 1.23
+      <RightPosition>k__BackingField: {x: 1.07, y: -0.14}
+    _backgroundSprite:
+      m_AssetGUID: 1d510226b28f7f646909d9691f4ad879
+      m_SubObjectName: ShopPack_GunDp9Fire
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 25b49c8b2f0bb1949b3d18620b513773
+      m_SubObjectName: ShopPack_GunDp9Fire_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: ap_scalar_s_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7434176767195664391
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.9137255, g: 0.3764706, b: 0.09803922, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.2627451, g: 0.2627451, b: 0.2627451, a: 1}
+      <RightArea>k__BackingField: 1.94
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 3bfc35a04eb95d14bb063d1920b9b942
+      m_SubObjectName: ShopPack_GunScalarPredator
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 2e15adcccdfb6704c97317f032c5d982
+      m_SubObjectName: ShopPack_GunScalarPredator_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: pdw_90_s_5_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7475849500027310328
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 7286302c23d16c244851769cd99143cd
+      m_SubObjectName: ShopPack_Apex
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: dbf6c4f511349074bbddde63cf585c05
+      m_SubObjectName: pdw_90_s_5
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: pdw_90_s_7_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 518218706255257600
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0.1811643, g: 0.116970696, b: 0.50888145, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5647117, g: 0.12477186, b: 0.11953845, a: 1}
+      <RightArea>k__BackingField: 1.45
+      <RightPosition>k__BackingField: {x: 1.12, y: -0.06}
+    _backgroundSprite:
+      m_AssetGUID: 2b10a5aba4a717149a56c7b198154068
+      m_SubObjectName: ShopPack_GunPdw90Mirage
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 5a1c38901c917f44d9177205b06d5f6e
+      m_SubObjectName: ShopPack_GunPdw90Mirage_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: drm_14_s_4_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7434176839811649576
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 7286302c23d16c244851769cd99143cd
+      m_SubObjectName: ShopPack_Apex
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: dbf6c4f511349074bbddde63cf585c05
+      m_SubObjectName: drm_14_s_4
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: rc_556_s_2_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7434176812489953306
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 7286302c23d16c244851769cd99143cd
+      m_SubObjectName: ShopPack_Apex
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: dbf6c4f511349074bbddde63cf585c05
+      m_SubObjectName: rc_556_s_2
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: rc_556_s_1_pack
+    <Header>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7434176811034529817
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Description>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 748100000000000107
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <Gradient>k__BackingField:
+      <LeftColor>k__BackingField: {r: 0, g: 0.31764707, b: 1, a: 1}
+      <LeftArea>k__BackingField: 0.9
+      <LeftPosition>k__BackingField: {x: -0.23, y: 0.9}
+      <RightColor>k__BackingField: {r: 0.5294118, g: 0.12784272, b: 0.10196077, a: 1}
+      <RightArea>k__BackingField: 2.15
+      <RightPosition>k__BackingField: {x: 0.99, y: 0.04}
+    _backgroundSprite:
+      m_AssetGUID: 7ccb381b683bfb849b500378db4d07d4
+      m_SubObjectName: ShopPack_GunRcStars
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    _itemSprite:
+      m_AssetGUID: 92aff552e6843de4ba8a74bdcd8bf998
+      m_SubObjectName: ShopPack_GunRcStars_Small
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  <LastMinForAttentionTimer>k__BackingField: 30
+  <WidgetCarouselDurations>k__BackingField:
+    <ShowDuration>k__BackingField: 7
+    <SwitchDuration>k__BackingField: 0.3
+  <WidgetMaxPacks>k__BackingField: 5
+  <BuyShopPackButtonText>k__BackingField:
+    _localizedString:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 520777078224633856
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <TimerIsOverButtonText>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+    m_TableEntryReference:
+      m_KeyId: 520793163980259328
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <GoToPackButtonText>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+    m_TableEntryReference:
+      m_KeyId: 525301847000000002
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <SetPacksTimerTooltipTitle>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+    m_TableEntryReference:
+      m_KeyId: 525301847000000001
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <SetPacksTimerTooltipDescription>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+    m_TableEntryReference:
+      m_KeyId: 525301847000000000
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <ShopPackSquareSize>k__BackingField: {x: 140, y: 140}
+  <ShopPackRectangleSize>k__BackingField: {x: 230, y: 140}
+  <PackPreviewContentPadding>k__BackingField: 72
+  <PackPreviewContentSpacing>k__BackingField: 16
+  _cellSizes:
+  - <Type>k__BackingField:
+      _id: head
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -10, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: hair
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -6, y: -6}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: beard
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -4, y: -4}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: mark
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -10, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: body
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: mask
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -16, y: -16}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: bag
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: 0, y: 0}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  - <Type>k__BackingField:
+      _id: keychain
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -20, y: -20}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: -6}
+  - <Type>k__BackingField:
+      _id: tattoo
+    <CellDescription>k__BackingField:
+      <ImageSizeDelta>k__BackingField: {x: -10, y: -10}
+      <ImagePivot>k__BackingField: {x: 0.5, y: 0}
+      <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <EmotionsCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -12, y: -12}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <CarCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: 0, y: 0}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <HelicopterCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: 60, y: 0}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <WeaponCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -26, y: 26}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <WeaponHandgunCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -40, y: -40}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <CryptoCoinsCell>k__BackingField:
+    <ImageSizeDelta>k__BackingField: {x: -50, y: -50}
+    <ImagePivot>k__BackingField: {x: 0.5, y: 0.5}
+    <ImageAnchoredPosition>k__BackingField: {x: 0, y: 0}
+  <MultiGradientShader>k__BackingField: {fileID: 4800000, guid: 300dd33c3981d2b48a0266719a1173ad, type: 3}
+  <RevealShineFxMat>k__BackingField: {fileID: 2100000, guid: 946c13c3784be614b8808525f3b1591c, type: 2}
+  <RevealShineFxSettings>k__BackingField:
+    ShineSprite: {fileID: 0}
+    Blend: 0
+    Color:
+      Guid: 4c56f6e4-03c9-43ab-aa4e-d8de8bd5e7b5
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0.6
+      IsOverrideAlpha: 1
+    Angle: -130
+    Width: 0.13
+    Softness: 0.339
+    Intensity: 0.85
+    Duration: 0.6
+    ProgressCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 2
+        outSlope: 2
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  <PreviewBackgroundBlurMat>k__BackingField: {fileID: 2100000, guid: 5c0321470f12a5a40825d82722d84811, type: 2}
+  references:
+    version: 2
+    RefIds: []

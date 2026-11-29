@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2014794039, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: CargoOpenWorkbenchAdditionalSlotUpgradeViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: clamp
+    <SlotView>k__BackingField:
+      <Group>k__BackingField:
+        _guid: 8081d4ac-9ed5-460f-be1f-4975271b1dc2
+      <Sprite>k__BackingField: {fileID: 21300000, guid: 98405bcdc4804e245b35d5de2c8ed905, type: 2}
+      <MiniTooltipTitle>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 243556862565011456
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - <Identified>k__BackingField:
+      _id: weigher
+    <SlotView>k__BackingField:
+      <Group>k__BackingField:
+        _guid: 8081d4ac-9ed5-460f-be1f-4975271b1dc2
+      <Sprite>k__BackingField: {fileID: 21300000, guid: e1e18e092c54b6f49a8f197039d2b99a, type: 2}
+      <MiniTooltipTitle>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7452233407761271272
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

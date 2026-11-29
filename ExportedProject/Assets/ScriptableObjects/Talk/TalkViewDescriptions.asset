@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1171038212, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: TalkViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - Identified:
+      _id: igla
+    Roles:
+    - _id: prisoner
+    Graph: {fileID: 11400000, guid: 2335c8fae762b8e4a9730381b50877dd, type: 2}
+  - Identified:
+      _id: lenny
+    Roles:
+    - _id: hubber
+    Graph: {fileID: 11400000, guid: 94ad44ea45becd84c90d9a585c78eaab, type: 2}
+  - Identified:
+      _id: officer
+    Roles:
+    - _id: citizen
+    - _id: cop
+    Graph: {fileID: 11400000, guid: 665541175addf9a44b8480e96adbe645, type: 2}
+  - Identified:
+      _id: mini_market
+    Roles:
+    - _id: citizen
+    Graph: {fileID: 11400000, guid: b39d5c92d7d88cd49920e9dd5a8b663b, type: 2}
+  - Identified:
+      _id: gas_station
+    Roles:
+    - _id: citizen
+    Graph: {fileID: 11400000, guid: 4f7621bc71f800a4ca5227008d305e97, type: 2}
+  - Identified:
+      _id: electronic_store
+    Roles:
+    - _id: citizen
+    Graph: {fileID: 11400000, guid: 33d497e47f16415488ee2fbd8a79ba16, type: 2}
+  - Identified:
+      _id: pharmacy
+    Roles:
+    - _id: citizen
+    Graph: {fileID: 11400000, guid: 4d854d91c9473d5448ad8430591c9476, type: 2}
+  - Identified:
+      _id: cafe
+    Roles:
+    - _id: citizen
+    Graph: {fileID: 11400000, guid: 2bb759102346ad94499995ec4614cdd2, type: 2}
+  - Identified:
+      _id: equip_shop
+    Roles:
+    - _id: citizen
+    Graph: {fileID: 11400000, guid: e90ffb87ba6968840a1ca895d4ae67c4, type: 2}
+  - Identified:
+      _id: weapon_shop
+    Roles:
+    - _id: citizen
+    Graph: {fileID: 11400000, guid: 4223d4b038d06824fabab8e6d331d0de, type: 2}
+  - Identified:
+      _id: bank
+    Roles:
+    - _id: citizen
+    Graph: {fileID: 11400000, guid: b2dc8c11e083bf24ebce63fef746b692, type: 2}
+  - Identified:
+      _id: None
+    Roles: []
+    Graph: {fileID: 0}
+  <TalkTemplate>k__BackingField:
+    _localizedString:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7439598014243066007
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <MillisecDelayShowVariants>k__BackingField: 500
+  <MillisecForOneSymbol>k__BackingField: 15
+  <DefaultTextSize>k__BackingField: 18
+  <LocalizedTextSize>k__BackingField: 24
+  _fade:
+    Value: {x: 60.642567, y: 98.594376}
+  references:
+    version: 2
+    RefIds: []

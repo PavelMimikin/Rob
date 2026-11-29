@@ -1,0 +1,3521 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -570643596, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: MapMarkerViewDescriptions
+  m_EditorClassIdentifier:
+  <KeyboardMouseIconScaleOnBorder>k__BackingField: 0.7
+  <TouchIconScaleOnBorder>k__BackingField: 0.8
+  _markers:
+  - id: None
+    <Marker>k__BackingField: -1
+    <Sprite>k__BackingField: {fileID: 0}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.19
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.23
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 0
+    <CanCreateMapInfoMarker>k__BackingField: 0
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Player
+    <Marker>k__BackingField: 0
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 2df4168b9f874cd47a122ac142824ca5, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 95e4198c-e79f-4a4d-a7d6-7894e7e63801
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.15
+    <TouchMinimapScale>k__BackingField: 0.5
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 100
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: SecurityAlarm
+    <Marker>k__BackingField: 1
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 36377a13fbc81d14d8879cd9638b0f95, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: fca74e23-630e-48c5-91ff-d7c74881df8c
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.16
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 1
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 95
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Car
+    <Marker>k__BackingField: 2
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 537938f27d74c40489c91e4b7f289160, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 95e4198c-e79f-4a4d-a7d6-7894e7e63801
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 94
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PartyCar
+    <Marker>k__BackingField: 7
+    <Sprite>k__BackingField: {fileID: 21300000, guid: da4cee30a8e86da47923a8b323e66fe4, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 16ff2319-ed36-4459-a660-2eba52301937
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 94
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CopCar
+    <Marker>k__BackingField: 23
+    <Sprite>k__BackingField: {fileID: 21300000, guid: da4cee30a8e86da47923a8b323e66fe4, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: a8ffb8f4-b334-43c7-ae2e-60e2b38fa5d6
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 93
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Quest
+    <Marker>k__BackingField: 5
+    <Sprite>k__BackingField: {fileID: 21300000, guid: e07baa448457e5f4d8bf457cc9e59457, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 05c6081c-0990-4f79-a562-d3bb6c928f65
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.24
+    <KeyboardMouseMinimapScale>k__BackingField: 0.8
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 1.3
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 95
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: SpawnCar
+    <Marker>k__BackingField: 6
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 71dd7b8317605f94d9e598c9aa76373c, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.13
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: SpawnHelicopter
+    <Marker>k__BackingField: 64
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 4c46a486a02b78543ac9956603750131, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.13
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Sherif
+    <Marker>k__BackingField: 9
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 6ff5d494b3bb3f942b7867156725bde3, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.22
+    <TouchMinimapScale>k__BackingField: 1
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Trader
+    <Marker>k__BackingField: 10
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 270da828a95020649b368ff49e2ca49f, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0
+    <KeyboardMouseMinimapScale>k__BackingField: 0
+    <TouchScale>k__BackingField: 0
+    <TouchMinimapScale>k__BackingField: 0
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 55
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CopCharacter
+    <Marker>k__BackingField: 11
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 8531059a7ced5cb4c90f249766d3a237, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: a8ffb8f4-b334-43c7-ae2e-60e2b38fa5d6
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.09
+    <KeyboardMouseMinimapScale>k__BackingField: 0.45
+    <TouchScale>k__BackingField: 0.09
+    <TouchMinimapScale>k__BackingField: 0.45
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 97
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CitizenCharacter
+    <Marker>k__BackingField: 12
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 5afcba48223895044bad517ddf3d10ca, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 95e4198c-e79f-4a4d-a7d6-7894e7e63801
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.1
+    <KeyboardMouseMinimapScale>k__BackingField: 0.4
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 96
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: RobberCharacter
+    <Marker>k__BackingField: 13
+    <Sprite>k__BackingField: {fileID: 21300000, guid: ee7a482808ca4aa4ab9990e11fe4fc2e, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: fca74e23-630e-48c5-91ff-d7c74881df8c
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.09
+    <KeyboardMouseMinimapScale>k__BackingField: 0.45
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 98
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: StarMarkerModel
+    <Marker>k__BackingField: 14
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 36377a13fbc81d14d8879cd9638b0f95, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: fca74e23-630e-48c5-91ff-d7c74881df8c
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 90
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: RefillCopAmmo
+    <Marker>k__BackingField: 15
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 94df5773b62d1214cb2b6e1e18d61886, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.2
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.22
+    <TouchMinimapScale>k__BackingField: 1
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PartyMember
+    <Marker>k__BackingField: 16
+    <Sprite>k__BackingField: {fileID: 21300000, guid: d0513b269bada9545baaf932abe10143, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: fc2f2173-881c-4afc-a697-4ba3034cb068
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.15
+    <TouchMinimapScale>k__BackingField: 0.55
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 99
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: RobberyPlaceContainer
+    <Marker>k__BackingField: 17
+    <Sprite>k__BackingField: {fileID: 21300000, guid: c9e8754e62a4d294db63e16992336218, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 05c6081c-0990-4f79-a562-d3bb6c928f65
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.2
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 1
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 75
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: RobberyPlaceWarehouse
+    <Marker>k__BackingField: 18
+    <Sprite>k__BackingField: {fileID: 21300000, guid: c9e8754e62a4d294db63e16992336218, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 05c6081c-0990-4f79-a562-d3bb6c928f65
+      OriginalColor: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.2
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 1
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 75
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PartyMemberArrested
+    <Marker>k__BackingField: 19
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 9758f9cdd7516c94da063145f4cb1ae0, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: fca74e23-630e-48c5-91ff-d7c74881df8c
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 94
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Call
+    <Marker>k__BackingField: 21
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 36377a13fbc81d14d8879cd9638b0f95, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: fca74e23-630e-48c5-91ff-d7c74881df8c
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 1
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 90
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PartyMemberKnockout
+    <Marker>k__BackingField: 22
+    <Sprite>k__BackingField: {fileID: 21300000, guid: ab216d3057266d7448b2cb80c7bead89, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 94
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Cafe
+    <Marker>k__BackingField: 36
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 1b31ed5ba30b89444b451f2af7245b15, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.22
+    <TouchMinimapScale>k__BackingField: 1
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CarShop
+    <Marker>k__BackingField: 37
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 752f3fea7ba61224ea60c892b817b148, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0
+    <KeyboardMouseMinimapScale>k__BackingField: 0
+    <TouchScale>k__BackingField: 0
+    <TouchMinimapScale>k__BackingField: 0
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Police
+    <Marker>k__BackingField: 38
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 29b817da6881ba84c9e61aac565c7807, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: a8ffb8f4-b334-43c7-ae2e-60e2b38fa5d6
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Hospital
+    <Marker>k__BackingField: 39
+    <Sprite>k__BackingField: {fileID: 21300000, guid: e0b2504772e328647b57ad28a8902db5, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Hotel
+    <Marker>k__BackingField: 40
+    <Sprite>k__BackingField: {fileID: 21300000, guid: c79824832131bdb49958320e86f91e18, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.3
+    <TouchMinimapScale>k__BackingField: 0.6
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: WeaponStore
+    <Marker>k__BackingField: 41
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 140405275d53daa42a616d7168e10c44, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: EquipmentStore
+    <Marker>k__BackingField: 42
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 54dc8c1f6e291f049af4e103c8de5a97, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Minishop
+    <Marker>k__BackingField: 43
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 727a7a50b877c1a4cac793afdd8e59dd, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.22
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Jewelry
+    <Marker>k__BackingField: 44
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 832a6a34abac0944282e0eab4f6f8500, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: StripClub
+    <Marker>k__BackingField: 45
+    <Sprite>k__BackingField: {fileID: 21300000, guid: b66f4f56ea4705c4a89a243960f7bd62, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Gas
+    <Marker>k__BackingField: 46
+    <Sprite>k__BackingField: {fileID: 21300000, guid: db66380a22a66464dbca1595b793878f, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Pharmacy
+    <Marker>k__BackingField: 47
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 9e4a4b3cdc0ed9d42897ab9634e97e7c, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: House
+    <Marker>k__BackingField: 48
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 7239260e5d13dc54aa8a74fa8501c879, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.21
+    <TouchMinimapScale>k__BackingField: 0.75
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Museum
+    <Marker>k__BackingField: 49
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 7cabb34bf2dde5f4e8ea1d84c520cac7, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.3
+    <TouchMinimapScale>k__BackingField: 0.6
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Bank
+    <Marker>k__BackingField: 50
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 41ff54f4b4f75e94589014ba545d08af, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.3
+    <TouchMinimapScale>k__BackingField: 0.6
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: ElectronicStore
+    <Marker>k__BackingField: 51
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 7817eb0792ef40d4ca90a24428d3b8eb, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: TapMarker
+    <Marker>k__BackingField: 54
+    <Sprite>k__BackingField: {fileID: 21300000, guid: cf647d25b87908642a878b3a1a0daef7, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 21300000, guid: fd82693435d50c44eb5309262319bd11, type: 2}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 100
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CustomMarker
+    <Marker>k__BackingField: 55
+    <Sprite>k__BackingField: {fileID: 21300000, guid: cf647d25b87908642a878b3a1a0daef7, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 21300000, guid: fd82693435d50c44eb5309262319bd11, type: 2}
+    _color:
+      Guid: 95e4198c-e79f-4a4d-a7d6-7894e7e63801
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 1
+    <VisibilityLevel>k__BackingField: 0
+    priority: 100
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: BankAlarm
+    <Marker>k__BackingField: 56
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 41ff54f4b4f75e94589014ba545d08af, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: d0f3cfed-49f5-4f2b-8453-c5d1a91968ca
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.25
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 90
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CargoExchanger
+    <Marker>k__BackingField: 60
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 44c5131e674555547ac82ffde219d502, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: d0515eaf-cae9-42a2-a135-fef2c297c24c
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.19
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.23
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 75
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7435587526412783698
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7435587571413471315
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CashLoot
+    <Marker>k__BackingField: 118
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 41cc02f98306c6e4b8f4d3c4c0ba2668, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: f0dac4c5-d501-43c5-8f2f-7d562374fded
+      OriginalColor: {r: 0.77254903, g: 0.9843137, b: 0.19215687, a: 1}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.23
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.26
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 75
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7435590097307226198
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7435590146590298199
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Helicopter
+    <Marker>k__BackingField: 65
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 7bd46a17e0355504d8a4df8f984d171e, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 95e4198c-e79f-4a4d-a7d6-7894e7e63801
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 94
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PartyHelicopter
+    <Marker>k__BackingField: 66
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 58aed5eb3ba7d494d9dc9d280ddd5952, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 95e4198c-e79f-4a4d-a7d6-7894e7e63801
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 94
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CopHelicopter
+    <Marker>k__BackingField: 68
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 58aed5eb3ba7d494d9dc9d280ddd5952, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: a8ffb8f4-b334-43c7-ae2e-60e2b38fa5d6
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 93
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PlayersPlot
+    <Marker>k__BackingField: 69
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 7239260e5d13dc54aa8a74fa8501c879, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 95e4198c-e79f-4a4d-a7d6-7894e7e63801
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.13
+    <KeyboardMouseMinimapScale>k__BackingField: 0.4
+    <TouchScale>k__BackingField: 0.22
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: SmallHotel
+    <Marker>k__BackingField: 58
+    <Sprite>k__BackingField: {fileID: 21300000, guid: bcebf90fb09f3d94d8397a352db51bbd, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: SettlementTrader
+    <Marker>k__BackingField: 70
+    <Sprite>k__BackingField: {fileID: 21300000, guid: ace920dfb1d0ea347adbe86cb76fe175, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.22
+    <TouchMinimapScale>k__BackingField: 1
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Parking
+    <Marker>k__BackingField: 71
+    <Sprite>k__BackingField: {fileID: 21300000, guid: ad47787b6e65e1a4891a1bf0701807c9, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CharacterPlot
+    <Marker>k__BackingField: 73
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 7239260e5d13dc54aa8a74fa8501c879, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.13
+    <KeyboardMouseMinimapScale>k__BackingField: 0.4
+    <TouchScale>k__BackingField: 0.22
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: DrugLab
+    <Marker>k__BackingField: 74
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 917381c4f7529424498ad0872ae341b7, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.3
+    <TouchMinimapScale>k__BackingField: 0.6
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 75
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: BuyCargo
+    <Marker>k__BackingField: 75
+    <Sprite>k__BackingField: {fileID: 21300000, guid: ed36432bac69b414aa698fd6e923d4ac, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.13
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7435589107690557524
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7435589155409154133
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: MethLab
+    <Marker>k__BackingField: 76
+    <Sprite>k__BackingField: {fileID: 21300000, guid: a25f32f328485b1439704d53379b9cbe, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0
+    <KeyboardMouseMinimapScale>k__BackingField: 0
+    <TouchScale>k__BackingField: 0
+    <TouchMinimapScale>k__BackingField: 0
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: ClanBattleFlagAttack
+    <Marker>k__BackingField: 78
+    <Sprite>k__BackingField: {fileID: 21300000, guid: dffd246176869094fbf88c0f1fda53e7, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: fca74e23-630e-48c5-91ff-d7c74881df8c
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.16
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 80
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: ClanBattleFlagDefend
+    <Marker>k__BackingField: 79
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 999115ca28bba124680e922db8d67a89, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: a8ffb8f4-b334-43c7-ae2e-60e2b38fa5d6
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.16
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 80
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: ClanBattleMyArea
+    <Marker>k__BackingField: 80
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 9ce889e776f92e348a2b99fd24da55c9, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: a8ffb8f4-b334-43c7-ae2e-60e2b38fa5d6
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.21
+    <KeyboardMouseMinimapScale>k__BackingField: 0.65
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 80
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: ClanBattleEnemyArea
+    <Marker>k__BackingField: 81
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 9ce889e776f92e348a2b99fd24da55c9, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: fca74e23-630e-48c5-91ff-d7c74881df8c
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.21
+    <KeyboardMouseMinimapScale>k__BackingField: 0.65
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 1
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 80
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: ClanBattleMember
+    <Marker>k__BackingField: 82
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 8531059a7ced5cb4c90f249766d3a237, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: a8ffb8f4-b334-43c7-ae2e-60e2b38fa5d6
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.09
+    <KeyboardMouseMinimapScale>k__BackingField: 0.45
+    <TouchScale>k__BackingField: 0.09
+    <TouchMinimapScale>k__BackingField: 0.45
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 80
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PlotSpot
+    <Marker>k__BackingField: 83
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 62424d24f18483f42906ef5c4ea12756, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.3
+    <KeyboardMouseMinimapScale>k__BackingField: 0.8
+    <TouchScale>k__BackingField: 0.4
+    <TouchMinimapScale>k__BackingField: 0.5
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PlotSpotInactive
+    <Marker>k__BackingField: 84
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 62424d24f18483f42906ef5c4ea12756, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.25
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.4
+    <TouchMinimapScale>k__BackingField: 0.5
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PlotSpotFlag
+    <Marker>k__BackingField: 124
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 318312c1454fd7b4facb3d0e0940e832, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.19
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.5
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: SettlementTaxPoint
+    <Marker>k__BackingField: 86
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 956acba3ba0ef3041a66f5c2fee61652, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.2
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: SettlementTaxPointNotification
+    <Marker>k__BackingField: 87
+    <Sprite>k__BackingField: {fileID: 21300000, guid: d716500fffa77984fb0a9217029eb330, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 05c6081c-0990-4f79-a562-d3bb6c928f65
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.25
+    <KeyboardMouseMinimapScale>k__BackingField: 0.85
+    <TouchScale>k__BackingField: 0.27
+    <TouchMinimapScale>k__BackingField: 1.2
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 95
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Hangar
+    <Marker>k__BackingField: 103
+    <Sprite>k__BackingField: {fileID: 21300000, guid: e2f127cc82f6e004d84b34887597f94a, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.3
+    <TouchMinimapScale>k__BackingField: 0.6
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Bunker
+    <Marker>k__BackingField: 104
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 629b42113b8c8b64ca31deed2bc967d1, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.3
+    <TouchMinimapScale>k__BackingField: 0.6
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Cottage
+    <Marker>k__BackingField: 105
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 706a68801c6786243b32fd28225f9b13, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.15
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.24
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 1
+    priority: 6
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: TraderNPC
+    <Marker>k__BackingField: 107
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 270da828a95020649b368ff49e2ca49f, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0
+    <KeyboardMouseMinimapScale>k__BackingField: 0
+    <TouchScale>k__BackingField: 0
+    <TouchMinimapScale>k__BackingField: 0
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: RobberEventTakeCargo
+    <Marker>k__BackingField: 109
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 9e13e97f301345a4e982caf346c61cef, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.2
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 75
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: RobberEventCargoDelivery
+    <Marker>k__BackingField: 110
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 704d1b054456ce5448df6bb76c8e97f7, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.2
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 75
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: RobberEventUnlockContainer
+    <Marker>k__BackingField: 111
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 23506c991369d9c4aa5d2d5314dd87ed, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.2
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 75
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Surrendering
+    <Marker>k__BackingField: 115
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 55e8f4f9c15eda74b89187847b82d826, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.2
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 94
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: HubBar
+    <Marker>k__BackingField: 117
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 57a28cc7f710d1043918f0d3b6a487c2, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.3
+    <TouchMinimapScale>k__BackingField: 0.6
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: CopSalary
+    <Marker>k__BackingField: 122
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 5dcddadcff7b4164086c9c7c2cd48126, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 05c6081c-0990-4f79-a562-d3bb6c928f65
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.17
+    <KeyboardMouseMinimapScale>k__BackingField: 0.5
+    <TouchScale>k__BackingField: 0.3
+    <TouchMinimapScale>k__BackingField: 0.6
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 71
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Barter
+    <Marker>k__BackingField: 123
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 7f816c6a8bbdc7b4c9e5b1c4a0654e0b, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.13
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.18
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 0
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 2
+    priority: 71
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7435302573208817738
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7435302708676448331
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: Lenny
+    <Marker>k__BackingField: 125
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 217ef0eca2d256046a1ae4466da31386, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.19
+    <KeyboardMouseMinimapScale>k__BackingField: 0.7
+    <TouchScale>k__BackingField: 0.23
+    <TouchMinimapScale>k__BackingField: 0.8
+    <CanCreateStaticMapMarker>k__BackingField: 0
+    <CanCreateMapInfoMarker>k__BackingField: 0
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 0
+    <IsFadeAlpha>k__BackingField: 1
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 50
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: PartyPlot
+    <Marker>k__BackingField: 140
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 34c2a5f0552a9c64789ee4a3a09f986a, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: 16ff2319-ed36-4459-a660-2eba52301937
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.13
+    <KeyboardMouseMinimapScale>k__BackingField: 0.4
+    <TouchScale>k__BackingField: 0.22
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 70
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: MuseumAlarm
+    <Marker>k__BackingField: 142
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 7cabb34bf2dde5f4e8ea1d84c520cac7, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: d0f3cfed-49f5-4f2b-8453-c5d1a91968ca
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.25
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 90
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - id: HotelAlarm
+    <Marker>k__BackingField: 143
+    <Sprite>k__BackingField: {fileID: 21300000, guid: c79824832131bdb49958320e86f91e18, type: 2}
+    <CustomOnBorderSprite>k__BackingField: {fileID: 0}
+    _color:
+      Guid: d0f3cfed-49f5-4f2b-8453-c5d1a91968ca
+      OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+      IsColorsDifferent: 0
+      Alpha: 0
+      IsOverrideAlpha: 0
+    <KeyboardMouseScale>k__BackingField: 0.18
+    <KeyboardMouseMinimapScale>k__BackingField: 0.6
+    <TouchScale>k__BackingField: 0.25
+    <TouchMinimapScale>k__BackingField: 0.7
+    <CanCreateStaticMapMarker>k__BackingField: 1
+    <CanCreateMapInfoMarker>k__BackingField: 1
+    <IsTurning>k__BackingField: 0
+    <IsFar>k__BackingField: 1
+    <IsFadeAlpha>k__BackingField: 0
+    <IsFarInRange>k__BackingField: 0
+    <IsShowingHeightDiff>k__BackingField: 0
+    <UsesPulsingAnimation>k__BackingField: 0
+    <VisibilityLevel>k__BackingField: 0
+    priority: 90
+    <Title>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+    <MapInfoDescription>k__BackingField:
+      _localizedString:
+        m_TableReference:
+          m_TableCollectionName:
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  <VisibleRange>k__BackingField: 100
+  <ShowHeightDiffRange>k__BackingField: 40
+  <HeightDiffTolerance>k__BackingField: 3
+  <MinZoomMarkersScaleMultiplier>k__BackingField: 0.6
+  <MaxZoomMarkersScaleMultiplier>k__BackingField: 1.1
+  _clanColor:
+    Guid: 99713a08-4e9d-4bb9-a953-8515e1469687
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  <SelectedBorderSprite>k__BackingField: {fileID: 21300000, guid: 617752e9593cc124da3d5449a108ff64, type: 2}
+  <KeyboardMouseScale>k__BackingField: 0.25
+  <KeyboardMouseMinimapScale>k__BackingField: 0
+  <TouchScale>k__BackingField: 0.2
+  <TouchMinimapScale>k__BackingField: 0
+  <KeyboardDistrictNameScale>k__BackingField: 0.12
+  <KeyboardMinimapDistrictNameScale>k__BackingField: 0.7
+  <TouchDistrictNameScale>k__BackingField: 0.12
+  <TouchMinimapDistrictNameScale>k__BackingField: 0.7
+  <DistrictNamePriority>k__BackingField: 60
+  <SecondZoomLevel>k__BackingField: 0.33
+  <ThirdZoomLevel>k__BackingField: 0.66
+  MarkerSizeX: 55
+  MarkerSizeY: 55
+  references:
+    version: 2
+    RefIds: []

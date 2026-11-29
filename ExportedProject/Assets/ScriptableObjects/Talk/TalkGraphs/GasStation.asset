@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1142590942, guid: f87ec08a5c4912a95f364e930066509b, type: 3}
+  m_Name: GasStation
+  m_EditorClassIdentifier:
+  <Value>k__BackingField:
+    rid: 1000
+  references:
+    version: 2
+    RefIds:
+    - rid: 1000
+      type: {class: StartTalkNode, ns: TalkSystem.TalkSystem.Runtime.Nodes, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1001
+    - rid: 1001
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1002
+        - rid: 1003
+        - rid: 1004
+        - rid: 1005
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 0
+              m_Key: tsd_u_civil_gas_station_npc_hi_1
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 0
+              m_Key: tsd_u_civil_gas_station_npc_hi_2
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 0
+              m_Key: tsd_u_civil_gas_station_npc_hi_3
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1002
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1006
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_civil_gas_station_player_a_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1003
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1007
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_civil_gas_station_player_b_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1004
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1008
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_civil_gas_station_player_c_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1005
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_civil_gas_station_end_1
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 1
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1006
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1002
+        - rid: 1003
+        - rid: 1004
+        - rid: 1005
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 0
+              m_Key: tsd_u_civil_gas_station_npc_a_1
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1007
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1009
+        - rid: 1010
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 0
+              m_Key: tsd_u_civil_gas_station_npc_b_1
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1008
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1002
+        - rid: 1003
+        - rid: 1004
+        - rid: 1005
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 0
+              m_Key: tsd_u_civil_gas_station_npc_c_1
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0
+    - rid: 1009
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1011
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: tsd_u_civil_gas_station_player_b_2
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 0
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1010
+      type: {class: PlayerContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField: []
+        <Phrase>k__BackingField:
+          m_TableReference:
+            m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+          m_TableEntryReference:
+            m_KeyId: 7472582237941715093
+            m_Key:
+          m_FallbackState: 0
+          m_WaitForCompletion: 0
+          m_LocalVariables: []
+        <IsReturnToPrevious>k__BackingField: 1
+        <IsFinal>k__BackingField: 0
+        <TutorialStepsToComplete>k__BackingField: []
+    - rid: 1011
+      type: {class: NpcContextNode, ns: TalkSystem.TalkSystem.Runtime.Contexts, asm: TalkSystem}
+      data:
+        <Inputs>k__BackingField: []
+        <Outputs>k__BackingField:
+        - rid: 1002
+        - rid: 1003
+        - rid: 1004
+        - rid: 1005
+        <Phrases>k__BackingField:
+        - <Text>k__BackingField:
+            m_TableReference:
+              m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+            m_TableEntryReference:
+              m_KeyId: 0
+              m_Key: tsd_u_civil_gas_station_npc_b_2
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          <Sound>k__BackingField: {fileID: 0}
+        <ManualSkipTalk>k__BackingField: 0

@@ -1,0 +1,288 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 844714341, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: GrenadeViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: flash_grenade
+    <ImpactEvent>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: e28826c1f3f61604fb7a669f7ec49c99, type: 2}
+    <CollisionWithSurfaceEvent>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 07ab0e87b0160a04596de06d352f8074, type: 2}
+    <HasSmokescreen>k__BackingField: 0
+    <TerminateSmokescreenVfxOnDispose>k__BackingField: 0
+    <SmokescreenColor>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+    <SmokeExtraRange>k__BackingField: 3
+    <SmokeLevelByTime>k__BackingField:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <IndicatorEnabled>k__BackingField: 1
+    <IndicatorIcon>k__BackingField: {fileID: 21300000, guid: a6a952516dd7a4841b950d5c50398e80, type: 2}
+    <IndicatorVisibleDistance>k__BackingField: 8
+    <IndicatorIsFarDistance>k__BackingField: 7
+    <IndicatorMinScale>k__BackingField: 1
+    <IndicatorPosOffset>k__BackingField: {x: 0, y: 0.1, z: 0}
+    <KillLogIconSize>k__BackingField: 0
+    <KillLogIcon>k__BackingField: {fileID: 0}
+    _grenade:
+      m_AssetGUID: 1a28bf413978e4a4cb1f077f13c1e818
+      m_SubObjectName:
+      m_SubObjectType:
+    _grenadeImpact:
+      m_AssetGUID: 94c433ed53c247449a86491c3e30e6ff
+      m_SubObjectName:
+      m_SubObjectType:
+    _smokescreenVfx:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+  - <Identified>k__BackingField:
+      _id: frag_grenade
+    <ImpactEvent>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1504cff43ac9cb841ab0f4d3d65f1cfb, type: 2}
+    <CollisionWithSurfaceEvent>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 9807f78f16da6f24db73fbb620c3b45d, type: 2}
+    <HasSmokescreen>k__BackingField: 0
+    <TerminateSmokescreenVfxOnDispose>k__BackingField: 0
+    <SmokescreenColor>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+    <SmokeExtraRange>k__BackingField: 3
+    <SmokeLevelByTime>k__BackingField:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <IndicatorEnabled>k__BackingField: 1
+    <IndicatorIcon>k__BackingField: {fileID: 21300000, guid: a6a952516dd7a4841b950d5c50398e80, type: 2}
+    <IndicatorVisibleDistance>k__BackingField: 7
+    <IndicatorIsFarDistance>k__BackingField: 6
+    <IndicatorMinScale>k__BackingField: 1
+    <IndicatorPosOffset>k__BackingField: {x: 0, y: 0.1, z: 0}
+    <KillLogIconSize>k__BackingField: 0
+    <KillLogIcon>k__BackingField: {fileID: 21300000, guid: d2e307e8148196540a143c94b20804b7, type: 2}
+    _grenade:
+      m_AssetGUID: 8acd93d0da90a1b478e3b774f2b4125f
+      m_SubObjectName:
+      m_SubObjectType:
+    _grenadeImpact:
+      m_AssetGUID: de6917a93dc5a864d9d006604cbf9fb9
+      m_SubObjectName:
+      m_SubObjectType:
+    _smokescreenVfx:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+  - <Identified>k__BackingField:
+      _id: smoke_grenade
+    <ImpactEvent>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: ee57414e5e727374385042af82979ee7, type: 2}
+    <CollisionWithSurfaceEvent>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4a11e9c5bbe5ad94993ec2592f727c61, type: 2}
+    <HasSmokescreen>k__BackingField: 1
+    <TerminateSmokescreenVfxOnDispose>k__BackingField: 1
+    <SmokescreenColor>k__BackingField: {r: 0.4716981, g: 0.4716981, b: 0.4716981, a: 0}
+    <SmokeExtraRange>k__BackingField: 2
+    <SmokeLevelByTime>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0.0012645014
+        value: 0.0041698217
+        inSlope: 6.4446063
+        outSlope: 6.4446063
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.14991659
+        value: 0.96217406
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.8225445
+        value: 0.9265947
+        inSlope: -0.2800366
+        outSlope: -0.2800366
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.46522483
+      - serializedVersion: 3
+        time: 1.0003443
+        value: 0.008535453
+        inSlope: -5.1634445
+        outSlope: -5.1634445
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <IndicatorEnabled>k__BackingField: 1
+    <IndicatorIcon>k__BackingField: {fileID: 21300000, guid: a6a952516dd7a4841b950d5c50398e80, type: 2}
+    <IndicatorVisibleDistance>k__BackingField: 7
+    <IndicatorIsFarDistance>k__BackingField: 6
+    <IndicatorMinScale>k__BackingField: 1
+    <IndicatorPosOffset>k__BackingField: {x: 0, y: 0.1, z: 0}
+    <KillLogIconSize>k__BackingField: 0
+    <KillLogIcon>k__BackingField: {fileID: 0}
+    _grenade:
+      m_AssetGUID: b127b931fe919084e94c20e0e65ed2cf
+      m_SubObjectName:
+      m_SubObjectType:
+    _grenadeImpact:
+      m_AssetGUID: ea83fb9393df84846af1d509ea88e70b
+      m_SubObjectName:
+      m_SubObjectType:
+    _smokescreenVfx:
+      m_AssetGUID: f6bbdb1f12626364697832a9ab59fe14
+      m_SubObjectName:
+      m_SubObjectType:
+  - <Identified>k__BackingField:
+      _id: gas_grenade
+    <ImpactEvent>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 914e1ee0f8c03a24cbcacad3f4b9782d, type: 2}
+    <CollisionWithSurfaceEvent>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7c2e8fff60d22854c8634513c0c94b53, type: 2}
+    <HasSmokescreen>k__BackingField: 1
+    <TerminateSmokescreenVfxOnDispose>k__BackingField: 1
+    <SmokescreenColor>k__BackingField: {r: 0.16553932, g: 0.3773585, b: 0.16553932, a: 0}
+    <SmokeExtraRange>k__BackingField: 1.3
+    <SmokeLevelByTime>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0.0012645014
+        value: 0.0041698217
+        inSlope: 4.9335384
+        outSlope: 4.9335384
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.15142721
+        value: 0.74500334
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.8174786
+        value: 0.6060838
+        inSlope: -0.2800366
+        outSlope: -0.2800366
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.46522483
+      - serializedVersion: 3
+        time: 1.0003443
+        value: 0.008535453
+        inSlope: -3.2676902
+        outSlope: -3.2676902
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <IndicatorEnabled>k__BackingField: 1
+    <IndicatorIcon>k__BackingField: {fileID: 21300000, guid: a6a952516dd7a4841b950d5c50398e80, type: 2}
+    <IndicatorVisibleDistance>k__BackingField: 7
+    <IndicatorIsFarDistance>k__BackingField: 6
+    <IndicatorMinScale>k__BackingField: 1
+    <IndicatorPosOffset>k__BackingField: {x: 0, y: 0.1, z: 0}
+    <KillLogIconSize>k__BackingField: 0
+    <KillLogIcon>k__BackingField: {fileID: 21300000, guid: 355831e09e6e6654b8982f827a6a2db7, type: 2}
+    _grenade:
+      m_AssetGUID: 213661f069ce79147beed6ede30b7340
+      m_SubObjectName:
+      m_SubObjectType:
+    _grenadeImpact:
+      m_AssetGUID: edabc6280d66dba4fae3b321f3e3a8e3
+      m_SubObjectName:
+      m_SubObjectType:
+    _smokescreenVfx:
+      m_AssetGUID: 10747da8cdab84043aea8d75da813bdb
+      m_SubObjectName:
+      m_SubObjectType:
+  <DelayToShowIndicator>k__BackingField: 1
+  <BlindEvent>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 9e1f925b4efecff4f8e12fa26e8065ca, type: 2}
+  <ShakingDuration>k__BackingField: 1000
+  <ShakingAmplitudeEvaluator>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  <MaxFrequencyGain>k__BackingField: 2
+  <OtherOwnersGrenadeSpawnTimeDelay>k__BackingField: 330
+  <SmoothingOfGrenadeSpawnPositionMaxDistance>k__BackingField: 4
+  <SmoothingOfGrenadeSpawnPositionDuration>k__BackingField: 0.5
+  _grenadeExplosionDistance: 6
+  <NoiseSettings>k__BackingField: {fileID: 11400000, guid: e8ed675f7dc43dc49bf40e0a3c570eed, type: 2}
+  <AngularSpeedRandomRange>k__BackingField: {x: 72, y: 720}
+  <SmokeExtraTime>k__BackingField: 3
+  <MinIconAlpha>k__BackingField: 0.5
+  _collisionWithSurfaceVfx:
+    m_AssetGUID: 4816aa7db43b2a04dadcd81f6f8e2482
+    m_SubObjectName:
+    m_SubObjectType:
+  _trajectoryVfx:
+    m_AssetGUID: b9106019e2bf747448e84d77587fb8f1
+    m_SubObjectName:
+    m_SubObjectType:
+  _trajectoryHitPreviewVfx:
+    m_AssetGUID: 945a01bffbd47c94f897c56b7e6ed9f1
+    m_SubObjectName:
+    m_SubObjectType:

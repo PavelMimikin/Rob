@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -589427308, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: CargoExchangeWorkbenchViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - _id: 1
+    _prefab:
+      m_AssetGUID: 02ca7df09c69c8b4da8ca135662320f4
+      m_SubObjectName:
+      m_SubObjectType:
+    <Identified>k__BackingField:
+      _id: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7421890178415378852
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <CargoPlacing>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 639f60dd0d1e3ed419ded7de1f526c25, type: 2}
+  <CargoExchangeProcess>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 3288bce8b73e5c24fb04b7b6341a2f54, type: 2}
+  <CargoExchangingFinish>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 6f2b0f905e1a7824394656688e32b251, type: 2}
+  <TakeAttentionTitle>k__BackingField:
+    m_TableReference:
+      m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+    m_TableEntryReference:
+      m_KeyId: 7295459860675086881
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  <TakeAttentionDescription>k__BackingField:
+    _localizedString:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7421889846859845291
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  _exchangeVfx:
+    m_AssetGUID: 84331b2592ac0cb48a612190f8b47388
+    m_SubObjectName:
+    m_SubObjectType:
+  <GroupsOrder>k__BackingField:
+    _list:
+    - 31227508-81ff-4262-943d-261da8db41c5
+    - 0eed02ab-73ab-4699-8bf2-42f99bc0b361
+  <AdditionalSlotUpgradeSlot>k__BackingField:
+    <Group>k__BackingField:
+      _guid: 0eed02ab-73ab-4699-8bf2-42f99bc0b361
+    <Sprite>k__BackingField: {fileID: 21300000, guid: 50014af3bdaccd447a1086f0861e5532, type: 2}
+    <MiniTooltipTitle>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7429133875284594651
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <SpeedupUpgradeSlot>k__BackingField:
+    <Group>k__BackingField:
+      _guid: 31227508-81ff-4262-943d-261da8db41c5
+    <Sprite>k__BackingField: {fileID: 21300000, guid: ca6a5e51593dedf4e926f171beac9379, type: 2}
+    <MiniTooltipTitle>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 7421868256088607001
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

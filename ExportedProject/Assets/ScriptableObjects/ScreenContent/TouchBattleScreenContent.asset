@@ -1,0 +1,252 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1263435164, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: TouchBattleScreenContent
+  m_EditorClassIdentifier:
+  <InventoryScreenContent>k__BackingField: {fileID: 11400000, guid: f5bf50b5dd2a4e349ad619f50cf38e27, type: 2}
+  <VendorTreeSettingsViewDescription>k__BackingField: {fileID: 11400000, guid: ae5999409480ec6449c578aa5685ed6d, type: 2}
+  _characterStatCityOverlayView:
+    m_AssetGUID: f53d710f04aaf9b4893a21458d4df56c
+    m_SubObjectName:
+    m_SubObjectType:
+  _damagePopupView:
+    m_AssetGUID: 3dc32a7aff6dd6b449846b858ee166d8
+    m_SubObjectName:
+    m_SubObjectType:
+  _battleUiView:
+    m_AssetGUID: 5cdcd48c82a8f344d852bd6e869c8b0b
+    m_SubObjectName:
+    m_SubObjectType:
+  _topUiView:
+    m_AssetGUID: 65c15805c234c964ea52227f5986c01d
+    m_SubObjectName:
+    m_SubObjectType:
+  _inventoryDialogView:
+    m_AssetGUID: 9c363aee3cec93242a4565595b38b21c
+    m_SubObjectName:
+    m_SubObjectType:
+  _itemTooltipView:
+    m_AssetGUID: 538d2dbb4df1cb648a1e2d917cbdd20f
+    m_SubObjectName:
+    m_SubObjectType:
+  _trunkDialogView:
+    m_AssetGUID: 4f0d896c154047fe915f2f0c9cba286b
+    m_SubObjectName:
+    m_SubObjectType:
+  _carBenchDialogView:
+    m_AssetGUID: 90d1177cdd62347458db3206835c1974
+    m_SubObjectName:
+    m_SubObjectType:
+  _vehicleHoodDialogView:
+    m_AssetGUID: b6e9e58546838ed48bd7743cca275c4a
+    m_SubObjectName:
+    m_SubObjectType:
+  _shelvingDialogView:
+    m_AssetGUID: 2775561f5d0f680439afb0dd58e2ae00
+    m_SubObjectName:
+    m_SubObjectType:
+  _collectionTableDialogView:
+    m_AssetGUID: 135d506bafe708948bafe375369aa0ab
+    m_SubObjectName:
+    m_SubObjectType:
+  _mapDialogView:
+    m_AssetGUID: 59b124ddd53490d43b8cbf1de4b956b8
+    m_SubObjectName:
+    m_SubObjectType:
+  _resourceNotificationView:
+    m_AssetGUID: 9c3db77356f83d7429d30ef78f448747
+    m_SubObjectName:
+    m_SubObjectType:
+  _achievementsDialogView:
+    m_AssetGUID: db0c11d0a1c8b6c479d25c72d309add0
+    m_SubObjectName:
+    m_SubObjectType:
+  _prolongedActionView:
+    m_AssetGUID: 4a834c5ec86d1ab488a60739ea6cc973
+    m_SubObjectName:
+    m_SubObjectType:
+  _mapItemRewardViewTouch:
+    m_AssetGUID: f953f9ea0cf904d47a1c188b314263c2
+    m_SubObjectName:
+    m_SubObjectType:
+  _renderTextureMinimap:
+    m_AssetGUID: 635c1ebe5929fbf4f86e60e7d2be052c
+    m_SubObjectName:
+    m_SubObjectType:
+  _deathScreenView:
+    m_AssetGUID: a9d5debfe3747404585ff25d8e8fcdf9
+    m_SubObjectName:
+    m_SubObjectType:
+  _playerContextMenuView:
+    m_AssetGUID: 06b4f47491561e4448ccf644e2c5f8d3
+    m_SubObjectName:
+    m_SubObjectType:
+  _emotionDialogView:
+    m_AssetGUID: d09a0a49fc0df954aa864206de90794a
+    m_SubObjectName:
+    m_SubObjectType:
+  _clanBattleDialogView:
+    m_AssetGUID: cc9fc2aa3c332414b864dfdde2155717
+    m_SubObjectName:
+    m_SubObjectType:
+  _clanBattleMemberView:
+    m_AssetGUID: 5f9535d02353a9b40a9b3fdfd17fa0fc
+    m_SubObjectName:
+    m_SubObjectType:
+  _externalInventoryDialogView:
+    m_AssetGUID: e0b2cf7008615be488157bf1878217dc
+    m_SubObjectName:
+    m_SubObjectType:
+  _inventoryDropMessageView:
+    m_AssetGUID: 5f0ce50287a010c4e8b7e287cd035451
+    m_SubObjectName:
+    m_SubObjectType:
+  _moneyLaunderingDialogView:
+    m_AssetGUID: 0c960d3c2c6120340a6f4c8558fe389b
+    m_SubObjectName:
+    m_SubObjectType:
+  _cargoExchangerDialogView:
+    m_AssetGUID: a228bf193ab32e948b24ed61be6175ea
+    m_SubObjectName:
+    m_SubObjectType:
+  _currencyExchangeDialogView:
+    m_AssetGUID: 24687e2449ecaaa4cb64bf2058b9ca2c
+    m_SubObjectName:
+    m_SubObjectType:
+  _openBankAccountInfoDialogView:
+    m_AssetGUID: 0d0dfb39afd36f04da73767154d3ed84
+    m_SubObjectName:
+    m_SubObjectType:
+  _taxCollectionDialogView:
+    m_AssetGUID: 832c9711ab517494bad9cc4b3ecaf6a4
+    m_SubObjectName:
+    m_SubObjectType:
+  _prisonAccusationDialogView:
+    m_AssetGUID: 8ecd338e230f4264ca21f2e79fa7a2ce
+    m_SubObjectName:
+    m_SubObjectType:
+  _laptopDialogView:
+    m_AssetGUID: 1d2a3a81b914c0c4189a5bf382c13936
+    m_SubObjectName:
+    m_SubObjectType:
+  _builderDialogView:
+    m_AssetGUID: 213ea81626dc0b04d9d5f1ceb8092ee8
+    m_SubObjectName:
+    m_SubObjectType:
+  _plotLootDialogView:
+    m_AssetGUID: 9eed7dca043532e4d92f0838e8ffd3df
+    m_SubObjectName:
+    m_SubObjectType:
+  _clanDefendInfoDialogView:
+    m_AssetGUID: 8cd159a47ecaa534cb3969ba759f793c
+    m_SubObjectName:
+    m_SubObjectType:
+  _protectionScheduleTimePanelView:
+    m_AssetGUID: 57e597d2dd504cb4b8ed4daf33a591e8
+    m_SubObjectName:
+    m_SubObjectType:
+  _rentPlotInfoDialogView:
+    m_AssetGUID: 7f52ade1ba6d5d643bee77a24bae5216
+    m_SubObjectName:
+    m_SubObjectType:
+  _plotDefenseBlockDurabilityView:
+    m_AssetGUID: 6ac0d7181edc08c4aad8670fa603ada8
+    m_SubObjectName:
+    m_SubObjectType:
+  _buyerDialogView:
+    m_AssetGUID: bad368f308a02ff46853b4e4864b9d2a
+    m_SubObjectName:
+    m_SubObjectType:
+  _killLogLineView:
+    m_AssetGUID: 9e920dda0dfcd9e49bdbabf337ab408d
+    m_SubObjectName:
+    m_SubObjectType:
+  _locationEventHUDMarkerView:
+    m_AssetGUID: 7a698a403779c0645a1ab78d7f6e3231
+    m_SubObjectName:
+    m_SubObjectType:
+  _soundMarkerView:
+    m_AssetGUID: ef23c8e232380ab4594f5e56d1ed8f2a
+    m_SubObjectName:
+    m_SubObjectType:
+  _barterDialogView:
+    m_AssetGUID: eb5cb9917038c104b8bd43e7f33203c3
+    m_SubObjectName:
+    m_SubObjectType:
+  _barterRecipeView:
+    m_AssetGUID: 3aea207069ab81f4395841a1b644090a
+    m_SubObjectName:
+    m_SubObjectType:
+  _copEquipDialogView:
+    m_AssetGUID: 17d010340e8418f45bf98c1ccfde684f
+    m_SubObjectName:
+    m_SubObjectType:
+  _copEquipCardView:
+    m_AssetGUID: e3f06ab294b951649869c37d7b82cdc6
+    m_SubObjectName:
+    m_SubObjectType:
+  _copSalaryDialogView:
+    m_AssetGUID: d43baf06ac518e84082fe35898e9d50e
+    m_SubObjectName:
+    m_SubObjectType:
+  _memberPanelView:
+    m_AssetGUID: adc9494f443fe2c4e9fd51dc9e760bb0
+    m_SubObjectName:
+    m_SubObjectType:
+  _vendorTreeDialogView:
+    m_AssetGUID: cc93b559df91b47419fea7e325726d4e
+    m_SubObjectName:
+    m_SubObjectType:
+  _vendorTreeNodeView:
+    m_AssetGUID: 407b7cbdeae94c24982c57b9c4cc3389
+    m_SubObjectName:
+    m_SubObjectType:
+  _vendorTreeEdgeView:
+    m_AssetGUID: 85a028578ebac2e4a8468a058a3adefe
+    m_SubObjectName:
+    m_SubObjectType:
+  _vendorTreeBusEdgeView:
+    m_AssetGUID: a1b0ff4dd1e43ae4487984007aaca266
+    m_SubObjectName:
+    m_SubObjectType:
+  _vendorTreeTooltipView:
+    m_AssetGUID: 95382b19c407d7a4b97eb9094dfe1069
+    m_SubObjectName:
+    m_SubObjectType:
+  _talkDialogView:
+    m_AssetGUID: 8318ad1ceca2274489d57e3a7ad182f9
+    m_SubObjectName:
+    m_SubObjectType:
+  _rouletteDialogView:
+    m_AssetGUID: 23a8c3855a6199440ae730b94172931f
+    m_SubObjectName:
+    m_SubObjectType:
+  _rouletteInventoryDialogView:
+    m_AssetGUID: 89086cf8e1cf0d242827a687c7038a70
+    m_SubObjectName:
+    m_SubObjectType:
+  _rouletteInventoryRecipeView:
+    m_AssetGUID: 2f94e6a047b982d4587cd7ff6412bf6a
+    m_SubObjectName:
+    m_SubObjectType:
+  _rouletteChipSelectionView:
+    m_AssetGUID: 3e37fc105ecaac246b1487aa5126fa3b
+    m_SubObjectName:
+    m_SubObjectType:
+  _resourcePopupContainer:
+    m_AssetGUID: 393a80393ab631a44a49f68ad603744e
+    m_SubObjectName:
+    m_SubObjectType:
+  _moneyLaunderingCurrencyPopupView:
+    m_AssetGUID: c0d48184a44b7e345b70b976cf01953d
+    m_SubObjectName:
+    m_SubObjectType:

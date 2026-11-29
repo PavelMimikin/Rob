@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -324081680, guid: 35a6c9aaf796626abb9f61a5dd7c0d25, type: 3}
+  m_Name: DesertGrassDry_04
+  m_EditorClassIdentifier:
+  Lods:
+  - Mesh: {fileID: 4300000, guid: da026df6289fc3d4f80ceb3b5d0b424c, type: 2}
+    Material: {fileID: 2100000, guid: ecc1d306b17e657479ef051a2c079d96, type: 2}
+  - Mesh: {fileID: 4300000, guid: 6006fb861420ce64dbae22ee64ea4201, type: 2}
+    Material: {fileID: 2100000, guid: ecc1d306b17e657479ef051a2c079d96, type: 2}
+  - Mesh: {fileID: 4300000, guid: b59c5be3d61325a43be97cafa754d355, type: 2}
+    Material: {fileID: 2100000, guid: ecc1d306b17e657479ef051a2c079d96, type: 2}
+  - Mesh: {fileID: 4300000, guid: e8dea51a8e799814a83e55515ba11cf8, type: 2}
+    Material: {fileID: 2100000, guid: c0c4f16455731d945b3e5714376274cb, type: 2}
+  RotateByTerrainNormal: 1
+  ScaleDuringGrassOnTerrainTextureBaking: 1.5

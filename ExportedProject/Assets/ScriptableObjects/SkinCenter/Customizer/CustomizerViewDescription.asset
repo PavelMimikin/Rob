@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1739143013, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: CustomizerViewDescription
+  m_EditorClassIdentifier:
+  <BeardsViewDescription>k__BackingField: {fileID: 11400000, guid: ae1a683360a8a2f4fab38004fc86d901, type: 2}
+  <BodiesViewDescription>k__BackingField: {fileID: 11400000, guid: 6cd6b06ab0c294c409c5bc59cf454833, type: 2}
+  <HairsViewDescription>k__BackingField: {fileID: 11400000, guid: 4713e45e6d509ab4090bb6760698da9f, type: 2}
+  <HeadsViewDescription>k__BackingField: {fileID: 11400000, guid: c0edbbf796138c949bb82723a10dc2e3, type: 2}
+  <BagsViewDescription>k__BackingField: {fileID: 11400000, guid: 1168cf9aa69d2d5468c85f2a59aa065f, type: 2}
+  <MasksViewDescription>k__BackingField: {fileID: 11400000, guid: a43607c2951c003438dc7a33e022db3d, type: 2}
+  <FMasksViewDescription>k__BackingField: {fileID: 11400000, guid: a68445edebfc59c41af3c19706b0acb7, type: 2}
+  <HairColorsViewDescription>k__BackingField: {fileID: 11400000, guid: 74c2c0f3785cb4244a3ac73c4c00b892, type: 2}
+  <EyesColorsViewDescription>k__BackingField: {fileID: 11400000, guid: d0af89f482731874086d2789dc7ea724, type: 2}
+  <MarksViewDescription>k__BackingField: {fileID: 11400000, guid: 55a4542016f649d49ab3555d9e2eab9e, type: 2}
+  <KeychainsViewDescription>k__BackingField: {fileID: 11400000, guid: cf8b8822bf6432d4eb72c7200c9754ed, type: 2}
+  <TattooGradeViewDescriptions>k__BackingField: {fileID: 11400000, guid: 8da4d67858d8fe24bafca5e6bbf53ddf, type: 2}
+  <TattooViewDescriptions>k__BackingField: {fileID: 11400000, guid: 47d46766b405b0c41a6308126f431dbb, type: 2}
+  <FTattooViewDescriptions>k__BackingField: {fileID: 11400000, guid: 10d3f2ffff3001a458280bb1f4838cbe, type: 2}
+  <FBodiesViewDescription>k__BackingField: {fileID: 11400000, guid: 08e0e5dce6583dd4aa3ae10100161f37, type: 2}
+  <FHairsViewDescription>k__BackingField: {fileID: 11400000, guid: d2b269dc84b1b784b9fae43b39930bc6, type: 2}
+  <FHeadsViewDescription>k__BackingField: {fileID: 11400000, guid: f4dd75e93f118eb49a044edd46c5804e, type: 2}
+  <BaldHair>k__BackingField:
+    _id: no_hair
+  <BaldFHair>k__BackingField:
+    _id: f_no_hair
+  <CopViewDescriptions>k__BackingField: {fileID: 11400000, guid: 994da967d56fba14184f747216f4a9f5, type: 2}
+  <PrisonerViewDescriptions>k__BackingField: {fileID: 11400000, guid: 1243860223fd77043b070c4f7f5dfd47, type: 2}
+  <NakedViewDescriptions>k__BackingField: {fileID: 11400000, guid: ba468c3dd6e3cc446b417a4cb3250d86, type: 2}
+  <FMakeupsViewDescription>k__BackingField: {fileID: 11400000, guid: da34751b4e98b024abb0c63c0d6e8c3c, type: 2}
+  <FMakeupEyesColorsViewDescription>k__BackingField: {fileID: 11400000, guid: bdcee80b8641ce143af5f96c82dc7cdc, type: 2}
+  <FMakeupLipsColorsViewDescription>k__BackingField: {fileID: 11400000, guid: 02a0de40ac58c4e4181b6310070851b7, type: 2}
+  <FMarksViewDescription>k__BackingField: {fileID: 11400000, guid: 6eb7062e07eac8b42b2ded5c2a612a1e, type: 2}
+  <NoMakeup>k__BackingField:
+    <Identified>k__BackingField:
+      _id:
+    _texture:
+      m_AssetGUID: 133d44e7cf14b9949b23c18d157e3a52
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    <Empty>k__BackingField: 0
+    <Rare>k__BackingField: 0
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <SetEmptyIcon>k__BackingField: {fileID: 21300000, guid: d82d357bf17270240abf2350a8999053, type: 2}
+  <CarsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 769aad3f3eb3f7043a6f1d482f4b2125, type: 2}
+  <BagsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: f78991db63278d341893520e9a5ccb01, type: 2}
+  <FBagsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: f258663ed97ca38499772b459df0c971, type: 2}
+  <BeardsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 5f46f26a7ecc26840bfc2e05fce2f4b2, type: 2}
+  <BodiesSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 45871dca3e22be846b7ab3664c6ef807, type: 2}
+  <FBodiesSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: b4f475b2d4c308b4faaf4ccfb7d42aa1, type: 2}
+  <HeadsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: a3128b5e4be804749abbc86798d6cad3, type: 2}
+  <FHeadsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: d8383c375da26054b9012922bdca14cc, type: 2}
+  <HairsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: d8c5e0f422d5f1943bdfed2b821a2c63, type: 2}
+  <FHairsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: b574cc7d0ec1c3d49a73981d3a8f6943, type: 2}
+  <FMakeupsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 2d12c20edc92bdb4c8782ba606eac84a, type: 2}
+  <MarksSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 57ab86a7b2205e24fb7331ee92c46d22, type: 2}
+  <FMarksSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: a81189feec9dbc04d9db6a84a62af116, type: 2}
+  <MasksSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 99d27d06f4720ea409e755f71b397b91, type: 2}
+  <FMasksSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: a563ef47e70af024f976e270de867100, type: 2}
+  <KeychainsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 2a0f79396e87b6443b806948a87330d1, type: 2}
+  <WeaponsSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 9b519f230342e8a45903ee684d1c4c77, type: 2}
+  <TattooSpriteAtlasGroup>k__BackingField: {fileID: 11400000, guid: 16832ebe70d925e42979dbc9093e95fb, type: 2}
+  references:
+    version: 2
+    RefIds: []

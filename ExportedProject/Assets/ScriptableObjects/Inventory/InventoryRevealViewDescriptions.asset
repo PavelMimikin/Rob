@@ -1,0 +1,602 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -652521426, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: InventoryRevealViewDescriptions
+  m_EditorClassIdentifier:
+  _list:
+  - _id: NoRare
+    Rarity: 0
+    Description:
+      <Sound>k__BackingField:
+        idInternal: 0
+        valueGuidInternal:
+        WwiseObjectReference: {fileID: 11400000, guid: 1e9b2a5cbe7d16e4ea940d13ddf9a498, type: 2}
+      <ShineSettings>k__BackingField:
+        ShineSprite: {fileID: 0}
+        Blend: 0
+        Color:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        Angle: -125.6
+        Width: 0.142
+        Softness: 0.245
+        Intensity: 0.54
+        Duration: 0
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 2
+            outSlope: 2
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      <IconRevealSettings>k__BackingField:
+        RevealColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowIntensity: 0
+        GlowPower: 0.05
+        Duration: 0
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  - _id: Common
+    Rarity: 1
+    Description:
+      <Sound>k__BackingField:
+        idInternal: 0
+        valueGuidInternal:
+        WwiseObjectReference: {fileID: 11400000, guid: 1e9b2a5cbe7d16e4ea940d13ddf9a498, type: 2}
+      <ShineSettings>k__BackingField:
+        ShineSprite: {fileID: 0}
+        Blend: 0
+        Color:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        Angle: -125.6
+        Width: 0.142
+        Softness: 0.245
+        Intensity: 0.54
+        Duration: 0
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 2
+            outSlope: 2
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      <IconRevealSettings>k__BackingField:
+        RevealColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowIntensity: 1.99
+        GlowPower: 0.95
+        Duration: 0
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  - _id: Uncommon
+    Rarity: 2
+    Description:
+      <Sound>k__BackingField:
+        idInternal: 0
+        valueGuidInternal:
+        WwiseObjectReference: {fileID: 11400000, guid: 1e9b2a5cbe7d16e4ea940d13ddf9a498, type: 2}
+      <ShineSettings>k__BackingField:
+        ShineSprite: {fileID: 0}
+        Blend: 0
+        Color:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        Angle: -125.6
+        Width: 0.142
+        Softness: 0.245
+        Intensity: 0.54
+        Duration: 0
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 2
+            outSlope: 2
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      <IconRevealSettings>k__BackingField:
+        RevealColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowIntensity: 1.99
+        GlowPower: 0.95
+        Duration: 0
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 0.9836426
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  - _id: Rare
+    Rarity: 3
+    Description:
+      <Sound>k__BackingField:
+        idInternal: 0
+        valueGuidInternal:
+        WwiseObjectReference: {fileID: 11400000, guid: cac1f7884d66a0d4ca5ae1dc26ed65d8, type: 2}
+      <ShineSettings>k__BackingField:
+        ShineSprite: {fileID: 0}
+        Blend: 0
+        Color:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        Angle: -125.6
+        Width: 0.142
+        Softness: 0.245
+        Intensity: 0.54
+        Duration: 0
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 2
+            outSlope: 2
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      <IconRevealSettings>k__BackingField:
+        RevealColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowIntensity: 0
+        GlowPower: 0.05
+        Duration: 0
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: -4.1747466E-05
+            value: 0.00046539307
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 0.9882202
+            value: 0.00023651123
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0.33333334
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  - _id: Epic
+    Rarity: 4
+    Description:
+      <Sound>k__BackingField:
+        idInternal: 0
+        valueGuidInternal:
+        WwiseObjectReference: {fileID: 11400000, guid: 6ed1f6e31e001ba4dbb4beed2f0af763, type: 2}
+      <ShineSettings>k__BackingField:
+        ShineSprite: {fileID: 0}
+        Blend: 0
+        Color:
+          Guid: 1a361bac-fb91-4e8c-b67c-f6cb3d4939ba
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0.6
+          IsOverrideAlpha: 1
+        Angle: -130
+        Width: 0.25
+        Softness: 0.117
+        Intensity: 0.54
+        Duration: 0.65
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 2
+            outSlope: 2
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      <IconRevealSettings>k__BackingField:
+        RevealColor:
+          Guid: 23a92821-4678-45df-88cf-af65fabdc598
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowIntensity: 1.99
+        GlowPower: 0.95
+        Duration: 0.5
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  - _id: Legendary
+    Rarity: 5
+    Description:
+      <Sound>k__BackingField:
+        idInternal: 0
+        valueGuidInternal:
+        WwiseObjectReference: {fileID: 11400000, guid: b0b4c34f18add0d44986f2843194ebe0, type: 2}
+      <ShineSettings>k__BackingField:
+        ShineSprite: {fileID: 0}
+        Blend: 0
+        Color:
+          Guid: 4d814aa3-119c-4dfe-8c3b-2e69d5df33bf
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0.6
+          IsOverrideAlpha: 1
+        Angle: -130
+        Width: 0.3
+        Softness: 0.245
+        Intensity: 0.54
+        Duration: 0.8
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 2
+            outSlope: 2
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      <IconRevealSettings>k__BackingField:
+        RevealColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowColor:
+          Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowIntensity: 0.66
+        GlowPower: 0.67
+        Duration: 0.6
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  - _id: Exotic
+    Rarity: 6
+    Description:
+      <Sound>k__BackingField:
+        idInternal: 0
+        valueGuidInternal:
+        WwiseObjectReference: {fileID: 11400000, guid: 3fa14acd32166e64e9db776a0c632fd8, type: 2}
+      <ShineSettings>k__BackingField:
+        ShineSprite: {fileID: 0}
+        Blend: 0
+        Color:
+          Guid: 9f02d68f-6827-416e-a524-0f329e6c97ee
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0.85
+          IsOverrideAlpha: 1
+        Angle: -130
+        Width: 0.4
+        Softness: 0.4
+        Intensity: 0.8
+        Duration: 0.85
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 2
+            outSlope: 2
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      <IconRevealSettings>k__BackingField:
+        RevealColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowColor:
+          Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+          OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+          IsColorsDifferent: 0
+          Alpha: 0
+          IsOverrideAlpha: 0
+        GlowIntensity: 1.99
+        GlowPower: 0.95
+        Duration: 0.75
+        ProgressCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  <HideBackgroundSprite>k__BackingField: {fileID: 21300000, guid: 9d25c6267f71aea4bb6ebdf8510119d7, type: 2}
+  <ScanBackgroundColor>k__BackingField:
+    Guid: 93dd8c07-98ef-4e7c-83ba-e9ebf80cd8af
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  <PreviewBackgroundColor>k__BackingField:
+    Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+    OriginalColor: {r: 0, g: 0, b: 0, a: 0}
+    IsColorsDifferent: 0
+    Alpha: 0
+    IsOverrideAlpha: 0
+  <RevealShineFxMaterial>k__BackingField: {fileID: 2100000, guid: 946c13c3784be614b8808525f3b1591c, type: 2}
+  <RevealIconFxMaterial>k__BackingField: {fileID: 2100000, guid: 9e228c587d0d1c64e841b9d9befe21a5, type: 2}
+  <RevealingEvent>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: fe11848ccc8bf8a4982542e6aa0a686b, type: 2}
+  <TimeToOneCellBorder>k__BackingField: 0.145

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -862672731, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: CargoChargeWorkbenchTypeViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - _id:
+    <Identified>k__BackingField:
+      _id: garden_bed
+    <SlotView>k__BackingField:
+      <Group>k__BackingField:
+        _guid: 900f7d42-6ad0-4dcc-a3e9-47efc1b7acef
+      <Sprite>k__BackingField: {fileID: 21300000, guid: 1151c613544e510488e2eaf1249e2d05, type: 2}
+      <MiniTooltipTitle>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7451989796289302156
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  - _id:
+    <Identified>k__BackingField:
+      _id: lab_freezer
+    <SlotView>k__BackingField:
+      <Group>k__BackingField:
+        _guid: ef9d803c-6b96-4800-9965-861051fce854
+      <Sprite>k__BackingField: {fileID: 21300000, guid: ff0032cba6f22474d84543b0d03a385b, type: 2}
+      <MiniTooltipTitle>k__BackingField:
+        m_TableReference:
+          m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+        m_TableEntryReference:
+          m_KeyId: 7460355693253021744
+          m_Key:
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

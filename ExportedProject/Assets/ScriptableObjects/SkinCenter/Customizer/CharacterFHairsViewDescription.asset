@@ -1,0 +1,442 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2076879063, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: CharacterFHairsViewDescription
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: f_no_hair
+    _hairsByMasks: []
+    <Empty>k__BackingField: 1
+    <Rare>k__BackingField: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <HasExtraColor>k__BackingField: 0
+    _baldMaterial:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID: 388aadabc94bca74b8e014271cdac891
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: f_bald_buzz_cut
+    _hairsByMasks: []
+    <Empty>k__BackingField: 0
+    <Rare>k__BackingField: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <HasExtraColor>k__BackingField: 0
+    _baldMaterial:
+      m_AssetGUID: d157a4f4ade269f459c7d6206129233f
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID: c73dc948dc22d6b4faf55e6b9a7e64ba
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: f_hair_pixie_long
+    _hairsByMasks:
+    - _id: Type01NoMask
+      <MaskType>k__BackingField: 0
+      _materialsContent:
+        m_AssetGUID: d8750c5e57b738c4e916babf336c03dd
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 5c3e09dca33bc9744b9342632ba9ff7b
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type02
+      <MaskType>k__BackingField: 2
+      _materialsContent:
+        m_AssetGUID: 4d54a6da485202040b3bb8c663b8e619
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: f540149d80ffd9d4f88a5c3e9c6907e5
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type03
+      <MaskType>k__BackingField: 3
+      _materialsContent:
+        m_AssetGUID: 30ac927c666495b4e9c6368378edaf1c
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 966e3ca13e24db747b935a0935a80ca6
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type04
+      <MaskType>k__BackingField: 4
+      _materialsContent:
+        m_AssetGUID: ac2ff904c075b2d46a1b15a06df1d5c6
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 7a3b6f844bbc6b441a9e0741ebcf0049
+        m_SubObjectName:
+        m_SubObjectType:
+    <Empty>k__BackingField: 0
+    <Rare>k__BackingField: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <HasExtraColor>k__BackingField: 1
+    _baldMaterial:
+      m_AssetGUID: 539c98b258870ac4390fa84b7c13fc7d
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID: ba4d0f76ac05b134f9c209ae6a37ab65
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: f_hair_bob
+    _hairsByMasks:
+    - _id: Type01NoMask
+      <MaskType>k__BackingField: 0
+      _materialsContent:
+        m_AssetGUID: 6cefafa09acbeca4384f79aa58b3d725
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: ea0dcc81098bc6f479bb33f9390991ee
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type02
+      <MaskType>k__BackingField: 2
+      _materialsContent:
+        m_AssetGUID: 8e2f8d68e1ee89341a48a1011b1cd00a
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 942ead37a15114640aa4107a31856dca
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type03
+      <MaskType>k__BackingField: 3
+      _materialsContent:
+        m_AssetGUID: e67a564650e55234f93c429689547a2d
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: f25d8ee466e11084b9c3c70f914621c4
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type04
+      <MaskType>k__BackingField: 4
+      _materialsContent:
+        m_AssetGUID: d53179aab5c473a43a7548b07c836e14
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: c34e48ebed4c49347b7fbcb48ea0f300
+        m_SubObjectName:
+        m_SubObjectType:
+    <Empty>k__BackingField: 0
+    <Rare>k__BackingField: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <HasExtraColor>k__BackingField: 1
+    _baldMaterial:
+      m_AssetGUID: 539c98b258870ac4390fa84b7c13fc7d
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID: a7889b1eb0cf90744b01b6c9b31d5cea
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: f_hair_slick_back
+    _hairsByMasks:
+    - _id: Type01NoMask
+      <MaskType>k__BackingField: 0
+      _materialsContent:
+        m_AssetGUID: 6f3872b0320fbb0489da9818be387d44
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: abaa2aecf720fed498b4bbc7d49c7e13
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type02
+      <MaskType>k__BackingField: 2
+      _materialsContent:
+        m_AssetGUID: 8f1d3f4023404ca4f83b55817b82c5af
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 7897ea798d7a56d4d8ab8fb67f3841a2
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type03
+      <MaskType>k__BackingField: 3
+      _materialsContent:
+        m_AssetGUID: 31049d62e33a1d0498ef1fd2489e4708
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: f1c98babc88d8174fa68fb85e67b07cc
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type04
+      <MaskType>k__BackingField: 4
+      _materialsContent:
+        m_AssetGUID: c80436d63556a8b49969b12012175f48
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 1578842ae667e0245b5b30a3e1942dce
+        m_SubObjectName:
+        m_SubObjectType:
+    <Empty>k__BackingField: 0
+    <Rare>k__BackingField: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <HasExtraColor>k__BackingField: 1
+    _baldMaterial:
+      m_AssetGUID: 539c98b258870ac4390fa84b7c13fc7d
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID: a265588478dbb16489aa08ba8a83a1c0
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: f_hair_wolfcut_short
+    _hairsByMasks:
+    - _id: Type01NoMask
+      <MaskType>k__BackingField: 0
+      _materialsContent:
+        m_AssetGUID: d80d73bec3a2dc9499c68deb5b7c1fbf
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 180253314d1a1c24d85048ffd5343b91
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type02
+      <MaskType>k__BackingField: 2
+      _materialsContent:
+        m_AssetGUID: 0af87fe994239614faa5bf6f1e8db09a
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 1844cc54b3f7c0d42b680b44ed9f2ebc
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type03
+      <MaskType>k__BackingField: 3
+      _materialsContent:
+        m_AssetGUID: 0b5a4d99f387e094c971308ca6b55e1a
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 378175d688511b14390f759d1e9d1b25
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type04
+      <MaskType>k__BackingField: 4
+      _materialsContent:
+        m_AssetGUID: 604db4eb02c1a2d4aa3251eaf7a8886c
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 51639a993d171754aa7df20973e9fc75
+        m_SubObjectName:
+        m_SubObjectType:
+    <Empty>k__BackingField: 0
+    <Rare>k__BackingField: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <HasExtraColor>k__BackingField: 1
+    _baldMaterial:
+      m_AssetGUID: 539c98b258870ac4390fa84b7c13fc7d
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID: 7e375c48b189354418fe7bebd78cf3e4
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: f_hair_slick_back_bun
+    _hairsByMasks:
+    - _id: Type01NoMask
+      <MaskType>k__BackingField: 0
+      _materialsContent:
+        m_AssetGUID: b808a5416f1ec37458d3827e68516966
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 79e0e56c4c67e91468615a86244b7d4d
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type02
+      <MaskType>k__BackingField: 2
+      _materialsContent:
+        m_AssetGUID: e440f821c34e0ca4aa0a55c546e895aa
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: b8ac716ae6d56fc41b0c7552573730b3
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type03
+      <MaskType>k__BackingField: 3
+      _materialsContent:
+        m_AssetGUID: ece50897f0f272841b1619da3eb1a4f3
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: c79e1d8e4b9c803468882c6f8e39414a
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type04
+      <MaskType>k__BackingField: 4
+      _materialsContent:
+        m_AssetGUID: f969b761c0febd543bd87d56420c93a7
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 07620e6a7359bd94bb8cb7e27bb8e989
+        m_SubObjectName:
+        m_SubObjectType:
+    <Empty>k__BackingField: 0
+    <Rare>k__BackingField: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <HasExtraColor>k__BackingField: 1
+    _baldMaterial:
+      m_AssetGUID: a1141b41db1e21a498fab44c7a36a1e1
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID: c5e0b12fc4ccced4c98d450146a46416
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  - <Identified>k__BackingField:
+      _id: f_hair_mohawk
+    _hairsByMasks:
+    - _id: Type01NoMask
+      <MaskType>k__BackingField: 0
+      _materialsContent:
+        m_AssetGUID: b823418ae7afbfb4e90ca368f6b8f64c
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 219214b2161b602499ecba0256f20068
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type02
+      <MaskType>k__BackingField: 2
+      _materialsContent:
+        m_AssetGUID: 86127383d4b473f4a9b5347abf950493
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 058742a3a66787e4e99f533e2032928e
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type03
+      <MaskType>k__BackingField: 3
+      _materialsContent:
+        m_AssetGUID: 2749bf7ef0e0b3e438b85fbfde67b03f
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 963f59bdce6ad8948b44507e1d9bc0f2
+        m_SubObjectName:
+        m_SubObjectType:
+    - _id: Type04
+      <MaskType>k__BackingField: 4
+      _materialsContent:
+        m_AssetGUID: aa9278dc9270363469d73df1f4a2d3d1
+        m_SubObjectName:
+        m_SubObjectType:
+      _meshesContent:
+        m_AssetGUID: 7d666029a98f5fb4abf87f8ebb06b41b
+        m_SubObjectName:
+        m_SubObjectType:
+    <Empty>k__BackingField: 0
+    <Rare>k__BackingField: 1
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName:
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    <HasExtraColor>k__BackingField: 1
+    _baldMaterial:
+      m_AssetGUID: 252bfe229f4d9d946917b69a038da57d
+      m_SubObjectName:
+      m_SubObjectType:
+    _icon:
+      m_AssetGUID: 55fa0a70f7d3ad94984463098aa732a2
+      m_SubObjectName:
+      m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  references:
+    version: 2
+    RefIds: []

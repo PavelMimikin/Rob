@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -646467018, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: CharacterSexesViewDescription
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: male
+    _characterView:
+      m_AssetGUID: a583542b826b6534ba59dbc2fa920c1f
+      m_SubObjectName:
+      m_SubObjectType:
+    <Gender>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 11e0d405fe6e44c41938a4848f1d1e9b, type: 2}
+  - <Identified>k__BackingField:
+      _id: female
+    _characterView:
+      m_AssetGUID: cc6b0b68d8ddc9547920dac4449257f5
+      m_SubObjectName:
+      m_SubObjectType:
+    <Gender>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 2f03884809a77ca4296167648eab7600, type: 2}

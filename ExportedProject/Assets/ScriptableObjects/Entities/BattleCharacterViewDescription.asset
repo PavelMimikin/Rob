@@ -1,0 +1,364 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -526860599, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: BattleCharacterViewDescription
+  m_EditorClassIdentifier:
+  <StartFire>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 14f97cab68bbfd34284e510287fd4693, type: 2}
+  <StopFire>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 1ca14e3992dfb3845828480d631edd4e, type: 2}
+  <StopImmediately>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 012620485f7f09e45839d6a7f23be8c3, type: 2}
+  <ReloadCast>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 0f94785787e7f14409a1338e8f9560fa, type: 2}
+  <ReloadPostCast>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: a33b9f1f8e6174c43aeca3c69af63424, type: 2}
+  <Unlock>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: c88842faba4f56144ac4ed8cd4523588, type: 2}
+  <RepairBreach>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: c88842faba4f56144ac4ed8cd4523588, type: 2}
+  <Hide>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 315937cdaaafa5347838c515c706ed8a, type: 2}
+  <UseItem>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: ee9c03637c11f884486be7849a36a4f3, type: 2}
+  <Dead>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 245cb218eeb8b1244a4e5bde3198efda, type: 2}
+  <Kill>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 72babab406cea8b4986545b4af02fb84, type: 2}
+  <BlankWeapon>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 248e3472632e5fd45908a7193367a4c3, type: 2}
+  <AttentionUp>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: e229030f4fd4ff848ab94d5f12df17ab, type: 2}
+  <TakeLoot>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 430b7f49e6d4e5a40bab2c9539212eae, type: 2}
+  <TakingArrestBag>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: cbf9d88108eca3544bf21e760695a6a6, type: 2}
+  <ArrestBag>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 02b954e2e1549644dacf23f30c723037, type: 2}
+  <CopScream>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 2b4da75f859495a4595915dc135bb72b, type: 2}
+  <Bollard>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 5194b9c3173cbd145a7c8288ddb7c492, type: 2}
+  <BollardUnavailable>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: dd6c8190a34f56f40abfe892bf04e260, type: 2}
+  <HandcuffsArrest>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 3c84c21bf51b67b47b5a9dd0546ef579, type: 2}
+  <FindRareLoot>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 76dda54fee3b17a4a9eefc04b488a4c7, type: 2}
+  <HandcuffsBreak>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 124d29d01e365954f99a2fc48b541cdb, type: 2}
+  <HandsUp>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: f0af1ca001400b84dadda848e54df079, type: 2}
+  <BecomeRobber>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 068a1ff24e442b047a0e8fd514c47d6e, type: 2}
+  <CinematicRobberMusic>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 346d8ba2676938a419d1ba6a96c883db, type: 2}
+  <RobberReady>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: c2a6611a726081b429af2069fa7c0057, type: 2}
+  <ThreatenSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: e9eb3b7ffaf70d04d9a6612068ef514c, type: 2}
+  <LootingNodeSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 389da36bb00181d46822aad627cc316f, type: 2}
+  <FinishLootingNodeSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 73b0203711f68924284b51acea30290a, type: 2}
+  <SearchingTrashSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 6d26c1aacc4672049b05858baadf9e67, type: 2}
+  <FinishSearchingTrashSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: c599a8aa545d756428ed477132ae88f9, type: 2}
+  <DestroyArmor>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 4d23f20bd2b8a4c4fa619ee542746334, type: 2}
+  <TakeItemInHands>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 65904b147af481b489955c1e6005eaab, type: 2}
+  <TakeAwayItemFromHands>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: a5b32d57c224ac040bdd9c45b63ff8a5, type: 2}
+  <AimEnter>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 86e60be57ce3cf74397b54bae5d14740, type: 2}
+  <AimExit>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 6fe5420e8b6e1274aacb60423e875c91, type: 2}
+  <BulletWhistle>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 2a0eee627b13993419dd3c8395f2416e, type: 2}
+  <Jump>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 144c091ede4cd1c4c81ac32103ab31d8, type: 2}
+  <Grounded>k__BackingField:
+  - <Distance>k__BackingField: 2
+    <Event>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 23893fcc925a11e4fb7a0a07130488f7, type: 2}
+  - <Distance>k__BackingField: 5
+    <Event>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 23893fcc925a11e4fb7a0a07130488f7, type: 2}
+  - <Distance>k__BackingField: 1000000
+    <Event>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 23893fcc925a11e4fb7a0a07130488f7, type: 2}
+  <Crouch>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: fa751b8275c7821459c3c59700c5556a, type: 2}
+  <ReceiveDamageFromEnvironment>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: f28a611b7e8b5de4c92a9118c8296830, type: 2}
+  <ReceiveDamageDropArmor>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 4d23f20bd2b8a4c4fa619ee542746334, type: 2}
+  <KnockoutSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 72c1b6a14631e6c4f98ef28fce1f5a20, type: 2}
+  <KnockdownGrounded>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: ee551feba16089f4c8bc1cec08b44d31, type: 2}
+  <ReviveSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 76065d99ec3ccda40bde64d308fd588f, type: 2}
+  <DistantUseKinematic>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 4bb5866071458af449fd8709f733dc50, type: 2}
+  <RaidDefenseBlock>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 26ef4be5f97355f42b60c51f6f2ded4c, type: 2}
+  <RepairDefenseBlock>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: aaa45c697a0834741a3826fa28cb9680, type: 2}
+  <FirstAidCabinetUseSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: a156b379f6a4fcd4db62b5c8cbfc2d12, type: 2}
+  <FirstAidCabinetFinishUseSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 6949b256237db574ba5bb8f7fae964e2, type: 2}
+  <ChargedWorkbenchCabinetUseSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 578db4c069639c74ab99eab2c2d1f423, type: 2}
+  <ChargedWorkbenchCabinetFinishUseSound>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 7a751fcb2c07e7d4482caf96efbb50b9, type: 2}
+  <MeleeAttack>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 5c88265b01ab8794dab17fc258febdeb, type: 2}
+  <HitMarkerArmour>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 12fa392882bcfe54b9f38fd97d98f633, type: 2}
+  <HitMarkerArmourCritical>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 671856d58f760af458cdc645fd596505, type: 2}
+  <HitMarkerFlesh>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: a33c1d57aaace6d45a1a3516676499ba, type: 2}
+  <HitMarkerFleshCritical>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 1b9a1e15605317d46be29a97c1e5e66a, type: 2}
+  <FootstepWalk>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 7e6fd93fc535fce419c862924254da57, type: 2}
+  <FootstepCrouch>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 9f2842dbcc477dc428520e2be44682a5, type: 2}
+  <FootstepSprint>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 421529482aa52b048a1cd9f4bf79c630, type: 2}
+  <FootstepKnocked>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: b421f933b0df0f844bbfe26af5879f79, type: 2}
+  <FootstepWhenTurning>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: b2f500af3d3032d46b9faeaf7cdff56f, type: 2}
+  <LowStamina>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: e5f43a9b282580d439a27c929abad21e, type: 2}
+  <ZeroStamina>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: de19cb8854ce8ae49b5537f8a8269e70, type: 2}
+  <BelongingSelf>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 058a6c1131042bc448fc8dd16255599a, type: 2}
+  <BelongingOther>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: ee9f0a3188e89af4f84afdf362c0caee, type: 2}
+  <BodyCarCollision>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: c76ff6ffd54ae1749a741ff53a83d77c, type: 2}
+  <WaterDeath>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 2a7de441ebc20a34995d22d65da7deab, type: 2}
+  <Indoor>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 4bd24d89c02c3d34eb77c1effafd33cd, type: 2}
+  <Outdoor>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 3e8723bf07d4b9442996cf7ae39674ad, type: 2}
+  <Velocity>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: d186450ce7ca648498ddc422424cb923, type: 2}
+  _firstFootstepCooldown: 0.1
+  <BecomeCop>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 52f39223ae286a647a8640f98cc7b0b5, type: 2}
+  <ExtendBattleMode>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 58ad29a6b13eef849aefe03a2febb670, type: 2}
+  <StopBattleMode>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 523db28d9be78894aa3cf2cef25f9064, type: 2}
+  <BattleMode>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 01dcea7aa1575ff4a94140fc4c30e46d, type: 2}
+  <JogToKnockoutSpeedRatio>k__BackingField: 10
+  <PlayerHp>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: c51f97cad04ad034ebe58a9f61542354, type: 2}
+  <FarLODDistance>k__BackingField: 100
+  <MidLODDistance>k__BackingField: 50
+  <CloseLODDistance>k__BackingField: 25
+  <SoundSource3d>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 1fa8af20e3419bb4190d0212ee53dc9d, type: 2}
+  <SoundSourceUI>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    groupIdInternal: 0
+    groupGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 6462f9d2a799cef4c9d7dfb5582bc919, type: 2}
+  <AnimatorControllers>k__BackingField: {fileID: 11400000, guid: 76eae091dacb2714d9f22ab915a9d4c1, type: 2}

@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 910162636, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: SecurityPanelViewDescriptions
+  m_EditorClassIdentifier:
+  _list:
+  - <Identified>k__BackingField:
+      _id: panel0
+    <SecurityPanelType>k__BackingField: 0
+    <HackSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 552d676e6216707409e1dfa1eea88c41, type: 2}
+    <RepairSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4839ac0b01e5a4247980c64348a66d73, type: 2}
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 41374521057669120
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - <Identified>k__BackingField:
+      _id: cam_control_01
+    <SecurityPanelType>k__BackingField: 1
+    <HackSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: e2da64c11b29b0d44a5d880b5857918a, type: 2}
+    <RepairSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: e2da64c11b29b0d44a5d880b5857918a, type: 2}
+    <Name>k__BackingField:
+      m_TableReference:
+        m_TableCollectionName: GUID:27f63cf7789558844b4b2a8478305c60
+      m_TableEntryReference:
+        m_KeyId: 41374647373328384
+        m_Key:
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  <Haked>k__BackingField:
+    idInternal: 0
+    valueGuidInternal:
+    WwiseObjectReference: {fileID: 11400000, guid: 30357285739d4514f9e5b50455751a53, type: 2}
+  references:
+    version: 2
+    RefIds: []

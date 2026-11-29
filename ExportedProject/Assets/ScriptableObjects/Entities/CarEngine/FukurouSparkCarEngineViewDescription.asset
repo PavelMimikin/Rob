@@ -1,0 +1,1146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1985242994, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: FukurouSparkCarEngineViewDescription
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <SlippingRpmCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 3482.1213
+        outSlope: 3482.1213
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.101141036
+      - serializedVersion: 3
+        time: 3.9921875
+        value: 4650.081
+        inSlope: 92.40262
+        outSlope: 92.40262
+        weightedMode: 0
+        inWeight: 0.112600654
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <AdditiveRpmForMaxVelocityCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 1.4245688
+        outSlope: 1.4245688
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.03698891
+      - serializedVersion: 3
+        time: 0.20195866
+        value: 17.038183
+        inSlope: 0.62547266
+        outSlope: 0.62547266
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.34287572
+        value: -652.6369
+        inSlope: 72.56171
+        outSlope: 72.56171
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.07937343
+      - serializedVersion: 3
+        time: 10
+        value: 0
+        inSlope: 42.345783
+        outSlope: 42.345783
+        weightedMode: 0
+        inWeight: 0.105164595
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 10.183508
+        value: -659.8381
+        inSlope: 41.261963
+        outSlope: 41.261963
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.06426963
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30.03
+        value: -660
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 60
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 60.03
+        value: -660
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 100
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CutoffAdditiveRpmCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: -122770.09
+        outSlope: -122770.09
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.007603079
+        value: -933.4307
+        inSlope: -7855.82
+        outSlope: -7855.82
+        weightedMode: 0
+        inWeight: 0.64405596
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.07
+        value: 0
+        inSlope: 14959.563
+        outSlope: 14959.563
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CutoffThreshold>k__BackingField: 4500
+    <RpmByGearConvertCurve>k__BackingField:
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.4716458
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2001.8851
+        value: 2946.066
+        inSlope: 1.4716458
+        outSlope: 1.9644094
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 6000
+        value: 10800
+        inSlope: 1.9644094
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.8915627
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1836.0863
+        value: 3473.0723
+        inSlope: 1.8915627
+        outSlope: 0.3157594
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3499.6152
+        value: 3998.3472
+        inSlope: 0.3157594
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.2036992
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2480.4385
+        value: 2985.702
+        inSlope: 1.2036992
+        outSlope: 0.4007591
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5003.1724
+        value: 3996.7104
+        inSlope: 0.4007591
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.86235386
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 4474.1396
+        value: 3858.2915
+        inSlope: 0.86235386
+        outSlope: 0.1492021
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5507.8545
+        value: 4012.524
+        inSlope: 0.1492021
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.57541937
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 3516.235
+        value: 2023.3098
+        inSlope: 0.57541937
+        outSlope: 0.92944515
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 4671.3755
+        value: 3096.9495
+        inSlope: 0.92944515
+        outSlope: -3.7678914
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 4946.6235
+        value: 2059.8447
+        inSlope: -3.7678914
+        outSlope: 9.830372
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <Identified>k__BackingField:
+      _id: ecu_1
+  - <SlippingRpmCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 3482.1213
+        outSlope: 3482.1213
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.101141036
+      - serializedVersion: 3
+        time: 3.982349
+        value: 4142.9355
+        inSlope: 92.40262
+        outSlope: 92.40262
+        weightedMode: 0
+        inWeight: 0.112600654
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <AdditiveRpmForMaxVelocityCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 1.4245688
+        outSlope: 1.4245688
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.03698891
+      - serializedVersion: 3
+        time: 0.20195866
+        value: 17.038183
+        inSlope: 0.62547266
+        outSlope: 0.62547266
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.34287572
+        value: -652.6369
+        inSlope: 72.56171
+        outSlope: 72.56171
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.07937343
+      - serializedVersion: 3
+        time: 10
+        value: 0
+        inSlope: 42.345783
+        outSlope: 42.345783
+        weightedMode: 0
+        inWeight: 0.105164595
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 10.183508
+        value: -659.8381
+        inSlope: 41.261963
+        outSlope: 41.261963
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.06426963
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30.03
+        value: -660
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 60
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 60.03
+        value: -660
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 100
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CutoffAdditiveRpmCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.15
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CutoffThreshold>k__BackingField: 4500
+    <RpmByGearConvertCurve>k__BackingField:
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.4848331
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2007.2557
+        value: 2980.4397
+        inSlope: 1.4848331
+        outSlope: 1.9584427
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 6000
+        value: 10800
+        inSlope: 1.9584427
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.8339735
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1854.9888
+        value: 3402.0002
+        inSlope: 1.8339735
+        outSlope: 0.44138357
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3504.0564
+        value: 4129.8716
+        inSlope: 0.44138357
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.2270885
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2995.026
+        value: 3675.1616
+        inSlope: 1.2270885
+        outSlope: 0.1601222
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5003.1724
+        value: 3996.7104
+        inSlope: 0.1601222
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.3436917
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1500.9279
+        value: 515.85645
+        inSlope: 0.3436917
+        outSlope: 1.486364
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3511.2065
+        value: 3503.8623
+        inSlope: 1.486364
+        outSlope: 0.2547578
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5507.8545
+        value: 4012.524
+        inSlope: 0.2547578
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.72799116
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 4493.1777
+        value: 3270.9937
+        inSlope: 0.72799116
+        outSlope: -5.0190463
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 4646.972
+        value: 2499.0923
+        inSlope: -5.0190463
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <Identified>k__BackingField:
+      _id: ecu_2
+  - <SlippingRpmCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 3482.1213
+        outSlope: 3482.1213
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.101141036
+      - serializedVersion: 3
+        time: 3.982349
+        value: 4142.9355
+        inSlope: 92.40262
+        outSlope: 92.40262
+        weightedMode: 0
+        inWeight: 0.112600654
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <AdditiveRpmForMaxVelocityCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 1.4245688
+        outSlope: 1.4245688
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.03698891
+      - serializedVersion: 3
+        time: 0.20195866
+        value: 17.038183
+        inSlope: 0.62547266
+        outSlope: 0.62547266
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.34287572
+        value: -652.6369
+        inSlope: 72.56171
+        outSlope: 72.56171
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.07937343
+      - serializedVersion: 3
+        time: 10
+        value: 0
+        inSlope: 42.345783
+        outSlope: 42.345783
+        weightedMode: 0
+        inWeight: 0.105164595
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 10.183508
+        value: -659.8381
+        inSlope: 41.261963
+        outSlope: 41.261963
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.06426963
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30.03
+        value: -660
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 60
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 60.03
+        value: -660
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 100
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CutoffAdditiveRpmCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.15
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CutoffThreshold>k__BackingField: 4500
+    <RpmByGearConvertCurve>k__BackingField:
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.4848331
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2007.2557
+        value: 2980.4397
+        inSlope: 1.4848331
+        outSlope: 1.9584427
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 6000
+        value: 10800
+        inSlope: 1.9584427
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.1785973
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 3504.0564
+        value: 4129.8716
+        inSlope: 1.1785973
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.8021101
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2493.4114
+        value: 1999.9904
+        inSlope: 0.8021101
+        outSlope: 0.79558176
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5003.1724
+        value: 3996.7104
+        inSlope: 0.79558176
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.7517095
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 3006.5977
+        value: 2260.0881
+        inSlope: 0.7517095
+        outSlope: 0.7006221
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5507.8545
+        value: 4012.524
+        inSlope: 0.7006221
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.50232893
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 4001.4111
+        value: 2010.0245
+        inSlope: 0.50232893
+        outSlope: 1.3188796
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5529.564
+        value: 4025.474
+        inSlope: 1.3188796
+        outSlope: 0.07257536
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5712.0117
+        value: 4038.7153
+        inSlope: 0.07257536
+        outSlope: -5.0392356
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 6020.7686
+        value: 2482.817
+        inSlope: -5.0392356
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <Identified>k__BackingField:
+      _id: ecu_3
+  _default:
+    <SlippingRpmCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 3482.1213
+        outSlope: 3482.1213
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.101141036
+      - serializedVersion: 3
+        time: 4
+        value: 4000
+        inSlope: 92.40262
+        outSlope: 92.40262
+        weightedMode: 0
+        inWeight: 0.112600654
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <AdditiveRpmForMaxVelocityCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 1.4245688
+        outSlope: 1.4245688
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.03698891
+      - serializedVersion: 3
+        time: 0.8676187
+        value: -0.9194946
+        inSlope: -38.756626
+        outSlope: -38.756626
+        weightedMode: 0
+        inWeight: 0.42281276
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1.4566268
+        value: -1110.4261
+        inSlope: 47.071274
+        outSlope: 47.071274
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.27193493
+      - serializedVersion: 3
+        time: 1.8161542
+        value: -1007.6645
+        inSlope: 74.77973
+        outSlope: 74.77973
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.06901031
+      - serializedVersion: 3
+        time: 14.842111
+        value: -119.80745
+        inSlope: 41.619953
+        outSlope: 41.619953
+        weightedMode: 0
+        inWeight: 0.06811078
+        outWeight: 1
+      - serializedVersion: 3
+        time: 14.878716
+        value: -1022.00476
+        inSlope: 83.328255
+        outSlope: 83.328255
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.05115885
+      - serializedVersion: 3
+        time: 15.135955
+        value: -938.4469
+        inSlope: 49.24093
+        outSlope: 49.24093
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.04628166
+      - serializedVersion: 3
+        time: 51.094196
+        value: -19.534195
+        inSlope: 6.725991
+        outSlope: 6.725991
+        weightedMode: 0
+        inWeight: 0.09312269
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CutoffAdditiveRpmCurve>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.07
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    <CutoffThreshold>k__BackingField: 4500
+    <RpmByGearConvertCurve>k__BackingField:
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.1061924
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 4511.6646
+        value: 4990.7686
+        inSlope: 1.1061924
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 1.2450424
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1997.3422
+        value: 2486.776
+        inSlope: 1.2450424
+        outSlope: 0.36892962
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.72716254
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2207.8784
+        value: 1605.4865
+        inSlope: 0.72716254
+        outSlope: 1.1534929
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3503.898
+        value: 3100.4358
+        inSlope: 1.1534929
+        outSlope: 0.3591698
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.60575575
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2704.159
+        value: 1638.0598
+        inSlope: 0.60575575
+        outSlope: 1.0388625
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 4483.852
+        value: 3486.9163
+        inSlope: 1.0388625
+        outSlope: 1.0036228
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    - serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0.46480718
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 3204.1729
+        value: 1489.3225
+        inSlope: 0.46480718
+        outSlope: 0.38799813
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.51384676
+      - serializedVersion: 3
+        time: 4346.917
+        value: 2743.048
+        inSlope: 1.0971184
+        outSlope: -2.501163E-06
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 4444.528
+        value: 2743.0479
+        inSlope: -2.501163E-06
+        outSlope: -10.915134
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 4515.454
+        value: 1968.878
+        inSlope: -10.915134
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4

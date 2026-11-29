@@ -1,0 +1,381 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 813426710, guid: 8ee9d09bfb0ca5b2fc6e481ec0946567, type: 3}
+  m_Name: ColorThemeViewDescription
+  m_EditorClassIdentifier:
+  _colors:
+  - Guid: 95e4198c-e79f-4a4d-a7d6-7894e7e63801
+    Name: Base/Brand Main
+    Color: {r: 0.77254903, g: 0.9843137, b: 0.19215687, a: 1}
+  - Guid: 7f262784-14ba-4109-938e-d20367fa86e8
+    Name: Base/DarkGreen
+    Color: {r: 0.5764706, g: 0.73333335, b: 0.18039216, a: 1}
+  - Guid: 05c6081c-0990-4f79-a562-d3bb6c928f65
+    Name: Base/Brand Target
+    Color: {r: 1, g: 0.79607844, b: 0.24313726, a: 1}
+  - Guid: 27e7c100-2edc-4db4-9ce2-a37ae4cf8d73
+    Name: Base/Brand Second
+    Color: {r: 0.99607843, g: 0.11764706, b: 0.4862745, a: 1}
+  - Guid: 2db9a18e-f163-49a3-ba6f-2da97d902541
+    Name: Base/Neutral White
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 1}
+  - Guid: 2f105e60-ec7c-4795-8ead-96dda7a56739
+    Name: Base/Neutral Black
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 1}
+  - Guid: fe2c326c-31d5-478e-850a-768867b76d05
+    Name: Base/Neutral Gray
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 1}
+  - Guid: fca74e23-630e-48c5-91ff-d7c74881df8c
+    Name: Base/Neutral Attention
+    Color: {r: 1, g: 0.28235295, b: 0.28235295, a: 1}
+  - Guid: 62420020-9f13-43cb-a39b-e65ce9d599a9
+    Name: Base/Black Default
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 1}
+  - Guid: 93dd8c07-98ef-4e7c-83ba-e9ebf80cd8af
+    Name: Base/Black Light
+    Color: {r: 0.14901961, g: 0.14509805, b: 0.14509805, a: 1}
+  - Guid: f5a624d7-6e5c-4e22-bcc1-1254548ca1da
+    Name: Base/Black Lighter
+    Color: {r: 0.22745098, g: 0.22745098, b: 0.21568628, a: 1}
+  - Guid: b5d4622c-9f12-4709-b44c-ba9a5dd2e8e7
+    Name: Base/Gray Dark
+    Color: {r: 0.3019608, g: 0.29803923, b: 0.30588236, a: 1}
+  - Guid: 1fc12179-0f3c-4bc4-a6ba-bbd9872511e3
+    Name: Base/Gray Default
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 1}
+  - Guid: f45474f7-5a77-4722-a5a0-2b3d66d6a5ab
+    Name: Base/Hint Gray
+    Color: {r: 0.7137255, g: 0.7137255, b: 0.70980394, a: 1}
+  - Guid: a2b977ba-9e00-4e11-81dd-b339c22b761a
+    Name: Base/Gray Light
+    Color: {r: 0.84705883, g: 0.84313726, b: 0.8352941, a: 1}
+  - Guid: 8a0a7b5d-c7fd-4c44-a498-66ae1f983a5f
+    Name: Base/Gray Lighter
+    Color: {r: 0.9529412, g: 0.9529412, b: 0.9490196, a: 1}
+  - Guid: c2f672c4-5a65-42f7-ab38-657fdde8d2e1
+    Name: Base/Attention Light
+    Color: {r: 1, g: 0.47843137, b: 0.47843137, a: 1}
+  - Guid: 6bdf569a-07b2-4a08-be64-0cd7754db8b4
+    Name: Base/Attention Default
+    Color: {r: 1, g: 0.28235295, b: 0.28235295, a: 1}
+  - Guid: d0f3cfed-49f5-4f2b-8453-c5d1a91968ca
+    Name: Base/Attention Dark
+    Color: {r: 0.8509804, g: 0.24705882, b: 0.24705882, a: 1}
+  - Guid: 6e1850cd-fbba-491e-b2fd-25d0ff4c23fe
+    Name: Base/DarkRed
+    Color: {r: 0.74509805, g: 0.23529412, b: 0.23137255, a: 1}
+  - Guid: 03f48fef-1a24-4a1c-938a-0b2022abfaf7
+    Name: Base/Black 80
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.8}
+  - Guid: f59461ee-61e6-4e16-9db8-fe11b8790ef9
+    Name: Base/Black 70
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.69803923}
+  - Guid: 1f36652c-9718-4e07-89f9-110f1c7ff054
+    Name: Base/Black 60
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.6}
+  - Guid: e22b2676-79b6-4121-9cd3-0aa2d463946a
+    Name: Base/Black 50
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.5019608}
+  - Guid: 966d4b4c-963b-4b78-9124-056d39b2eb52
+    Name: Base/Black 40
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.4}
+  - Guid: 8baed74f-d2e9-45a0-8a2b-08ab412e17d5
+    Name: Base/Black 20
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.2}
+  - Guid: 3467673e-9d87-4cc6-b664-9312eca7a513
+    Name: Base/Gray 80
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 0.8}
+  - Guid: 24f69dfc-f824-4576-a0c1-53fd11916c33
+    Name: Base/Gray 60
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 0.6}
+  - Guid: c31f7da3-71cc-479d-8457-7d0e95362e31
+    Name: Base/Gray 40
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 0.4}
+  - Guid: 146a5b87-47a2-47ae-89a5-aa0313e3143f
+    Name: Base/Gray 20
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 0.2}
+  - Guid: 344ce539-87b7-4069-8e03-c1669ca08ebf
+    Name: Base/White 70
+    Color: {r: 0.9294118, g: 0.91372555, b: 0.8941177, a: 0.69803923}
+  - Guid: fb49c601-7f77-40e9-8cdc-4685b77b78af
+    Name: Base/White 40
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.4}
+  - Guid: 3d836289-bc51-4906-be8e-26c2cfb64166
+    Name: Base/White 30
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.29803923}
+  - Guid: afd93bc7-3236-41cc-a9e8-c2e653a51632
+    Name: Base/White 20
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.2}
+  - Guid: 23a92821-4678-45df-88cf-af65fabdc598
+    Name: Base/White 10
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.101960786}
+  - Guid: e53b150a-6c9b-4626-a59e-2dec3a52d984
+    Name: Base/Extreme White Bold
+    Color: {r: 1, g: 1, b: 1, a: 1}
+  - Guid: 608a4e40-ce77-4a92-94e5-731ec4e19ed8
+    Name: Base/Extreme Black Bold
+    Color: {r: 0, g: 0, b: 0, a: 1}
+  - Guid: 9793d7b9-1586-4609-b1e9-e9cce402da0b
+    Name: Base/Extreme Transparent
+    Color: {r: 1, g: 1, b: 1, a: 0}
+  - Guid: f3068579-efdd-4b37-a2d4-dd7f6470cb87
+    Name: Rarity/No Rare
+    Color: {r: 1, g: 1, b: 1, a: 0}
+  - Guid: 813b82f7-9669-4b59-9721-2a152f7782c4
+    Name: Rarity/Common
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 1}
+  - Guid: fc2f2173-881c-4afc-a697-4ba3034cb068
+    Name: Rarity/Uncommon
+    Color: {r: 0.40392157, g: 0.972549, b: 0.20784314, a: 1}
+  - Guid: a8ffb8f4-b334-43c7-ae2e-60e2b38fa5d6
+    Name: Rarity/Rare
+    Color: {r: 0, g: 0.6509804, b: 0.9254902, a: 1}
+  - Guid: 1a361bac-fb91-4e8c-b67c-f6cb3d4939ba
+    Name: Rarity/Epic
+    Color: {r: 0.8901961, g: 0.45882353, b: 1, a: 1}
+  - Guid: c1047f26-692b-4820-bc07-818129ad953b
+    Name: Rarity/Exotic
+    Color: {r: 0.9098039, g: 0.1882353, b: 0.1882353, a: 1}
+  - Guid: 4d814aa3-119c-4dfe-8c3b-2e69d5df33bf
+    Name: Rarity/Legendary
+    Color: {r: 1, g: 0.8339342, b: 0, a: 1}
+  - Guid: d0515eaf-cae9-42a2-a135-fef2c297c24c
+    Name: User/Player
+    Color: {r: 0.77254903, g: 0.9843137, b: 0.19215687, a: 1}
+  - Guid: 5e4ce21e-37bf-4175-949e-09975fe2c162
+    Name: User/Friend
+    Color: {r: 0, g: 0.6509804, b: 0.9254902, a: 1}
+  - Guid: 6d899fae-6d2b-48d0-aedf-eec90755b401
+    Name: User/Neutral
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 1}
+  - Guid: ce2b3d4c-505e-43ec-9c10-a6184a79e8a0
+    Name: User/Enemy
+    Color: {r: 1, g: 0.28235295, b: 0.28235295, a: 1}
+  - Guid: ac21f77e-ebfe-4757-9344-04ad71eefc42
+    Name: User/Party 1
+    Color: {r: 0.45882353, g: 1, b: 0.85490197, a: 1}
+  - Guid: 16ff2319-ed36-4459-a660-2eba52301937
+    Name: User/Party 2
+    Color: {r: 0.8901961, g: 0.45882353, b: 1, a: 1}
+  - Guid: 3853f9c0-8ebb-48fc-b5d6-9255cd6065d8
+    Name: User/Party 3
+    Color: {r: 1, g: 0.5882353, b: 0.20784314, a: 1}
+  - Guid: 3b6829e4-9674-4306-985c-e617db0981b3
+    Name: Gameplay/Positive
+    Color: {r: 0.77254903, g: 0.9843137, b: 0.19215687, a: 1}
+  - Guid: 813a1aa9-076d-466d-a7eb-b232d31ed240
+    Name: Gameplay/Negative
+    Color: {r: 1, g: 0.28235295, b: 0.28235295, a: 1}
+  - Guid: 9f02d68f-6827-416e-a524-0f329e6c97ee
+    Name: Gameplay/Negatie Dark
+    Color: {r: 0.8509804, g: 0.24705882, b: 0.24705882, a: 1}
+  - Guid: 6c86fecd-bc6c-4543-bee4-7079da43e361
+    Name: Gameplay/Offense
+    Color: {r: 1, g: 0.28235295, b: 0.28235295, a: 1}
+  - Guid: 99713a08-4e9d-4bb9-a953-8515e1469687
+    Name: Gameplay/Defence
+    Color: {r: 0, g: 0.6509804, b: 0.9254902, a: 1}
+  - Guid: b74983ff-16da-4f59-a27a-080daf099ec7
+    Name: Background/BG Black
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 1}
+  - Guid: d2a21ff4-96fe-4fbf-aec5-3d0267a2b7af
+    Name: Background/BG Black 80
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.8}
+  - Guid: 4243fe82-3aaf-401f-b220-073ae525a8e8
+    Name: Background/BG Black 70
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.69803923}
+  - Guid: a1e2e7c9-61e3-4e1d-8ad6-4f03ea00fe4c
+    Name: Background/BG Black 60
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.6}
+  - Guid: d48b6a22-e9ab-4894-93ff-7718210d4525
+    Name: Background/BG Black 50
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.5019608}
+  - Guid: 74e1a94e-1b14-47c2-a3c6-7e35a77f383b
+    Name: Background/BG Black 40
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.4}
+  - Guid: 0449f570-64b3-4e34-8b16-7d3ef0cbe469
+    Name: Background/BG Black 20
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 0.2}
+  - Guid: af719d35-d31a-449f-ba40-0f4392b529d5
+    Name: Background/BG Gray 80
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 0.8}
+  - Guid: 8946984c-9e87-4d0f-b004-2c45f88229f1
+    Name: Background/BG Gray 60
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 0.6}
+  - Guid: a65575fa-b561-43f7-b1ee-c4f4e6376812
+    Name: Background/BG Gray 40
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 0.4}
+  - Guid: 3c94924e-4601-437c-bfa2-8c86f4bb6a3d
+    Name: Background/BG Gray 20
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 0.2}
+  - Guid: c82455b6-8179-4c38-a2b1-1ed3a7e7d5b3
+    Name: Background/BG White
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 1}
+  - Guid: b7e5e5d0-ee26-4aa8-867a-e6363b46af60
+    Name: Background/BG White 70
+    Color: {r: 0.9294118, g: 0.91372555, b: 0.8941177, a: 0.69803923}
+  - Guid: afd859c7-624f-4bad-ab7e-07d513f15b64
+    Name: Background/BG White 40
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.4}
+  - Guid: cfc896d2-69a7-441b-9236-cd8c774476e8
+    Name: Background/BG White 30
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.29803923}
+  - Guid: fcdb6487-33df-437d-8eeb-f64cbd094cc5
+    Name: Background/BG White 20
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.2}
+  - Guid: 002ede8e-4f4c-4d96-9bf1-be36a915f0cf
+    Name: Background/BG White 10
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.101960786}
+  - Guid: 15f4912d-68cd-4eb0-b516-395a3974935d
+    Name: Text/White
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 1}
+  - Guid: f0dac4c5-d501-43c5-8f2f-7d562374fded
+    Name: Text/Main
+    Color: {r: 0.77254903, g: 0.9843137, b: 0.19215687, a: 1}
+  - Guid: dddb3302-8fee-4c24-b00a-b2dd5f0bc283
+    Name: Text/Target
+    Color: {r: 1, g: 0.79607844, b: 0.24313726, a: 1}
+  - Guid: ed983f19-bde8-4c19-9d5d-b57a4a71d27c
+    Name: Text/Black
+    Color: {r: 0.09019608, g: 0.08235294, b: 0.078431375, a: 1}
+  - Guid: 8de0d4a9-9122-4a09-bba6-83e9e0bd21d4
+    Name: Text/Second
+    Color: {r: 0.99607843, g: 0.11764706, b: 0.4862745, a: 1}
+  - Guid: 473c07d7-d84f-489d-a494-e400aa5bdb29
+    Name: Text/Gray
+    Color: {r: 0.6039216, g: 0.59607846, b: 0.5803922, a: 1}
+  - Guid: 7a9aab2b-0f98-4aa1-b9f7-28806a22660f
+    Name: Text/Attention
+    Color: {r: 1, g: 0.28235295, b: 0.28235295, a: 1}
+  - Guid: 0342ccf7-dc69-4540-868b-c81089f42ce9
+    Name: Chat/System High Priority
+    Color: {r: 1, g: 0.28235295, b: 0.28235295, a: 1}
+  - Guid: 90b5685a-1f94-4d6d-a1ff-5ec24366c305
+    Name: Chat/System Mid Priority
+    Color: {r: 1, g: 0.5882353, b: 0.20784315, a: 1}
+  - Guid: 6b908d64-2fdf-470a-84fb-b7c2e1380b8e
+    Name: Chat/System Low Priority
+    Color: {r: 1, g: 0.854902, b: 0.09411766, a: 1}
+  - Guid: 0540e5eb-700c-4a14-a647-7a1ee69958e8
+    Name: Chat/Location Default Text
+    Color: {r: 0.89019614, g: 0.45882356, b: 1, a: 1}
+  - Guid: dff1bfb9-f359-4ae1-9731-d7de0f7b47c0
+    Name: Chat/Location Important Text
+    Color: {r: 1, g: 0.854902, b: 0.09411766, a: 1}
+  - Guid: 53427601-0b9b-4978-b3fa-d5621daf81ea
+    Name: Chat/Global Default Text
+    Color: {r: 0.9960785, g: 0.11764707, b: 0.48627454, a: 1}
+  - Guid: 1f74063e-ffe7-4533-a496-2cb4ef83b9ed
+    Name: Chat/Global Important Text
+    Color: {r: 1, g: 0.854902, b: 0.09411766, a: 1}
+  - Guid: 19aac55c-f54c-4718-9a74-3b6b58cc405b
+    Name: Chat/Group Default Text
+    Color: {r: 0, g: 0.6509804, b: 0.92549026, a: 1}
+  - Guid: 38aa3104-4ef4-4834-b5f7-5a3b6e3ea51e
+    Name: Chat/Group Important Text
+    Color: {r: 1, g: 0.854902, b: 0.09411766, a: 1}
+  - Guid: ab66beb5-414c-4084-b25a-151217398dbc
+    Name: Chat/Syndicate Default Text
+    Color: {r: 0.7725491, g: 0.9843138, b: 0.19215688, a: 1}
+  - Guid: a5dbe563-90e6-43d8-a619-07d1e0a6d79c
+    Name: Chat/Syndicate Important Text
+    Color: {r: 1, g: 0.854902, b: 0.09411766, a: 1}
+  - Guid: b372bbea-9bf5-46c2-98a5-d5450770fd44
+    Name: Realm Map/Edges
+    Color: {r: 0.8584906, g: 0.710902, b: 0.26321647, a: 0.19607843}
+  - Guid: 84498875-f8ba-4611-8418-07abd3827138
+    Name: Realm Map/Default Outline
+    Color: {r: 0.33333334, g: 0.2509804, b: 0.19215687, a: 0.6}
+  - Guid: b3f47de4-9775-4bab-b391-9e5f1f0cda7e
+    Name: Realm Map/Hover Outline
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 1}
+  - Guid: 3076198f-019c-46ec-9237-fd93df6f4387
+    Name: Realm Map/Camera Hover Outline
+    Color: {r: 1, g: 1, b: 1, a: 0.2}
+  - Guid: 2ba2bed3-aa23-4aa3-ad1e-e9682c42e167
+    Name: Realm Map/Hover Location Cell
+    Color: {r: 0.92941177, g: 0.9137255, b: 0.89411765, a: 0.23529412}
+  - Guid: 13abbc3e-98d3-4f65-a6e4-efb9d7c1cd69
+    Name: Realm Map/Hover Building Outline
+    Color: {r: 1, g: 0.83921576, b: 0.2784314, a: 1}
+  - Guid: 6bb44654-2b87-4f64-8acf-5d5c90db93f3
+    Name: Realm Map/Selected Outline
+    Color: {r: 0.77254903, g: 0.9843137, b: 0.19215687, a: 1}
+  - Guid: 0a6dac2e-ee5a-46a6-90f1-e38c3a14b546
+    Name: Realm Map/Owned Outline
+    Color: {r: 0.9960785, g: 0.9176471, b: 0.67058825, a: 1}
+  - Guid: 77ae9155-2e32-47df-9ad3-041357a62187
+    Name: Realm Map/SectorCenter Outline
+    Color: {r: 0.99607843, g: 0.91764706, b: 0.67058825, a: 1}
+  - Guid: 8faac267-0131-4ae3-88bf-cb52e24ee7dd
+    Name: Realm Map/Default Cell
+    Color: {r: 0.122641504, g: 0.06971405, b: 0.036445353, a: 0.4509804}
+  - Guid: 8c530119-e32b-43f3-9881-c146d92a0be6
+    Name: Realm Map/Location Cell
+    Color: {r: 1, g: 0.8784314, b: 0.38039216, a: 0.2}
+  - Guid: 70809a4a-df55-4471-87d0-e86459e3bbf7
+    Name: Realm Map/Owned Cell
+    Color: {r: 0.8962264, g: 0.56082815, b: 0.16487186, a: 0.47058824}
+  - Guid: 4fbf4fbb-e9e7-44cc-8d55-79c0814b79d7
+    Name: Realm Map/Sector Center Cell
+    Color: {r: 1, g: 0.76862746, b: 0.12941177, a: 0.29803923}
+  - Guid: 59c136e9-04e6-4b9f-b28c-da3de8bc99c7
+    Name: Realm Map/Player Owned Cell
+    Color: {r: 0.5177175, g: 0.7075472, b: 0, a: 0.5882353}
+  - Guid: 930d52be-4131-43f5-816e-fa76367d64d8
+    Name: Realm Map/Burning Cell
+    Color: {r: 1, g: 0.19339621, b: 0.19339621, a: 0.54901963}
+  - Guid: 4a1a085e-d849-4173-ae6a-54464169ec88
+    Name: Realm Map/Burn Outline
+    Color: {r: 0.9056604, g: 0.29668185, b: 0.2264151, a: 1}
+  - Guid: 958d9985-8470-40ce-b714-0ca65af16ce2
+    Name: Realm Map/Burned Cell
+    Color: {r: 0.07450981, g: 0.07058824, b: 0.05882353, a: 0.6862745}
+  - Guid: 942435d9-f2ec-41df-8ffd-e3dea50ac2a9
+    Name: Realm Map Location/NormalLine
+    Color: {r: 1, g: 0.9254902, b: 0.6784314, a: 0.8}
+  - Guid: 6d3c58e2-d82f-4679-8fca-fde7e1feb2dd
+    Name: Realm Map Location/LockedLine
+    Color: {r: 0.18039216, g: 0.18039216, b: 0.18039216, a: 0.7607843}
+  - Guid: 41a67e42-fbda-42a2-b7a8-f063addd2c70
+    Name: Realm Map Location/HoverLine
+    Color: {r: 0.77254903, g: 0.9843137, b: 0.19215687, a: 1}
+  - Guid: bb2a78da-c98c-44c9-91de-945f359ee552
+    Name: Realm Map Location/SelectionLine
+    Color: {r: 0.77254903, g: 0.9843137, b: 0.19215687, a: 1}
+  - Guid: d0dd5694-dcbf-4628-be28-4faf17c3fb1b
+    Name: Realm Map Location/Empty Owner Fill
+    Color: {r: 1, g: 0.87900776, b: 0.3820755, a: 0.70980394}
+  - Guid: 6454ffee-ce60-44c1-a404-038fd73e9451
+    Name: Realm Map Location/HoverFill
+    Color: {r: 0, g: 0, b: 0, a: 0}
+  - Guid: 3c4498e1-75e7-4bdc-ab42-0e540e00a640
+    Name: Realm Map Location/SelectionFill
+    Color: {r: 0, g: 0, b: 0, a: 0}
+  - Guid: 84498875-f8ba-4611-8418-07abd3827137
+    Name: Realm Map/Locked Line
+    Color: {r: 0.18039216, g: 0.18039216, b: 0.18039216, a: 0.7607843}
+  - Guid: d0b8e66d-48a9-4a24-a4b1-f95472ff208e
+    Name: Realm Map/Line Cell
+    Color: {r: 0.3301887, g: 0.25097904, b: 0.19157174, a: 0.7529412}
+  - Guid: 4380ac67-a9c1-4e72-97e6-3698e91ff11c
+    Name: 'Realm Map/Text Info '
+    Color: {r: 0.98039216, g: 0.92941177, b: 0.77254903, a: 1}
+  - Guid: b49bdb79-d4e2-40b9-9b84-58d2d655809c
+    Name: Realm Map/Additional Selection
+    Color: {r: 1, g: 0.9098039, b: 0.4392157, a: 0.78431374}
+  - Guid: 16c7d61f-5eb6-4320-b111-f94ccc82078d
+    Name: Text/Event
+    Color: {r: 0, g: 0.6509804, b: 0.92549026, a: 0.78431374}
+  - Guid: 4c56f6e4-03c9-43ab-aa4e-d8de8bd5e7b5
+    Name: Base/Animation
+    Color: {r: 1, g: 0.8784314, b: 0.32941177, a: 1}

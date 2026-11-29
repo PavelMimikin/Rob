@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SettlementTerrainBlend_01
+  m_Shader: {fileID: 4800000, guid: addbfe9a68fd6d6408b1e2958f4a7160, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2401
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BlendNoiseMap:
+        m_Texture: {fileID: 2800000, guid: 04dade617a4aea44d8b812eb029f4079, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer0BaseMap:
+        m_Texture: {fileID: 2800000, guid: 1c61ee6a00d0df042b5975a6afe57c2e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer0SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: c98b197c1bf834343a81f9476129bccc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1BaseMap:
+        m_Texture: {fileID: 2800000, guid: c12b30e59a0e8aa4ca474898cc97057a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: 334b7a7a10ed2314c8d5b306ed792e42, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer2BaseMap:
+        m_Texture: {fileID: 2800000, guid: 0e96f73b635d3514b8881ee8d22f501d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer2SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: 13327c076b4d97346962d845bcec9bd7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer3BaseMap:
+        m_Texture: {fileID: 2800000, guid: 97e4f063e3b4738478647638a1a21ae5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer3SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: 69b7e9a05e8e94b47849570446e2dfbb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer4BaseMap:
+        m_Texture: {fileID: 2800000, guid: 3f73a8ff7257d354398192951e7fcee8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer4SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: f161b2dc5abcb8a4d8bbdc8cdb404291, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _LayersNoiseMap:
+        m_Texture: {fileID: 2800000, guid: c54381dee3be2bf4d8fd70ca1e1c96e8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SplatMap:
+        m_Texture: {fileID: 2800000, guid: e8446a2523d2c2d408fa0b3b52f9065f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BlendNoiseEdge0: 0.79
+      _BlendNoiseEdge1: 0
+      _BlendNoisePower: 0.889
+      _BlendNoiseScale: 0.076
+      _Layer0Tiling: 512
+      _Layer1Contrast: 1
+      _Layer1SplatSmoothstep0: 1
+      _Layer1SplatSmoothstep1: 0
+      _Layer1Tiling: 512
+      _Layer2Contrast: 1
+      _Layer2SplatSmoothstep0: 1
+      _Layer2SplatSmoothstep1: 0
+      _Layer2Tiling: 512
+      _Layer3Contrast: 0.8
+      _Layer3SplatSmoothstep0: 1
+      _Layer3SplatSmoothstep1: 0
+      _Layer3Tiling: 512
+      _Layer4Contrast: 1
+      _Layer4SplatSmoothstep0: 1
+      _Layer4SplatSmoothstep1: 0
+      _Layer4Tiling: 512
+      _LayersNoiseScale: 16
+      _SplatMapWorldOffset: 1920
+      _SplatMapWorldSize: 3840
+    m_Colors:
+      _Layer0TilingOffset: {r: 384, g: 384, b: 0, a: 0}
+      _Layer1TilingOffset: {r: 576, g: 576, b: 0, a: 0}
+      _Layer2TilingOffset: {r: 576, g: 576, b: 0, a: 0}
+      _Layer3TilingOffset: {r: 384, g: 384, b: 0, a: 0}
+      _Layer4TilingOffset: {r: 576, g: 576, b: 0, a: 0}
+      _SplatMapWorldOffset: {r: 640, g: 640, b: 0, a: 0}
+      _SplatMapWorldSize: {r: 1280, g: 1280, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

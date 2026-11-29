@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Vfx_ShortCircuitMask_01
+  m_Shader: {fileID: 4800000, guid: 880a6bcf32e035245987bfacd6edec03, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _SURFACE_TYPE_TRANSPARENT
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3001
+  stringTagMap:
+    RenderType: Transparent
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  - SHADOWCASTER
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AddPrecomputedVelocity: 0
+      _AlphaClip: 0
+      _AlphaOffset: 1
+      _AlphaToMask: 0
+      _BakedLightningBlend: 1
+      _Blend: 0
+      _BlendModePreserveSpecular: 1
+      _Boolean: 1
+      _BumpScale: 1
+      _CameraPosOffset: 1.3
+      _CastShadows: 0
+      _ClearCoatMask: 0
+      _ClearCoatSmoothness: 0
+      _Cull: 2
+      _Cutoff: 0.5
+      _DetailAlbedoMapScale: 1
+      _DetailNormalMapScale: 1
+      _DstBlend: 10
+      _DstBlendAlpha: 10
+      _EnvironmentReflections: 1
+      _Float: 1.3
+      _Float_1: 1
+      _FresnelIntensity: 1
+      _FresnelIntensity2: 1
+      _FresnelOffset: 0
+      _FresnelOffset2: 0
+      _FresnelPower: 1
+      _FresnelPower2: 1
+      _GlossMapScale: 0
+      _Glossiness: 0
+      _GlossyReflections: 0
+      _ISUSINGBAKEDLIGHTNING: 0
+      _IntensityAdd: 1
+      _IntensityAddMultramp: 1
+      _IntensityAlpha: 1
+      _IntensityAlphaMultramp: 1
+      _IntensityClamp: 0
+      _MainTexOffset: 0
+      _MaskTexOffset: 0
+      _Metallic: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.005
+      _QueueControl: 0
+      _QueueOffset: 1
+      _RampPower: 0.25
+      _ReceiveShadows: 1
+      _Smoothness: 0.5
+      _SmoothnessTextureChannel: 0
+      _SoftFar: 0.5
+      _SoftNear: 0
+      _SoftParticlesPower: 1
+      _Soft_Particles_Factor: 1
+      _SpecularHighlights: 1
+      _SrcBlend: 5
+      _SrcBlendAlpha: 1
+      _Surface: 1
+      _USEONLYALPHA: 0
+      _USESOFTPARTICLES: 0
+      _USE_CLAMP: 0
+      _USE_COLORMASK: 0
+      _USE_DISTORTION: 0
+      _USE_FADEGAIN: 0
+      _USE_FRESNEL: 0
+      _USE_FRESNEL2: 0
+      _USE_MASK: 0
+      _USE_POLAR: 0
+      _USE_POLAR_CLAMP: 0
+      _USE_POLAR_DISTORTION: 0
+      _USE_POLAR_MASK: 0
+      _USE_RAMP: 0
+      _USE_RGB: 0
+      _USE_SWITCHCOLORMASKTOCLAMP: 0
+      _USE_SWITCHMASKTOCLAMP: 0
+      _USE_TIME: 0
+      _USE_VCBEFORERAMP: 0
+      _USE_VERTEXANIM: 0
+      _USE_VONLYWORLDZ: 0
+      _USE_ZDEPTH: 0
+      _Use_SoftParticleFactor: 1
+      _VAnimIntensity: 0
+      _VOffsetIntensity: 0
+      _WorkflowMode: 1
+      _XRMotionVectorsPass: 1
+      _ZTest: 2
+      _ZWrite: 1
+      _ZWriteControl: 1
+      _Ztest: 2
+    m_Colors:
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _ClampScroll: {r: 0, g: 0, b: 0, a: 0}
+      _Color: {r: 0, g: 0, b: 0, a: 0}
+      _DistClampSpeed: {r: 0, g: 1, b: 0, a: 0}
+      _DistPower: {r: 0, g: 0, b: 0, a: 0}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _InShadowsColorTint: {r: 1, g: 1, b: 1, a: 0}
+      _MainMaskSpeed: {r: 0, g: 0, b: 0, a: 0}
+      _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+      _Tint: {r: 0, g: 0, b: 0, a: 0}
+      _Vector2: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Vfx_Plantation_01_LadderGodrays_LOD0-1
+  m_Shader: {fileID: 4800000, guid: 8bae3dfd81b90be4793bf0ca772ad29e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _SURFACE_TYPE_TRANSPARENT
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3001
+  stringTagMap:
+    RenderType: Transparent
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  - DepthOnly
+  - SHADOWCASTER
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _DustNoise:
+        m_Texture: {fileID: 2800000, guid: 96e16e7f9890c684ba91dfdbfe29a933, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Noise3D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Rays_Texture:
+        m_Texture: {fileID: 2800000, guid: e7a4cfc08c274fe4cbdc46df82d37b98, type: 3}
+        m_Scale: {x: 10, y: 0.1}
+        m_Offset: {x: 0, y: 0}
+      unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AdditinalAlphaByAngle: 0
+      _Alpha: 0.1
+      _AlphaClip: 0
+      _AlphaPower: 2.7
+      _AlphaToMask: 0
+      _AlphaVertexPower: 3
+      _Blend: 2
+      _CameraFadeDistance: 1
+      _CastShadows: 0
+      _ColorPower: 1
+      _Cull: 0
+      _DUST: 0
+      _DepthFade: 1.08
+      _DstBlend: 1
+      _DstBlendAlpha: 1
+      _DustSunStarPower: 70
+      _DustTiling: 2.5
+      _DustViewPower: 1000
+      _DustWaveReductionMinValue: 0.05
+      _DustWaveXReduction: 10
+      _DustWaveYReduction: 10
+      _Float: 0
+      _Float_1: 1
+      _Float_2: 1
+      _FresnelByGPower: 4
+      _FresnelByRPower: 3.86
+      _FresnelColorVCMult: 0
+      _FresnelPower: 5
+      _FresnelVCPower: 12.96
+      _FresnelVertexMult: 2.7
+      _FresnelVertexPower: 2.7
+      _InsidePower: 0
+      _MaxYOffset: 1
+      _NOISE: 0
+      _NewNormalPower: 1
+      _NewNormalPower_1: 1
+      _NoisePower: 6
+      _QueueControl: 0
+      _QueueOffset: 1
+      _RayViewPower: 10
+      _RayViewPower_1: 10
+      _RayViewStartAngel: 80
+      _RayViewStartAngel_1: 80
+      _RaysAdd: 1
+      _RaysPower: 2
+      _Response: 1.5
+      _SUNSTAR: 0
+      _SrcBlend: 5
+      _SrcBlendAlpha: 1
+      _SunStarPower: 20
+      _SunsStarStartAngel: 60
+      _Surface: 1
+      _VerticalBend: 0
+      _ZTest: 4
+      _ZWrite: 0
+      _ZWriteControl: 0
+    m_Colors:
+      _DustColor: {r: 95.87451, g: 73.065956, b: 32.309704, a: 1}
+      _DustDistanceSizeMinMax: {r: 0, g: 4, b: 0, a: 0}
+      _DustMinMaxSize: {r: 0.06, g: 0.98, b: 0, a: 0}
+      _DustSpeed: {r: 0, g: -0.05, b: 0, a: 0}
+      _DustTiling: {r: 9, g: 9, b: 0, a: 0}
+      _LightColor: {r: 47.937256, g: 34.635296, b: 22.839216, a: 1}
+      _NoiseSmoothstep: {r: 1, g: 3, b: 0, a: 0}
+      _NoiseSpeed: {r: 0.1, g: 0.1, b: 0.1, a: 0}
+      _NoiseTiling: {r: 0.1, g: 0.1, b: 0.1, a: 0}
+      _RayMaskFoDustClamp: {r: 0, g: 1.12, b: 0, a: 0}
+      _Rays_Texture_Scale: {r: 1, g: 5, b: 0, a: 0}
+      _Rays_Texture_Speed: {r: 0, g: 0, b: 0, a: 0}
+      _SunStarAlphaVC_G_remap: {r: 0, g: 1, b: 0, a: 0}
+      _Vector2: {r: 0, g: 6, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

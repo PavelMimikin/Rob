@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1677387720, guid: 0d20b27ab124189f24cef3f53b5b69ca, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _layer: 1
+  _motionTimeParameter:
+  _weight:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: -0.07992587
+      outSlope: -0.07992587
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.08248207
+    - serializedVersion: 3
+      time: 0.7708794
+      value: -0.007673867
+      inSlope: 0.01839315
+      outSlope: 0.01839315
+      weightedMode: 0
+      inWeight: 0.04299386
+      outWeight: 0.19077988
+    - serializedVersion: 3
+      time: 0.909895
+      value: 0.85001117
+      inSlope: 5.6953773
+      outSlope: 5.6953773
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.6745571
+      outSlope: 0.6745571
+      weightedMode: 0
+      inWeight: 0.20412803
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

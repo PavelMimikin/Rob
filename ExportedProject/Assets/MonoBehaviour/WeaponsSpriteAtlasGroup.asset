@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 115598204, guid: ae1c5cf182788b443fb0404682e17e61, type: 3}
+  m_Name: WeaponsSpriteAtlasGroup
+  m_EditorClassIdentifier:
+  _spriteAtlasesByResolution:
+  - SpriteAtlasReference:
+      m_AssetGUID: 8f64a636767ca6c4d8d68e764de67b66
+      m_SubObjectName:
+      m_SubObjectType:
+    ResolutionHeight: 1080
+  - SpriteAtlasReference:
+      m_AssetGUID: 348dd7686b423f0429c37bd104bc0270
+      m_SubObjectName:
+      m_SubObjectType:
+    ResolutionHeight: 1440
+  _defaultSpriteAtlas:
+    m_AssetGUID: dbf6c4f511349074bbddde63cf585c05
+    m_SubObjectName:
+    m_SubObjectType:
+  _spriteAtlasFamily:
+  - WeaponsSpriteAtlas_4K
+  - WeaponsSpriteAtlas_HD
+  - WeaponsSpriteAtlas_QHD

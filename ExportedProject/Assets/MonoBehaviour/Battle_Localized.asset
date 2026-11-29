@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -349573080, guid: c4497fe1cd352472b1311792dfe7edc3, type: 3}
+  m_Name: Battle_Localized
+  m_EditorClassIdentifier:
+  m_dataPerPlatformList:
+  - WwisePlatform: Windows
+    LocalizedBankKeys:
+    - Russian(RU)
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 9c30d0c3b698b2549b1123bb07d1e537
+      m_SubObjectName:
+      m_SubObjectType:
+    - m_AssetGUID: 227dedb41e9132b4ea4225f08ed528c8
+      m_SubObjectName:
+      m_SubObjectType:
+    LocalizedStreamingMediaKeys: []
+    LocalizedStreamingMediaValues:
+      localizedMediaList: []
+  - WwisePlatform: Android
+    LocalizedBankKeys:
+    - Russian(RU)
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 4bbd891e7464a17478145630777e2f96
+      m_SubObjectName:
+      m_SubObjectType:
+    - m_AssetGUID: 1e100060871390e45b28eb3264ec8135
+      m_SubObjectName:
+      m_SubObjectType:
+    LocalizedStreamingMediaKeys: []
+    LocalizedStreamingMediaValues:
+      localizedMediaList: []
+  - WwisePlatform: iOS
+    LocalizedBankKeys:
+    - Russian(RU)
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 8bc91fb4e6228a9489cf584d597d883a
+      m_SubObjectName:
+      m_SubObjectType:
+    - m_AssetGUID: d2bc48d7c982b3f4186de52fa76a30e3
+      m_SubObjectName:
+      m_SubObjectType:
+    LocalizedStreamingMediaKeys: []
+    LocalizedStreamingMediaValues:
+      localizedMediaList: []
+  currentPlatformAssets:
+    WwisePlatform: Windows
+    LocalizedBankKeys:
+    - Russian(RU)
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 9c30d0c3b698b2549b1123bb07d1e537
+      m_SubObjectName:
+      m_SubObjectType:
+    - m_AssetGUID: 227dedb41e9132b4ea4225f08ed528c8
+      m_SubObjectName:
+      m_SubObjectType:
+    LocalizedStreamingMediaKeys: []
+    LocalizedStreamingMediaValues:
+      localizedMediaList: []

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 115598204, guid: ae1c5cf182788b443fb0404682e17e61, type: 3}
+  m_Name: FMarksSpriteAtlasGroup
+  m_EditorClassIdentifier:
+  _spriteAtlasesByResolution:
+  - SpriteAtlasReference:
+      m_AssetGUID: 852d028afeffa3341ae53091f6740d47
+      m_SubObjectName:
+      m_SubObjectType:
+    ResolutionHeight: 1080
+  - SpriteAtlasReference:
+      m_AssetGUID: 703f40d03c350ee45828a28b7c0f210b
+      m_SubObjectName:
+      m_SubObjectType:
+    ResolutionHeight: 1440
+  _defaultSpriteAtlas:
+    m_AssetGUID: c1630ca4cf32074409d462022b70b5c2
+    m_SubObjectName:
+    m_SubObjectType:
+  _spriteAtlasFamily:
+  - FMarksSpriteAtlas_4K
+  - FMarksSpriteAtlas_HD
+  - FMarksSpriteAtlas_QHD

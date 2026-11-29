@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 136650965, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: StandaloneAdvancedSettings
+  m_EditorClassIdentifier:
+  <RenderersCullingCommonSettings>k__BackingField:
+    CullingOnGroundHeight: 20
+    CullingInAirHeight: 40
+  <OrdinaryObjectsCullingPresets>k__BackingField:
+  - Mode: 10
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.05
+    CullScreenSizeMinDistanceOnGround: 600
+    CullScreenSizeMinDistanceInAir: 600
+  - Mode: 10
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.02
+    CullScreenSizeMinDistanceOnGround: 600
+    CullScreenSizeMinDistanceInAir: 750
+  - Mode: 10
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.02
+    CullScreenSizeMinDistanceOnGround: 600
+    CullScreenSizeMinDistanceInAir: 900
+  - Mode: 10
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.01
+    CullScreenSizeMinDistanceOnGround: 600
+    CullScreenSizeMinDistanceInAir: 1100
+  - Mode: 20
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.01
+    CullScreenSizeMinDistanceOnGround: 0
+    CullScreenSizeMinDistanceInAir: 0
+  <HidingObjectCullingPresets>k__BackingField:
+  - Mode: 10
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.05
+    CullScreenSizeMinDistanceOnGround: 600
+    CullScreenSizeMinDistanceInAir: 600
+  - Mode: 10
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.02
+    CullScreenSizeMinDistanceOnGround: 600
+    CullScreenSizeMinDistanceInAir: 750
+  - Mode: 10
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.02
+    CullScreenSizeMinDistanceOnGround: 600
+    CullScreenSizeMinDistanceInAir: 900
+  - Mode: 10
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.01
+    CullScreenSizeMinDistanceOnGround: 600
+    CullScreenSizeMinDistanceInAir: 1100
+  - Mode: 20
+    CullDistanceStartEnd: {x: 0, y: 0}
+    CullSizeMinMax: {x: 0, y: 0}
+    CullScreenSize: 0.01
+    CullScreenSizeMinDistanceOnGround: 0
+    CullScreenSizeMinDistanceInAir: 0
+  <WaterQualityPresetViewDescriptions>k__BackingField: {fileID: 11400000, guid: 27c34b72bea4a344e9b3fc28106e2a4c, type: 2}
+  <ShadowQualityPresetViewDescriptions>k__BackingField: {fileID: 11400000, guid: 83665a6069b87dc4aa918990765364c4, type: 2}
+  <GrassQualityPresetViewDescriptions>k__BackingField: {fileID: 11400000, guid: f804c1303f7a4b34589b3e6ea31ec7ba, type: 2}
+  <OrdinaryCullingViewDescriptions>k__BackingField: {fileID: 11400000, guid: 62760c1278986cc449a7f1814ab9efd2, type: 2}
+  <HidingObjectCullingViewDescriptions>k__BackingField: {fileID: 11400000, guid: a78bf102a5fb93e4292d000828301986, type: 2}

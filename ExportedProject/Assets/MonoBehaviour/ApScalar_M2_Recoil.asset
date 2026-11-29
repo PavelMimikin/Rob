@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -251386089, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: ApScalar_M2_Recoil
+  m_EditorClassIdentifier:
+  <BoundY>k__BackingField: 0
+  <ThresholdY>k__BackingField: 0
+  <CumulativeRandomScale>k__BackingField: 0
+  <BulletRandomScale>k__BackingField: 0.0003
+  <AttackDuration>k__BackingField: 0.05
+  <DecayStartDelay>k__BackingField: 0.18
+  <DecayEasingSpeed>k__BackingField: 6
+  <Offsets>k__BackingField:
+  - {x: -8.21E-05, y: -0.0148}
+  - {x: 0.000836, y: -0.0112}
+  - {x: 0.00145, y: -0.011}
+  - {x: 0.0012, y: -0.0108}
+  - {x: 0.000581, y: -0.0106}
+  - {x: -0.000133, y: -0.0105}
+  - {x: -0.000799, y: -0.0104}
+  - {x: -0.000694, y: -0.0102}
+  - {x: -8.21E-05, y: -0.0101}
+  - {x: 0.000581, y: -0.0101}
+  - {x: 0.0012, y: -0.00995}
+  - {x: 0.00109, y: -0.00977}
+  - {x: 0.000734, y: -0.0096}
+  - {x: 0.000122, y: -0.00944}
+  - {x: -0.000541, y: -0.00944}
+  - {x: -0.000592, y: -0.00926}
+  - {x: -0.000184, y: -0.00918}
+  - {x: 0.000326, y: -0.00901}
+  - {x: 0.000941, y: -0.00901}
+  - {x: 0.00114, y: -0.00884}
+  - {x: 0.000734, y: -0.00876}
+  - {x: 0.000275, y: -0.00867}
+  - {x: -0.000337, y: -0.00849}
+  - {x: -0.00049, y: -0.00849}
+  - {x: -0.000184, y: -0.00835}
+  - {x: 0.000218, y: -0.0082}
+  - {x: 0.000779, y: -0.00813}
+  - {x: 0.00104, y: -0.00813}
+  - {x: 0.00083, y: -0.00799}
+  - {x: 0.000473, y: -0.00785}

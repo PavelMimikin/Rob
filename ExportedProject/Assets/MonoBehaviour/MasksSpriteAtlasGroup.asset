@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 115598204, guid: ae1c5cf182788b443fb0404682e17e61, type: 3}
+  m_Name: MasksSpriteAtlasGroup
+  m_EditorClassIdentifier:
+  _spriteAtlasesByResolution:
+  - SpriteAtlasReference:
+      m_AssetGUID: 4924673b78639fa468eb9f29ed843f59
+      m_SubObjectName:
+      m_SubObjectType:
+    ResolutionHeight: 1080
+  - SpriteAtlasReference:
+      m_AssetGUID: 88772e500e67adc4e84ba99a5a84b403
+      m_SubObjectName:
+      m_SubObjectType:
+    ResolutionHeight: 1440
+  _defaultSpriteAtlas:
+    m_AssetGUID: a5c3e7d02c91b774ea1298ebefa2c6be
+    m_SubObjectName:
+    m_SubObjectType:
+  _spriteAtlasFamily:
+  - MasksSpriteAtlas_4K
+  - MasksSpriteAtlas_HD
+  - MasksSpriteAtlas_QHD

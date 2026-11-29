@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1245445789, guid: 0d20b27ab124189f24cef3f53b5b69ca, type: 3}
+  m_Name: Shot_2_PhantomHandRight_Rotation
+  m_EditorClassIdentifier:
+  Distance: 2147483647
+  AnimationKeys:
+  - Time: 0
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+  - Time: 0.04645477
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+  - Time: 0.09290954
+    Rotation: {x: -0.017451793, y: -0.00015230126, z: -0.008725308, w: 0.9998096}
+  - Time: 0.2787286
+    Rotation: {x: -1.904906E-14, y: -3.6380673E-12, z: 0.0052359663, w: 0.9999863}
+  - Time: 0.5924933
+    Rotation: {x: 6.776254E-21, y: 1.1827116E-23, z: 0.0017453741, w: -0.99999845}
+  - Time: 1
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+  _transformName: PhantomHandRight

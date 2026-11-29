@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -489668539, guid: 5120d76301e969c0f8aa1b32aa0c43bb, type: 3}
+  m_Name: Options
+  m_EditorClassIdentifier:
+  UseRemoteServer: 1
+  UseLocalConfigUrl: 0
+  ConfigUrls:
+  - https://edgecenter-cdn-game-public.rob-run.kefir.games/prod/config.json
+  - https://rob-run-game-public.cachefly.net/prod/config.json
+  - https://gcore-cdn-game-public.rob-run.kefir.games/prod/config.json
+  - https://rob-run-game-public.ams3.cdn.digitaloceanspaces.com/prod/config.json
+  UseFrameStatistic: 0
+  GameSettingsFileName: settings.dat
+  PlayerPrefsFileName: player_prefs
+  BuildNumber: 4055
+  Environment: prod
+  UseMultipleAuthorizationSetups: 0
+  SingleSetup:
+    Name: Single
+    AuthorizeOptions: 0
+    DevelopOptions:
+      GameTokenSaveFileName: develop_game_token.dat
+  MultipleSetup:
+  - Name: Save0
+    AuthorizeOptions: 1
+    DevelopOptions:
+      GameTokenSaveFileName: develop_game_token.dat
+  - Name: Save1
+    AuthorizeOptions: 1
+    DevelopOptions:
+      GameTokenSaveFileName: develop_game_token_1.dat
+  - Name: Save2
+    AuthorizeOptions: 1
+    DevelopOptions:
+      GameTokenSaveFileName: develop_game_token_2.dat
+  - Name: Save3
+    AuthorizeOptions: 1
+    DevelopOptions:
+      GameTokenSaveFileName: develop_game_token_3.dat
+  FoldersAsset: {fileID: 11400000, guid: 1ce98d75b4c1c744993856690ffc6717, type: 2}
+  FluentAddresses:
+  - https://analytics.rob-run.kefir.games/events
+  - https://prod-edgecenter-analytics-http-proxy-0.rob-run.kefir.games/events
+  - https://prod-gcore-amsterdam-1-analytics-http-proxy-0.rob-run.kefir.games/events
+  - https://prod-gcore-luxembourg-2-analytics-http-proxy-0.rob-run.kefir.games/events
+  FluentToken: dHBzbzpBaWMybmFlNnJvb2M5ZXVsZWU4cXVveDNWb05pZW5nZQ==
+  DevToDevToken: f36dcc8a-00b3-0ea4-8e10-b7468aaecb15_WS-pyz
+  ClientBuildInspectorPublicKey: '<RSAKeyValue><Modulus>vF1uDFL7jHYg1QW1lnqFYcOm/vvoh0F66br8W5Gt8AnJZJ98YeH1PuN4t2st17Ql4a5xpbUsQpQ63oKYNgQlnrlNPaRDzpo8gM4a4dF3bnHHGxXwlefnCcv05wd84l19IPKGQsxechDp1/JYrusiewyFpmwiy/8gl6aLdHL+KusI14GXl+IwFAhf5NpVDCPsQtAbEcbItDouoHIWlfz4ic4v6PEoWShX/PKE9fnOlidde1y0+Mmc5lDHzohKkQBVPwCvgzeNQVFkswckzDOZF436lMrJ+K1vifiJ/CmOovvIe1yOm/mQEAfysX2dhqwakaoIZfyEuEJMnrG72OceDQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>'
+  Sandbox: 0
+  EosOptions:
+    ProductId: 7bac88ee604f45689f68596156b03a67
+    SandboxId: 6e439349f57d46d583e3ef43827245de
+    DeploymentId: ad3b9ef1c6fb44d1b5339d9dbb2033e9
+    HasAntiCheat: 1
+    HasVoiceChat: 1
+    IsLogsEnabled: 0

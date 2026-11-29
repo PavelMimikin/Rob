@@ -1,0 +1,3988 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 330670497, guid: a7c8ed169960a6d09f38393641221f85, type: 3}
+  m_Name: InputActions
+  m_EditorClassIdentifier:
+  m_ActionMaps:
+  - m_Name: UI
+    m_Id: 06d23a26-37af-4125-a558-ff0c9b92f620
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Navigate
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: 2bdeb300-d07c-4196-9e60-b99a848b3332
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Submit
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: a0a2e5b6-cc80-401a-86fe-0f9e78aee32d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SubmitHold
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 570e1d35-0d02-4c39-98f1-1b343a5158b0
+      m_Processors:
+      m_Interactions: Hold(duration=0.9)
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Cancel
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 39c470c4-42de-45e1-bc4c-4693ad01642b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Point
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: 3bc2e38f-4391-459c-9321-91e6716f03df
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Click
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 8dc5ee0f-db1a-433a-be29-659e69fca52a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ClickRelease
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: f28eef29-6706-40a8-996d-790a682f3bc7
+      m_Processors:
+      m_Interactions: Press(behavior=1)
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ScrollWheel
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: 6020fba0-eca3-447d-a06a-463b1fd862cc
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MiddleClick
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 30a3ee1e-4360-4394-9ce4-ded4d6154497
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RightClick
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 6932914c-dd60-479d-8812-ee074f4daa33
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TrackedDevicePosition
+      m_Type: 2
+      m_ExpectedControlType: Vector3
+      m_Id: 017205f3-2409-4300-87c8-5eefafab0554
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TrackedDeviceOrientation
+      m_Type: 2
+      m_ExpectedControlType: Quaternion
+      m_Id: f4bf7f3d-b3fa-4d44-8fa3-578162acf0f2
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: AnyKey
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 17796734-2928-4bd0-8c4f-f8dd4dba7f07
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: NextTab
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: fc28d1f6-c952-4fb3-818a-cb975e894fb5
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ShiftModifier
+      m_Type: 0
+      m_ExpectedControlType:
+      m_Id: 25bf936b-3d9b-438f-b4ed-6df60685e6d4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: AnyAction
+      m_Type: 0
+      m_ExpectedControlType:
+      m_Id: 9a0c0d84-4853-4973-859f-747a10546cda
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Tap
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 62e0379c-0c94-42e4-91be-ac4006be764a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ClientBuildInspector
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 2f9680a4-7c17-4ebf-96d6-bec55b292507
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: Gamepad
+      m_Id: 67ced958-8601-4a9c-a113-b853de2cbb22
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 35e4a6ad-b928-4f2f-a0af-fa893ca9a91f
+      m_Path: '<Gamepad>/leftStick/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: up
+      m_Id: 0963fe3f-c429-4309-b0b9-1d95f6cc270e
+      m_Path: '<Gamepad>/rightStick/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 49c0807a-c0c7-487d-a779-782c2863a49a
+      m_Path: '<Gamepad>/leftStick/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 1b2ba966-b10f-42df-bbfb-7cdf0c4ea785
+      m_Path: '<Gamepad>/rightStick/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: de9dbdda-9b4e-41b9-963b-3317936b02ef
+      m_Path: '<Gamepad>/leftStick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: e3b3acf1-e437-449c-9ab7-e64e92239852
+      m_Path: '<Gamepad>/rightStick/left'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 5ae05865-6d5f-4bf1-bf71-0475b2880d5a
+      m_Path: '<Gamepad>/leftStick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 4eef02a6-87cc-4c2e-b3ad-a88d565f73a7
+      m_Path: '<Gamepad>/rightStick/right'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name:
+      m_Id: 8dbcaa9d-9460-488c-8b21-fba5a2ed06b5
+      m_Path: '<Gamepad>/dpad'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 0
+    - m_Name: Joystick
+      m_Id: bad1f06f-19b8-4ccd-aceb-c7dd630a7dc6
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 4
+    - m_Name: Keyboard
+      m_Id: ba7fdea4-38e3-48a7-b3fa-188e8939a36e
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navigate
+      m_Flags: 4
+    - m_Name: up
+      m_Id: b983c072-b868-4f6b-b7ee-f2878ad8d4bc
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: up
+      m_Id: 6eb922ac-18ac-4ba1-a06a-8c29603cd35c
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 41150124-d357-41c8-808f-61cabd0ba5dd
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 9d2024ef-2ca7-404f-833b-1cb904f66a0e
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: a480134e-8f31-4227-aa9e-719abca2229f
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 1179d92a-2ad8-4494-b16f-a2ab6b8aab59
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: ddcfecda-75ea-444d-aab0-dc116fa7d9e3
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: right
+      m_Id: f4de0e38-099f-4ef9-aeb6-3575c92d05e7
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Navigate
+      m_Flags: 8
+    - m_Name: Button With Ignore Button Modifier
+      m_Id: e9fb10d1-9134-43a5-b910-d5692c155ab0
+      m_Path: ButtonWithIgnoreButtonModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Submit
+      m_Flags: 4
+    - m_Name: Modifier
+      m_Id: 867750b0-6d05-47d0-80c5-c95b95701b59
+      m_Path: '<Keyboard>/shift'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Submit
+      m_Flags: 8
+    - m_Name: Button
+      m_Id: dbb43af4-4387-4b70-93bd-6fff99159315
+      m_Path: '*/{Submit}'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Submit
+      m_Flags: 8
+    - m_Name:
+      m_Id: 1b702e36-22fb-40d9-8139-8423bf3cbec1
+      m_Path: '<VirtualActions>/Submit'
+      m_Interactions: Press(behavior=1)
+      m_Processors:
+      m_Groups:
+      m_Action: Submit
+      m_Flags: 0
+    - m_Name: Button With Ignore Button Modifier
+      m_Id: 1fe52663-6dc9-49b4-a8e5-ca31bfdeea22
+      m_Path: ButtonWithIgnoreButtonModifier
+      m_Interactions: Hold
+      m_Processors:
+      m_Groups:
+      m_Action: SubmitHold
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 28aadd60-1ec4-4965-a019-26facdbb9bbf
+      m_Path: '<Keyboard>/shift'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: SubmitHold
+      m_Flags: 8
+    - m_Name: button
+      m_Id: 96b5744a-a412-41e2-bb33-1833388b3da8
+      m_Path: '*/{Submit}'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse;Touch
+      m_Action: SubmitHold
+      m_Flags: 8
+    - m_Name:
+      m_Id: 12fc7576-00fa-48de-9e2a-f850b0b6827a
+      m_Path: '<Keyboard>/enter'
+      m_Interactions: Hold
+      m_Processors:
+      m_Groups:
+      m_Action: SubmitHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: acc70088-e5ea-484e-b27f-47af155efd57
+      m_Path: '*/{Cancel}'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Cancel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 68b5f881-0c7c-49e1-8961-df4ce533af00
+      m_Path: '<Mouse>/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Point
+      m_Flags: 0
+    - m_Name:
+      m_Id: b336e188-73dc-49dc-933b-94ec45a799c1
+      m_Path: '<Pen>/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse
+      m_Action: Point
+      m_Flags: 0
+    - m_Name:
+      m_Id: ec9e97dd-849a-4b81-a704-763a6ed4f33e
+      m_Path: '<Touchscreen>/touch*/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: Point
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7427dee4-dbc9-4c68-881e-910cd9255a45
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: f255fe63-5a8b-4067-adc9-74921e2eaf2d
+      m_Path: '<Pen>/tip'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Keyboard&Mouse
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: f489acd8-6ab0-490d-b946-5df231b7844c
+      m_Path: '<Touchscreen>/touch*/press'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0bb5d48d-d643-434b-8e48-f3f7237a04be
+      m_Path: '<XRController>/trigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: XR
+      m_Action: Click
+      m_Flags: 0
+    - m_Name:
+      m_Id: 861567a9-c2d5-4659-a48b-dae65a5db40f
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: ClickRelease
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1f5f8783-84c3-4b95-98d0-5b18458de4c9
+      m_Path: '<Pen>/tip'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;Keyboard&Mouse
+      m_Action: ClickRelease
+      m_Flags: 0
+    - m_Name:
+      m_Id: 74c81e07-526b-457d-b769-59239e6a02d1
+      m_Path: '<Touchscreen>/touch*/press'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: ClickRelease
+      m_Flags: 0
+    - m_Name:
+      m_Id: f13de0f7-6524-4b95-a024-71aa5f36521c
+      m_Path: '<XRController>/trigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: XR
+      m_Action: ClickRelease
+      m_Flags: 0
+    - m_Name:
+      m_Id: 54bf154f-bc43-45a5-9d1e-c7c376de15df
+      m_Path: '<Mouse>/scroll'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: ScrollWheel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1a31be0b-a305-46a0-b00b-fb4bd111daf8
+      m_Path: '<Mouse>/middleButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: MiddleClick
+      m_Flags: 0
+    - m_Name:
+      m_Id: 48d0ddde-8690-4ad0-8d17-3a35a6a20d02
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard&Mouse;KeyboardMouse
+      m_Action: RightClick
+      m_Flags: 0
+    - m_Name:
+      m_Id: 21bf7e2e-9a6d-4e78-a45f-3177cdd24167
+      m_Path: '<XRController>/devicePosition'
+      m_Interactions:
+      m_Processors:
+      m_Groups: XR
+      m_Action: TrackedDevicePosition
+      m_Flags: 0
+    - m_Name:
+      m_Id: 99f24a66-1d84-4dad-939a-013538f8c9d0
+      m_Path: '<XRController>/deviceRotation'
+      m_Interactions:
+      m_Processors:
+      m_Groups: XR
+      m_Action: TrackedDeviceOrientation
+      m_Flags: 0
+    - m_Name:
+      m_Id: f4a98bdd-4302-4039-b705-22952da6cc50
+      m_Path: '<Keyboard>/anyKey'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AnyKey
+      m_Flags: 0
+    - m_Name:
+      m_Id: 27a4d0ba-c2ae-474e-979f-3fa40be22a4d
+      m_Path: '<Keyboard>/tab'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: NextTab
+      m_Flags: 0
+    - m_Name:
+      m_Id: f067c76a-de0b-4537-9d28-e309bd59ed6b
+      m_Path: '<Keyboard>/shift'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ShiftModifier
+      m_Flags: 0
+    - m_Name:
+      m_Id: a0b0e7cf-3872-4147-8985-9aa7b568c39a
+      m_Path: '<Keyboard>/anyKey'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AnyAction
+      m_Flags: 0
+    - m_Name:
+      m_Id: bcb08c8e-6355-441d-9b46-2d34437c740c
+      m_Path: '<Pointer>/delta'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AnyAction
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3fa76383-cc88-4e15-945b-a85f6536ee18
+      m_Path: '<Pointer>/press'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AnyAction
+      m_Flags: 0
+    - m_Name:
+      m_Id: d94b5401-321a-4712-9797-79bfe1817e21
+      m_Path: '<Mouse>/middleButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AnyAction
+      m_Flags: 0
+    - m_Name:
+      m_Id: 085f27cb-6966-4ea4-80d3-c2cc199b9f40
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AnyAction
+      m_Flags: 0
+    - m_Name:
+      m_Id: d6a54788-6cf0-4afe-ad3d-2569022e08b5
+      m_Path: '<Mouse>/scroll'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AnyAction
+      m_Flags: 0
+    - m_Name:
+      m_Id: fb22d1b7-3aaf-4732-adc0-88fb31f155b0
+      m_Path: '<Pointer>/press'
+      m_Interactions: Tap(duration=0.125)
+      m_Processors:
+      m_Groups: ;Touch;EditorTouch;KeyboardMouse
+      m_Action: Tap
+      m_Flags: 0
+    - m_Name: Two Modifiers
+      m_Id: 05ac8bd3-03c1-48b9-aa04-2ed59b77fc79
+      m_Path: TwoModifiers
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ClientBuildInspector
+      m_Flags: 4
+    - m_Name: modifier1
+      m_Id: 2e7be00e-a06e-4c11-ae60-c2c15539fea7
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: ClientBuildInspector
+      m_Flags: 8
+    - m_Name: modifier2
+      m_Id: 45056191-f822-4f3d-b1e6-06eed15a3f1d
+      m_Path: '<Keyboard>/o'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: ClientBuildInspector
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 7fca1533-bd73-4d0e-86b4-9f949305b5a3
+      m_Path: '<Keyboard>/b'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ClientBuildInspector
+      m_Flags: 8
+  - m_Name: Battle
+    m_Id: f62a4b92-ef5e-4175-8f4c-c9075429d32c
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Back
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 146f102c-6d00-4e49-9ad0-9feccd596a50
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: BecomeRobber
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 96e8e9a6-1394-4476-a1e1-e80ce8ee54ea
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: CarSkinZoomInOut
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: cdadce7c-14cf-43b8-a6ba-df534c12d9fa
+      m_Processors: ScaleVector2(y=0.01),InvertVector2(invertX=false)
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Clan
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: cbdd3003-fcf7-40e3-9a7e-ca548e85bfa6
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RevokeAllBets
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 8f669e9d-99b5-4622-a71d-aad0f186e47c
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ClanShowdown
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 2d77e1ef-4e74-46d4-9189-c2bd4420396d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Chat
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 86dc1ace-053d-4cae-b069-1fdcb3307179
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: VoiceChat
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 61025eb8-9615-4156-a4f6-24b3dafebab9
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: CheatUiVisual
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 753f7953-0918-42ec-b5a6-1ab71e2677a0
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ClanEdit
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 00794f02-85d3-482e-84bf-ebf92cb92fcf
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: CloseLaptop
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: e9f69cc2-3c7d-4779-b848-40ffa346777b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ClosePartyManager
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 06cd0614-b281-4d5f-9904-7094909afd1e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Codex
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 5b6e4676-b522-47a5-95f1-fcfc889d9ea3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: OpenBuff
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: f9ee908d-c654-4452-a108-d6b0ad00f093
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Mail
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: a3c9d1e2-7b4f-4a6e-9c2d-1f8e6b0d3a57
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: VendorTree
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 6b2e4f7a-1d38-4c92-8b5a-3e7c9d0a2f61
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FastMoveInventory
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 31fe7768-6c07-4bba-8c7b-dde8ac0f2d25
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Emotion
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: eae67cd8-adea-47a5-a8a5-b0852ce14b82
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ForceKnockoutEnd
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 07909309-5af7-4fbf-8029-d9943d3081a9
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: HintNext
+      m_Type: 2
+      m_ExpectedControlType:
+      m_Id: 1d81b524-f781-4ff3-9695-b8c0c4a43b05
+      m_Processors: Invert,Clamp(max=1)
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HintPrev
+      m_Type: 2
+      m_ExpectedControlType:
+      m_Id: 899991e4-58b1-4f39-9f83-ea1e085c7e29
+      m_Processors: Clamp(max=1)
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Inventory
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 6bab0ba6-4a26-4457-8af9-c9ac71d79463
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Look
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 2690c379-f54d-45be-a724-414123833eb4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Map
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 674c3697-0080-4f87-aff7-1c07b623a1dc
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PartyManager
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 4d401244-d435-4b89-8ef4-32e3e1310b7d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PointerPosition
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: a99beb1f-d28a-4188-9ef3-599050253ec2
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: PopupConfirm
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 500c0252-fefc-4f3f-9d58-69adb59d251d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PopupDecline
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 0eee539a-5d98-4cd0-a9ec-d84d0f4a3b2f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ResetSettings
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 1de47707-a95d-4970-8b09-af527166a5e3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Scroll
+      m_Type: 2
+      m_ExpectedControlType:
+      m_Id: b62183ff-8418-439a-9817-7c4fb023a491
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SideMenu
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: c70a65f4-3dba-4998-87c5-53e2db07af6e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Slot1
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 59ff943b-7cef-4bc8-b8b4-8dfc44134922
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Slot2
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 495291fe-7b53-486c-bb3e-445e0566e441
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Slot3
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: d4be56e2-4cce-494b-aca7-1ed7a0763f19
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Slot4
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 8b8002b0-d0b7-4b49-b6b7-d0adb02dcf2d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Slot5
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 7a98ac5c-2eaa-467e-bab7-a6b5ef80f34b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Slot6
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 0baa052a-9468-4ab1-8c01-23e37e376412
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Slot7
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: c4c5ee4f-c0f2-4f20-803d-27e056ad4a94
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Slot8
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 0233e713-877e-46eb-9f03-c3a3c0fdca74
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SplitOnDrop
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 4fe37213-9286-45dc-aa3d-003b7df67dbf
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ShowCursor
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 1d24c94e-fc74-4cbb-b895-bd433e629722
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Submit
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 856bc441-71c0-4f97-8050-b172113380f3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: OfferBribe
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 6f1a2b3c-4d5e-4f60-8a1b-2c3d4e5f6071
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: DeleteHold
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 2448f9b3-618e-4043-8fcd-44728e25bc59
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TransferHold
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: e2d754a6-790a-4b5f-9cb3-0df2d77b445a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SurrenderArresting
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: a621a5c6-b8b6-4ec8-94fc-fc468af0365b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: SurrenderOrder
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 82324c13-7996-405b-9a9e-aea2fb65ad5c
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TalkDown
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 80b99d36-c8cb-41da-b243-8d8cbfee3503
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TalkSkip
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 30b72c47-3bc7-4200-97b1-708524fe476b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TalkUp
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: d3b7b299-fe13-440e-8e8a-ac3b2413684d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TouchFirstPosition
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: b838513b-a27b-461c-b496-f24605ea0baa
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: TouchSecondContactPress
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: a85c55b6-6f61-4b99-bd49-75771cbc00ca
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: TouchSecondContactRelease
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 0a11b579-d911-424b-b04d-8fffe3923efe
+      m_Processors:
+      m_Interactions: Press(behavior=1)
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: TouchSecondPosition
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 9f234a76-0bf4-41df-8ff7-7d07256e2d53
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: UseHold
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 03d65879-381f-4d3a-9d28-da736d59c2dc
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Use
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: ff5da58b-6e50-4134-87f4-d1c90ec7257b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: ZoomIn
+      m_Type: 2
+      m_ExpectedControlType:
+      m_Id: 0fb50c39-e91e-404a-bc75-90b50cd31753
+      m_Processors: Clamp(max=1)
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: ZoomOut
+      m_Type: 2
+      m_ExpectedControlType:
+      m_Id: 9c52779a-380e-4457-a725-eeb343cf6c03
+      m_Processors: Invert,Clamp(max=1)
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name:
+      m_Id: 9a846cc3-ccb0-4760-a5c8-a0d7f5560068
+      m_Path: '<Pointer>/delta'
+      m_Interactions:
+      m_Processors: InvertVector2(invertX=false),ScaleVector2(x=0.0018,y=0.0018)
+      m_Groups: KeyboardMouse
+      m_Action: Look
+      m_Flags: 0
+    - m_Name:
+      m_Id: 44058bbc-c4cf-42a1-bef5-91d05e35121d
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Back
+      m_Flags: 0
+    - m_Name:
+      m_Id: a608c048-e76e-4084-a8ab-c052e2518350
+      m_Path: '*/{Cancel}'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;Touch;EditorTouch
+      m_Action: Back
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3f194cf5-1398-465e-a99a-3b6c3803df50
+      m_Path: '*/{Back}'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;Touch;EditorTouch
+      m_Action: Back
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3a4a269f-601f-4483-b8ae-a2cdd856b243
+      m_Path: '<VirtualMouse>/backButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Back
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1316fbc0-97dd-4c4f-826b-1935713b9307
+      m_Path: '<VirtualActions>/Back'
+      m_Interactions: Press(behavior=1)
+      m_Processors:
+      m_Groups:
+      m_Action: Back
+      m_Flags: 0
+    - m_Name:
+      m_Id: a5a67739-0ec1-4382-950b-302820d4530a
+      m_Path: '<Keyboard>/e'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Use
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7269f25a-3f62-4382-ad88-c57befe59bba
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Use
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2963535e-14b7-4be4-b318-4eb21faadce4
+      m_Path: '<Keyboard>/leftAlt'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: ShowCursor
+      m_Flags: 0
+    - m_Name:
+      m_Id: 83f1a710-bcec-4d90-9827-1b1a1b015891
+      m_Path: '<Keyboard>/tab'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: 19a0ea72-2c70-45a8-af2c-7ad4925deab0
+      m_Path: '<Keyboard>/i'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: 89b5cc87-f7ab-4786-911c-4349af2d29fd
+      m_Path: '<VirtualActions>/Inventory'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Inventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: ad92e44c-84ce-43e1-8a79-4f23f1c569bb
+      m_Path: '<Mouse>/scroll'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Scroll
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5db0d35f-9885-4375-8327-ef606b0c36a1
+      m_Path: '<Keyboard>/leftAlt'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: SplitOnDrop
+      m_Flags: 0
+    - m_Name:
+      m_Id: bebdf21a-81bd-4db1-8321-3050fb150e49
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: SplitOnDrop
+      m_Flags: 0
+    - m_Name:
+      m_Id: 961ec39a-6c75-4b04-b0ed-f840a335391d
+      m_Path: '<Keyboard>/ctrl'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: FastMoveInventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: dad0f47d-9ae4-437c-9a90-88d06b71cfb4
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: FastMoveInventory
+      m_Flags: 0
+    - m_Name:
+      m_Id: d973fa35-395b-4994-b9c1-c9e9b93d1d80
+      m_Path: '<Keyboard>/m'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Map
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0f0f507d-2757-4dad-b78b-1164e8df9a5e
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Map
+      m_Flags: 0
+    - m_Name:
+      m_Id: 419b0a49-b91a-4d17-b4b8-d0f6a5733ea9
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: ZoomOut
+      m_Flags: 0
+    - m_Name:
+      m_Id: b71acf8a-e6ee-41d1-9120-f57afa52475f
+      m_Path: '<VirtualActions>/ZoomOut'
+      m_Interactions: Press(behavior=1)
+      m_Processors:
+      m_Groups:
+      m_Action: ZoomOut
+      m_Flags: 0
+    - m_Name:
+      m_Id: 45a8806a-8091-49db-b9c1-164d92e0c7f2
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: ZoomIn
+      m_Flags: 0
+    - m_Name:
+      m_Id: 953fb849-8631-4a33-9f6c-61d8edbdb02c
+      m_Path: '<VirtualActions>/ZoomIn'
+      m_Interactions: Press(behavior=1)
+      m_Processors:
+      m_Groups:
+      m_Action: ZoomIn
+      m_Flags: 0
+    - m_Name:
+      m_Id: 214941a7-7ebc-4285-9379-0950cd7735f3
+      m_Path: '<Pointer>/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PointerPosition
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1be4e21e-92b2-4830-a527-bdf03a87b971
+      m_Path: '<Touchscreen>/touch1/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: TouchSecondPosition
+      m_Flags: 0
+    - m_Name:
+      m_Id: 6ea43e4e-507c-482b-bafb-562e6172fd23
+      m_Path: '<Touchscreen>/touch0/position'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: TouchFirstPosition
+      m_Flags: 0
+    - m_Name:
+      m_Id: 25d2fef8-b231-49be-b1f2-1d60077a374b
+      m_Path: '<Touchscreen>/touch1/press'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: TouchSecondContactPress
+      m_Flags: 0
+    - m_Name:
+      m_Id: 396cb584-9dfe-4604-b6be-a7dda87efd4f
+      m_Path: '<Touchscreen>/touch1/press'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: TouchSecondContactRelease
+      m_Flags: 0
+    - m_Name:
+      m_Id: b81cd948-46f9-4245-84e4-04a35b45bda7
+      m_Path: '<Keyboard>/p'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PartyManager
+      m_Flags: 0
+    - m_Name:
+      m_Id: d9715b3a-2f86-4491-8364-6463dad8c848
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PartyManager
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5d102d14-65ae-4b91-9a8c-55eff0fe0933
+      m_Path: '<Keyboard>/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PopupConfirm
+      m_Flags: 0
+    - m_Name:
+      m_Id: cff98c63-239b-4c10-941f-dd554a9dbd5a
+      m_Path: '<VirtualActions>/PopupConfirm'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PopupConfirm
+      m_Flags: 0
+    - m_Name:
+      m_Id: 34a7089f-5627-4bca-8b02-e13c325ca4eb
+      m_Path: '<Keyboard>/n'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PopupDecline
+      m_Flags: 0
+    - m_Name:
+      m_Id: 488a0556-1ab4-4d20-95ce-bfc6909ab2eb
+      m_Path: '<VirtualActions>/PopupDecline'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PopupDecline
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5c07090d-ca19-4625-a7fe-8c58c453f677
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: SideMenu
+      m_Flags: 0
+    - m_Name:
+      m_Id: 16fdf8b9-0212-4b37-a91f-ef90bb8c887d
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: SurrenderOrder
+      m_Flags: 0
+    - m_Name:
+      m_Id: 19a07229-6c9a-40f1-ae8d-193cdd8bd960
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: SurrenderOrder
+      m_Flags: 0
+    - m_Name:
+      m_Id: 430853b9-6aaa-4164-a447-b478fe29e8b8
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: SurrenderArresting
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7a2b3c4d-5e6f-4071-9b2c-3d4e5f607182
+      m_Path: '<Keyboard>/g'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: OfferBribe
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1e6c4a9d-3b72-4f85-a6d1-9e2f7c4b8a03
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: OfferBribe
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5f9d2b6e-7a34-4c19-8d0e-3a6f1b9c5d47
+      m_Path: '<VirtualActions>/OfferBribe'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: OfferBribe
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2c4a0256-f0ad-42b3-ba4f-56456fc6a178
+      m_Path: '<Keyboard>/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: DeleteHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: edb1919e-03d6-482b-ab1b-9f543e074219
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: DeleteHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: cbdfb3fc-f819-435d-bd07-d4959c2e11b0
+      m_Path: '<Keyboard>/g'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: TransferHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: 505da934-39ad-4d17-a2aa-17908551d73b
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: TransferHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8000133f-c41c-4ec1-ab03-7d19ab3d88fd
+      m_Path: '<Keyboard>/f'
+      m_Interactions: Hold(duration=0.75)
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: BecomeRobber
+      m_Flags: 0
+    - m_Name:
+      m_Id: 43ae06d3-9798-40ca-b995-921096c43c42
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions: Hold(duration=0.75)
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: BecomeRobber
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8ccdeff7-85a3-4ccb-85f3-e54358555299
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: ForceKnockoutEnd
+      m_Flags: 0
+    - m_Name:
+      m_Id: ea221ef6-78da-4246-8a26-6f85fec410ed
+      m_Path: '<Mouse>/scroll'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarSkinZoomInOut
+      m_Flags: 0
+    - m_Name:
+      m_Id: 69e97626-38fa-4239-b746-44ebf4d7301e
+      m_Path: '<Keyboard>/g'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Emotion
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4b6e6972-adef-4e11-9b13-bd7e75f1e0c1
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Emotion
+      m_Flags: 0
+    - m_Name:
+      m_Id: b4a654bf-2f55-4619-981f-73a403c7b9be
+      m_Path: '<VirtualActions>/Emotion'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Emotion
+      m_Flags: 0
+    - m_Name:
+      m_Id: 72b45927-2178-4e91-8ab0-99ddc8b1bf84
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HintPrev
+      m_Flags: 0
+    - m_Name:
+      m_Id: ec9d5c2b-1301-4071-8db3-fdf7efa39e9e
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HintNext
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1a714642-fb7b-41b0-887a-706c78bd632b
+      m_Path: '<Keyboard>/e'
+      m_Interactions: Hold(duration=0.6)
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: UseHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: aa021eb0-3c1f-462e-8d28-5043c351e701
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: UseHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: 840abe63-d708-48d1-a660-8d8d73c159ca
+      m_Path: '<VirtualActions>/TakeAll'
+      m_Interactions: Press(behavior=1)
+      m_Processors:
+      m_Groups: Touch
+      m_Action: UseHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7d8f1189-56fb-4152-ae88-b493dcf079b4
+      m_Path: '<VirtualActions>/TakeAll'
+      m_Interactions: Hold(duration=0.6)
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: UseHold
+      m_Flags: 0
+    - m_Name:
+      m_Id: b41c1c67-41a2-4819-a038-850df75dbc3c
+      m_Path: '<Keyboard>/l'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Clan
+      m_Flags: 0
+    - m_Name:
+      m_Id: e5b548fa-d692-4c1a-9848-5ead0efeffa4
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Clan
+      m_Flags: 0
+    - m_Name:
+      m_Id: 16ecad75-1b53-455d-ba5c-509a45839e92
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RevokeAllBets
+      m_Flags: 0
+    - m_Name:
+      m_Id: 54f8ec43-fae5-4446-8e34-1743f5847015
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RevokeAllBets
+      m_Flags: 0
+    - m_Name:
+      m_Id: 37cdcb37-13c9-434f-89dd-571649d88ec8
+      m_Path: '<Keyboard>/u'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ClanShowdown
+      m_Flags: 0
+    - m_Name:
+      m_Id: 22a3e469-7fd4-4c34-b125-e8bf3b2dbbd3
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ClanShowdown
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2c1dcd3d-0976-4814-b7ef-55a524c96c61
+      m_Path: '<VirtualActions>/ClanShowdown'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ClanShowdown
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7cc8cb65-3ec0-4a6f-8647-8a59c1a9c4cb
+      m_Path: '<VirtualActions>/ClanBattle'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ClanShowdown
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8e4fedf7-0885-4827-959c-11fb69f2efec
+      m_Path: '<Keyboard>/f9'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CheatUiVisual
+      m_Flags: 0
+    - m_Name:
+      m_Id: 19947149-9cb5-454c-a6bf-df3ac6bbd737
+      m_Path: '<Keyboard>/tab'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CloseLaptop
+      m_Flags: 0
+    - m_Name:
+      m_Id: 79f64b6a-9c79-4543-a908-073b38161f21
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CloseLaptop
+      m_Flags: 0
+    - m_Name:
+      m_Id: 48aea403-010e-4c09-b82e-a8a1411896ec
+      m_Path: '<Keyboard>/1'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Slot1
+      m_Flags: 0
+    - m_Name:
+      m_Id: efbc7650-3fb3-4d7d-9df9-1d62b4e709c1
+      m_Path: '<VirtualActions>/Slot1'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot1
+      m_Flags: 0
+    - m_Name:
+      m_Id: b2d18964-d6a6-4914-80b5-bff8438fec92
+      m_Path: '<Keyboard>/2'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Slot2
+      m_Flags: 0
+    - m_Name:
+      m_Id: f7c6fb92-e3fa-4be2-b104-1bf71e0ab310
+      m_Path: '<VirtualActions>/Slot2'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot2
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0d3192d5-1fbf-47af-a85f-5fccc9e952d7
+      m_Path: '<Keyboard>/3'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Slot3
+      m_Flags: 0
+    - m_Name:
+      m_Id: a66fed1a-713a-4a76-bec1-7e18d8d920f4
+      m_Path: '<VirtualActions>/Slot3'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot3
+      m_Flags: 0
+    - m_Name:
+      m_Id: efd851d1-eda8-4b6f-97b1-d4125f2c0c36
+      m_Path: '<Keyboard>/4'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot4
+      m_Flags: 0
+    - m_Name:
+      m_Id: adf8cb0b-c6b3-4b1e-a49f-7abde2086840
+      m_Path: '<VirtualActions>/Slot4'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot4
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1c463d6d-72aa-4f13-acfb-598ecb4a63e1
+      m_Path: '<Keyboard>/5'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot5
+      m_Flags: 0
+    - m_Name:
+      m_Id: a6be62fc-0813-4e84-b7cd-17b3c059cbe6
+      m_Path: '<VirtualActions>/Slot5'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot5
+      m_Flags: 0
+    - m_Name:
+      m_Id: aeff827a-f56e-4439-9895-0cbdce3e39ed
+      m_Path: '<Keyboard>/6'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot6
+      m_Flags: 0
+    - m_Name:
+      m_Id: 593537e2-16ec-4c11-b49b-0e77141c040d
+      m_Path: '<VirtualActions>/Slot6'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot6
+      m_Flags: 0
+    - m_Name:
+      m_Id: 327d1892-1e2f-46f2-870b-30140850ab03
+      m_Path: '<Keyboard>/7'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot7
+      m_Flags: 0
+    - m_Name:
+      m_Id: 388c3a9d-d407-4530-984d-4fee0b178a74
+      m_Path: '<VirtualActions>/Slot7'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot7
+      m_Flags: 0
+    - m_Name:
+      m_Id: 151a03ba-10a6-49f5-8a8b-66a38f9f5a1b
+      m_Path: '<Keyboard>/8'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot8
+      m_Flags: 0
+    - m_Name:
+      m_Id: e1d4ded4-2b49-4809-b113-8cc771c1faad
+      m_Path: '<VirtualActions>/Slot8'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Slot8
+      m_Flags: 0
+    - m_Name:
+      m_Id: 47394771-3e1d-45d1-bdf7-49fc0c82dbc2
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: ClanEdit
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9db527c4-d404-4668-86bc-461f64447b48
+      m_Path: '<VirtualActions>/ClanEdit'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ClanEdit
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1013d72c-84c5-4031-b0f5-cb8acb4ac90a
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ClosePartyManager
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3ff1c7f6-2a55-4cb0-b265-b60938e27ce8
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ResetSettings
+      m_Flags: 0
+    - m_Name: Button With Ignore Button Modifier
+      m_Id: 5178f0e1-c5db-45cd-b43e-bde0b30acf54
+      m_Path: ButtonWithIgnoreButtonModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Submit
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 0584f476-d658-4d81-a73f-d7109117acc5
+      m_Path: '<Keyboard>/shift'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Submit
+      m_Flags: 8
+    - m_Name: button
+      m_Id: 04d9e57c-b602-47c4-a393-49c0aeaac0f3
+      m_Path: '<Keyboard>/enter'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Submit
+      m_Flags: 8
+    - m_Name:
+      m_Id: c8742ab0-af97-40c9-9093-ca275ac559c6
+      m_Path: '<Keyboard>/enter'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: Chat
+      m_Flags: 0
+    - m_Name:
+      m_Id: 26bb396a-8d43-41b8-b231-228305111d3a
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: Chat
+      m_Flags: 0
+    - m_Name:
+      m_Id: e886d834-ce38-4b65-b3d1-cb47d9d20019
+      m_Path: '<VirtualActions>/Chat'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Chat
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1acf9cf0-d942-4d13-af01-7f1a3ae75e7a
+      m_Path: '<Keyboard>/t'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: VoiceChat
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5ceb67d5-7591-4416-82c8-351698dcf6f0
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: VoiceChat
+      m_Flags: 0
+    - m_Name:
+      m_Id: 601590ec-113c-4f2e-9417-bd23bfe14e0d
+      m_Path: '<VirtualActions>/BattleVoiceChat'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: VoiceChat
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0ff989d7-30d9-44fd-af79-4d551da0a016
+      m_Path: '<Keyboard>/k'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: Codex
+      m_Flags: 0
+    - m_Name:
+      m_Id: 6f05d56c-d545-472d-9f48-76f76fbb6f52
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: Codex
+      m_Flags: 0
+    - m_Name:
+      m_Id: 706c4395-eeb7-4121-8628-3d798a2d2af0
+      m_Path: '<VirtualActions>/Codex'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Codex
+      m_Flags: 0
+    - m_Name:
+      m_Id: de1a834f-3590-4109-929a-dde6c44195dc
+      m_Path: '<Keyboard>/j'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: OpenBuff
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0c2f25de-2f79-41fd-ab12-92557eb453d5
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: OpenBuff
+      m_Flags: 0
+    - m_Name:
+      m_Id: b16f31da-dbf3-4584-87c1-790d2ca7b2e2
+      m_Path: '<VirtualActions>/OpenBuff'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: OpenBuff
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7d4e2a1c-9f83-4b56-8e2a-3c6d0f1b4a92
+      m_Path: '<Keyboard>/o'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: Mail
+      m_Flags: 0
+    - m_Name:
+      m_Id: c1f6b3d8-4a05-4e79-b2c3-8d1a5f0e6b74
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: Mail
+      m_Flags: 0
+    - m_Name:
+      m_Id: e8a2c4f1-6d97-4c3b-a1e5-2f7b9c0d4a63
+      m_Path: '<VirtualActions>/Mail'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Mail
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9c3d5e8b-2a47-4f16-9d6c-4b8e1a3f7c92
+      m_Path: '<Keyboard>/h'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: VendorTree
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2f8a6c1d-5e94-4b37-a2d8-6f0c3b9e4a15
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: VendorTree
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4d9b7e2a-6f15-4c48-b3e9-7a1d4c0f5b26
+      m_Path: '<VirtualActions>/VendorTree'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: VendorTree
+      m_Flags: 0
+    - m_Name:
+      m_Id: bcb2747f-2ef2-4c78-96cb-51b6d7a65f07
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: TalkUp
+      m_Flags: 0
+    - m_Name:
+      m_Id: 54968f25-c495-4a78-877c-7696e0d52b7e
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: TalkDown
+      m_Flags: 0
+    - m_Name:
+      m_Id: 02d42240-5798-4e3b-a13f-874965a317b5
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: TalkSkip
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3b12331a-5033-4cbc-a98a-bceed0b10198
+      m_Path: '<Keyboard>/enter'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: TalkSkip
+      m_Flags: 0
+  - m_Name: Observer
+    m_Id: ab0ef611-18d9-4903-b1cb-4b63399a46b4
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Move
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: 736cb64c-4a3f-442d-9a15-fbbd376e70f3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Look
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: e6d9ba9f-b7c1-4b22-93ad-e4d407d5f5ac
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: MoveDown
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 642c48f5-6f1a-4129-ae54-e63be5ada76c
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MoveUp
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: c7462090-be4c-4ec9-8111-8632e1bd4cdf
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MoveXZToggle
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 155e0b48-fcd1-4e1d-8902-12d3820bae40
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MoveAcceleration
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: cf0f3677-077d-48cb-8ce6-c12a2bc6174d
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MouseVisibleToggle
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: d1aeb245-3713-40a8-8746-cc46f3ce42b3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MoveSpeedUp
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: d64c669f-8e6b-4e82-b3e3-c62fcccc68e3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MoveSpeedDown
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 61f322cc-7f9c-4ba0-8661-e486f52c2ec3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MoveAccelerationUp
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: ff54514a-98ae-4274-a2c1-d6c530bc2413
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: MoveAccelerationDown
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 099cfe7d-9ec1-48f0-886b-0231808ef4d6
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RotateSpeedUp
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 62f8d178-de70-4cfe-b644-2ce75efd1727
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RotateSpeedDown
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 75b46110-78ce-482e-aa07-74981cc46302
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RotateAccelerationUp
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 63d3f840-d34e-47a0-9204-c26d2e08c8b3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RotateAccelerationDown
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: af5209b3-1d72-40f0-a78d-3d1792fe81fa
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FovUp
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 943f6d50-9989-48ea-a3c1-854004095698
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FovDown
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: c984af86-19b8-4291-8a5c-7186c1eb7d16
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FovAccelerationUp
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 846d64e5-d4ad-4a1a-8ccf-4772248f895f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FovAccelerationDown
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: f7b39398-e456-465c-988c-85e4df52b435
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name:
+      m_Id: c9f788d7-f665-4f82-b9d1-2a3034dea1ad
+      m_Path: '<Keyboard>/ctrl'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveDown
+      m_Flags: 0
+    - m_Name: WASD
+      m_Id: f72e6946-6d85-4da2-a04a-10b9d175f31e
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 36a4c726-0369-429b-99e7-59987fa8a19d
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 2ae63b8d-a92f-40e7-8eae-af831836cfe5
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 9540f1c8-4fbb-4f16-b47f-3001fa03c43a
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 5f4021ce-348f-4c66-8438-6105212b6da8
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: up
+      m_Id: d6887854-9297-4df0-81e2-9d10c49bd3b6
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 1e770004-2c62-481f-a7b8-1c4943836b35
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: left
+      m_Id: e42b6436-6e35-49a1-bcea-1fb90d52b5ad
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 3950886c-f1e9-47cc-90b4-e3cf1a4280da
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Move
+      m_Flags: 8
+    - m_Name:
+      m_Id: c667d741-b1ba-49e2-8317-3e75f0cee21b
+      m_Path: '<Pointer>/delta'
+      m_Interactions:
+      m_Processors: InvertVector2(invertX=false),ScaleVector2(x=0.01,y=0.01)
+      m_Groups: KeyboardMouse
+      m_Action: Look
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0347bc9e-c22b-42c3-81aa-b876d31bf7dd
+      m_Path: '<Keyboard>/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveXZToggle
+      m_Flags: 0
+    - m_Name:
+      m_Id: aecf7ce3-9edb-48c4-a353-16350f7f83fd
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveUp
+      m_Flags: 0
+    - m_Name: One Modifier
+      m_Id: 7969e962-53b2-43ef-8745-f116f823d666
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: MoveSpeedUp
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 4159a509-0540-474e-b329-694f2b1ef154
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveSpeedUp
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 893d6e8b-a99a-4591-b437-839b9250c547
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveSpeedUp
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: 5f9ebd6f-5282-496d-a479-0dfc71a09718
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: MoveSpeedDown
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 65d4b1da-83da-4687-9282-b07820ff688c
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveSpeedDown
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 69b6bc69-18b2-4336-838d-3f4c88891e2e
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: MoveSpeedDown
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: c57947ad-a5a4-4eb0-bc4b-298380b699b4
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: MoveAccelerationDown
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 64443916-bd3b-4cf0-82d8-d3cc90ec6139
+      m_Path: '<Keyboard>/alt'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveAccelerationDown
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 9ccd0121-99fb-4cf3-98c8-ee6691982d35
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: MoveAccelerationDown
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: 76b34b67-fcea-4ffa-b242-d1b791c5fb15
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: MoveAccelerationUp
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 070d690b-6f55-47a7-8e5d-a811750461c5
+      m_Path: '<Keyboard>/alt'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveAccelerationUp
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 51cc6ac9-58a8-49c8-b109-8998a27473eb
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveAccelerationUp
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: a6df0c7e-7e64-4fd6-96ce-d8ad3aa01362
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: RotateAccelerationDown
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 7d2837d5-f68a-492a-9388-c36a9dcc7a82
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RotateAccelerationDown
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 2cc18ca3-e602-4e0a-8a0a-d5159dc8e7f6
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: RotateAccelerationDown
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: fc29f5d3-b8f9-4711-a2c2-40c90264081f
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: RotateSpeedUp
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 97585e2b-3fa4-4652-9998-2e2ee8759a01
+      m_Path: '<Keyboard>/t'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RotateSpeedUp
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: a01a9b50-cec7-4eca-9707-c246a14825b2
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RotateSpeedUp
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: e831eea4-2ba7-4706-8e0c-a9ddb807c572
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: RotateSpeedDown
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 7f74d98a-d18e-4af2-940d-f7eed8eff78e
+      m_Path: '<Keyboard>/t'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RotateSpeedDown
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 6807ad58-d399-467f-a8bc-5ae801dffdb2
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: RotateSpeedDown
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: 606a4767-4ace-4c1e-a9d4-799085c63927
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: RotateAccelerationUp
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 99ea5eaf-ded0-44a3-b6b1-90940904253c
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RotateAccelerationUp
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 1383b345-69f4-4779-9224-b60e91dae0fd
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RotateAccelerationUp
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: 6c337359-1866-4d93-bcc3-1afaab071e7e
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: FovAccelerationDown
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: d1d7b4cf-22f8-40c9-ba5a-2e3c5730759b
+      m_Path: '<Keyboard>/g'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: FovAccelerationDown
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 0d2e3221-af38-4050-8251-c330abe29015
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: FovAccelerationDown
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: a2c51dd0-f5e0-4f57-9f84-45168d10e42f
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: FovUp
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 3d192125-5858-42b4-8917-db07d9988f9a
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: FovUp
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: d640d90e-be59-47af-96c6-5af0c1dfd863
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: FovUp
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: a9a2891b-3dd6-4245-addc-98f4397a8f9a
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: FovDown
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 074808f9-2184-4c05-9e92-736ae6354bc3
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: FovDown
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: ea31e920-72a3-44db-8522-4dacab880511
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: FovDown
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: dc163b79-dfe7-4b0c-8d65-d7d310241ca8
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: FovAccelerationUp
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 9355c2fc-96f7-48b3-a28e-744fd7c70676
+      m_Path: '<Keyboard>/g'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: FovAccelerationUp
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 671671d4-a4d9-4e54-88dd-2bebfae69fd8
+      m_Path: '<Mouse>/scroll/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: FovAccelerationUp
+      m_Flags: 8
+    - m_Name:
+      m_Id: 73f873f9-292a-438a-9e6d-3f54ae6c5af7
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MouseVisibleToggle
+      m_Flags: 0
+    - m_Name:
+      m_Id: bfe6a958-e52c-44fb-8bc5-18485a79c197
+      m_Path: '<Keyboard>/shift'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MoveAcceleration
+      m_Flags: 0
+  - m_Name: CharacterControl
+    m_Id: 966dbea4-ce5f-4a84-81da-9bbb565e7e55
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: ActiveBollard
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: cc3ff778-8941-4acf-a8d0-e84f8b19807c
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Aim
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: a7b28c9b-c8d6-43d8-adbd-d859c75f87fa
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: CarBurnout
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 0feda763-6ae4-4765-b76e-33341af50102
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: CarHandBrake
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 7d7e2e77-8d7e-4c14-a0e8-a394ccd25ad5
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: CarHorn
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: c256e06d-ff5b-482d-bbb7-3c01f697a109
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: CarMove
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: 06330611-decf-4d22-a4b0-9f236a067d3c
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Crouch
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: bb4d6df6-d344-46d3-807d-362dac88622f
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: DropCargo
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: f0a38916-d671-4b40-b9e8-1dbdbe8cd4e5
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HelicopterPitchRollCod
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 07808bbc-4c84-4440-9b54-6fe35c4c4b0e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: HelicopterThrustCoD
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: d643911b-707a-42cf-a0e0-31fbac6ae091
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HelicopterPitchRollGTA
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: e19cde2d-d204-434d-8fbf-2ed4171408de
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: HelicopterRMBCoD
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: b89bf905-4ba9-4c99-9446-5d6c65314071
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HelicopterThrustGTA
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: bf567002-af98-41fc-9d3f-483aafda182a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HelicopterYawGTA
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 92f271ca-0974-498f-a2c2-2833b2328971
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HelicopterRMBGTA
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 822c459c-37e4-4aef-9027-0954f4f379ea
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HelicopterDeltaMouse
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 05f4db8b-a66e-4a63-8b46-b106ac075d7b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Jump
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 4d61e890-bd2e-401b-8865-9aa7f9c898c7
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Move
+      m_Type: 2
+      m_ExpectedControlType: Vector2
+      m_Id: 63dd840f-eca5-4199-a827-2e758f611248
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: MeleeAttack
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: c1e1266b-7fb0-4284-a116-f364ba86625d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PingMark
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 43316898-ec1d-4229-9c2b-676e7865afc4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PocketQuickSlot0
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 39ea1438-ce19-457e-ad74-3dfc883733bf
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PocketQuickSlot1
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 8e750047-b7c5-46ea-9f69-0d8101dcfd84
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PocketQuickSlot2
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: f9a36985-5693-4e65-8e07-c8ce26d040db
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PocketQuickSlot3
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 6e79a169-5efe-4085-acd2-68868f2d5830
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RadioNextStation
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 4b6ac954-1be6-41f2-9328-b7fef7145dce
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Siren
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 2529f21b-d02c-4803-a9a9-92e16a6eea87
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Sprint
+      m_Type: 2
+      m_ExpectedControlType: Button
+      m_Id: 3a0901b1-a41c-41d0-a18a-8ca8700d7385
+      m_Processors:
+      m_Interactions: Press
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Shot
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: c7192331-3ff4-4eb6-81a4-d4f71f028383
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Surrender
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: f7527627-6225-48d9-994c-e41f9b109581
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SwitchAimShoulder
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: b132f59d-3b1d-43dd-9135-3da94551c992
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: TurnAimMode
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 1aa535c2-00e8-4d40-85ca-2fe6140983da
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: WeaponReload
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 50663c35-ff04-4533-aba6-6cbc4ee7a2ba
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: WeaponQuickSlot0
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: cd457c2d-a34b-4538-8aaa-57e3439e4d8f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: WeaponQuickSlot1
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 36ca504b-fa3e-42a4-ac0c-bc1e425dbdbf
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ToggleSelectedItem
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 7e2b071d-8a51-488a-89af-2f1f81865f4f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: NextItem
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 3c764938-cfcd-4816-b1e4-095be29aaf2b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: PrevItem
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: cc977b9a-4352-4ad8-b575-c4f1c7a96822
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: WASD
+      m_Id: d4826441-c257-4c46-9215-46d55ed0cabe
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: CarMove
+      m_Flags: 4
+    - m_Name: up
+      m_Id: d99669c8-60ea-4a29-8ced-d20bc55e3644
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarMove
+      m_Flags: 8
+    - m_Name: down
+      m_Id: f4e24732-d2bb-4470-8435-ed294d680da4
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarMove
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 4ebc6964-de8c-433b-b8b0-61216f33dc58
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarMove
+      m_Flags: 8
+    - m_Name: right
+      m_Id: a0d27489-ff94-4c60-888c-e60ed1034241
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarMove
+      m_Flags: 8
+    - m_Name: up
+      m_Id: 9a0f7a7b-957d-4198-899a-95821c371ec7
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarMove
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 5f3c0d69-7bcc-4f2e-bd34-dd90eb524bcb
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarMove
+      m_Flags: 8
+    - m_Name: left
+      m_Id: a5d18b8b-7da3-4698-8b32-d92498197067
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarMove
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 7781ed96-f940-4231-89d1-153d46a6926b
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarMove
+      m_Flags: 8
+    - m_Name:
+      m_Id: dd641dfc-43e7-4e21-882d-da37449c4c12
+      m_Path: '<Keyboard>/leftAlt'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: ActiveBollard
+      m_Flags: 0
+    - m_Name:
+      m_Id: 326af749-0b23-4336-8fa7-9e27e3101927
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: ActiveBollard
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1b024089-285e-41b4-82fb-d58b82ba5cd3
+      m_Path: '<VirtualActions>/Bollard'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: ActiveBollard
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3f322064-ba62-4549-ad84-7d67e6e5bf6a
+      m_Path: '<Keyboard>/x'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: SwitchAimShoulder
+      m_Flags: 0
+    - m_Name:
+      m_Id: b27b6806-e9dc-44f2-9cf5-f30425ec80bf
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: SwitchAimShoulder
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3630b469-4103-441d-98ae-61264351dd8e
+      m_Path: '<VirtualActions>/SwitchAimShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: SwitchAimShoulder
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9b82a688-f569-415d-8e7e-ee13f3f2f064
+      m_Path: '<Keyboard>/b'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: TurnAimMode
+      m_Flags: 0
+    - m_Name:
+      m_Id: 30fc0f60-2427-4e79-844f-4644e9a38284
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: TurnAimMode
+      m_Flags: 0
+    - m_Name:
+      m_Id: ac3608f3-306f-4d95-a13e-f09168f6d0bd
+      m_Path: '<VirtualActions>/TurnAimMode'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: TurnAimMode
+      m_Flags: 0
+    - m_Name:
+      m_Id: aaa72fd0-1ea1-41f6-a8ad-455f91d57601
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Aim
+      m_Flags: 0
+    - m_Name:
+      m_Id: 104780b9-6435-4884-bbdb-ea4f722ae8e7
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Aim
+      m_Flags: 0
+    - m_Name:
+      m_Id: fab10fe4-04f2-428f-ae34-353c66e6e2b9
+      m_Path: '<Gamepad>/leftTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: Aim
+      m_Flags: 0
+    - m_Name:
+      m_Id: e1d11e7f-7126-443d-bfc2-9fdc8c2c16d3
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Shot
+      m_Flags: 0
+    - m_Name:
+      m_Id: fc59ac91-3897-4d6e-bbcc-4a4b78d58cf9
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Shot
+      m_Flags: 0
+    - m_Name:
+      m_Id: b736cf8a-824d-418a-beb6-097f627a9b94
+      m_Path: '<Gamepad>/rightTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Touch
+      m_Action: Shot
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3950757d-3b23-4449-9faf-8d05c2724706
+      m_Path: '<Keyboard>/leftShift'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Sprint
+      m_Flags: 0
+    - m_Name:
+      m_Id: f9f7bc73-0dd6-409a-98f1-ae6cd6355318
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Sprint
+      m_Flags: 0
+    - m_Name:
+      m_Id: ca625fd7-6879-4e33-b909-6cbebf90afa3
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Surrender
+      m_Flags: 0
+    - m_Name:
+      m_Id: de7715fa-59a0-44a2-ab69-51e1a844bbaa
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Surrender
+      m_Flags: 0
+    - m_Name:
+      m_Id: 66fee5f4-f9c0-4c23-8485-e77c14ada4cc
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: WeaponReload
+      m_Flags: 0
+    - m_Name:
+      m_Id: 52c3cb34-d52b-494a-8db4-4fc1f298e298
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: WeaponReload
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9252dc36-3f1f-4f0b-9f0d-3e0396513f18
+      m_Path: '<VirtualActions>/WeaponReload'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: WeaponReload
+      m_Flags: 0
+    - m_Name:
+      m_Id: bf6b298e-6fd9-4f8e-b3f7-0b5f05a35ebc
+      m_Path: '<Keyboard>/1'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: WeaponQuickSlot0
+      m_Flags: 0
+    - m_Name:
+      m_Id: 70ae3b89-9c4e-4aae-90b6-99ba5199d21d
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: WeaponQuickSlot0
+      m_Flags: 0
+    - m_Name:
+      m_Id: 673bf90d-826d-4fdd-9e30-1ecb6f6ee8d3
+      m_Path: '<VirtualActions>/WeaponQuickSlot0'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: WeaponQuickSlot0
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5c937248-51bb-4659-a3f9-a7d1b63fa9b4
+      m_Path: '<Keyboard>/2'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: WeaponQuickSlot1
+      m_Flags: 0
+    - m_Name:
+      m_Id: 60eacce0-d0d6-4f72-948f-bfd0fbc1c139
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: WeaponQuickSlot1
+      m_Flags: 0
+    - m_Name:
+      m_Id: c28fed95-60d6-4bc1-87c9-1e66f33c185e
+      m_Path: '<VirtualActions>/WeaponQuickSlot1'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: WeaponQuickSlot1
+      m_Flags: 0
+    - m_Name:
+      m_Id: 621d3934-1b6e-41c5-bb45-88befb702dd1
+      m_Path: '<Keyboard>/z'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: ToggleSelectedItem
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8687f3e1-a822-4d40-99cf-98b688f12f20
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: ToggleSelectedItem
+      m_Flags: 0
+    - m_Name:
+      m_Id: df38315b-88d5-4e50-b44a-55017c1a4614
+      m_Path: '<Keyboard>/3'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PocketQuickSlot0
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5e2abb73-3650-4028-b8ff-9c3d979ac905
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PocketQuickSlot0
+      m_Flags: 0
+    - m_Name:
+      m_Id: 48676727-a506-4a69-bfd0-4690bf40709b
+      m_Path: '<VirtualActions>/PocketQuickSlot0'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PocketQuickSlot0
+      m_Flags: 0
+    - m_Name:
+      m_Id: abebe3fa-19ab-43f7-84dd-73c7ff56bd24
+      m_Path: '<Keyboard>/4'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PocketQuickSlot1
+      m_Flags: 0
+    - m_Name:
+      m_Id: b245484b-9382-4c0b-ace1-5c718d9a7400
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PocketQuickSlot1
+      m_Flags: 0
+    - m_Name:
+      m_Id: d9f57c65-145a-4b8d-9fed-498ce5d0caee
+      m_Path: '<VirtualActions>/PocketQuickSlot1'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PocketQuickSlot1
+      m_Flags: 0
+    - m_Name:
+      m_Id: 67a99bc3-4433-4e12-986b-28b9d225b03d
+      m_Path: '<Keyboard>/5'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PocketQuickSlot2
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9310ff02-4360-4ca4-a979-a2dc37a3e252
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PocketQuickSlot2
+      m_Flags: 0
+    - m_Name:
+      m_Id: e8795baf-eb2d-4250-a36a-91b731651bcd
+      m_Path: '<VirtualActions>/PocketQuickSlot2'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PocketQuickSlot2
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4b4c2b2d-ed6d-43ec-9722-118b7a8b6061
+      m_Path: '<Keyboard>/6'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PocketQuickSlot3
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9d7a3448-31de-44c3-b8c0-d08a29345ca6
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PocketQuickSlot3
+      m_Flags: 0
+    - m_Name:
+      m_Id: d516eb40-e0fd-4c5b-95c0-4d962eabb20d
+      m_Path: '<VirtualActions>/PocketQuickSlot3'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PocketQuickSlot3
+      m_Flags: 0
+    - m_Name:
+      m_Id: 0e4aa31a-7c66-4760-a3cd-524d09dbce4d
+      m_Path: '<Keyboard>/rightBracket'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: NextItem
+      m_Flags: 0
+    - m_Name:
+      m_Id: 45c68bfa-eb13-4e60-a4a7-8e71d19b155d
+      m_Path: '<Mouse>/scroll/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: NextItem
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1d2ae4dd-ab80-499a-bfb8-bbe3ed94d00e
+      m_Path: '<Keyboard>/leftBracket'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: PrevItem
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4c66b85f-4d87-4f1f-9cce-1239152d28cb
+      m_Path: '<Mouse>/scroll/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PrevItem
+      m_Flags: 0
+    - m_Name:
+      m_Id: 97478fd2-d73a-4929-8e02-b5ba4d311888
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Siren
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3a0983b3-bf2f-46d3-bfe5-8ede3174a68d
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Siren
+      m_Flags: 0
+    - m_Name: NUM8456
+      m_Id: 37a9b510-ca2f-4976-9d73-7097560e625a
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 2a4efae6-5ca2-4b5d-a5cc-839502732816
+      m_Path: '<Keyboard>/numpad8'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 8
+    - m_Name: down
+      m_Id: c72ac7d4-93e1-455d-81dd-9c93a465dffa
+      m_Path: '<Keyboard>/numpad5'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 8
+    - m_Name: left
+      m_Id: cc43ec23-e90a-4d27-8b1d-3a9a9f9af7ec
+      m_Path: '<Keyboard>/numpad4'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 8
+    - m_Name: right
+      m_Id: c9521d69-818d-47f1-b816-147772466322
+      m_Path: '<Keyboard>/numpad6'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 8
+    - m_Name: NUM8456
+      m_Id: fffbb242-a6d2-4791-b9ab-95550a628cbb
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 24ec9b0c-77a0-4c7a-b035-96093ee184f1
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 8
+    - m_Name: down
+      m_Id: ea1cbf86-f2f5-459b-95ac-0bdedf411b8e
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 62eefbe8-7230-4e38-832b-1db939dbeab0
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 8
+    - m_Name: right
+      m_Id: e0400f08-c396-464e-bdb2-14956d6eebb8
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollGTA
+      m_Flags: 8
+    - m_Name:
+      m_Id: d060aa9a-6ab3-4a38-ba53-0ebfa2f3cc1e
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterRMBCoD
+      m_Flags: 0
+    - m_Name:
+      m_Id: cec9c8d7-fbd0-4f15-9735-a9311fe598f3
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterRMBCoD
+      m_Flags: 0
+    - m_Name: WS
+      m_Id: 70e2641b-b133-4088-a0ad-2b50c3d00d26
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterThrustGTA
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 3d4c7f6f-b961-488a-be81-912fa7343266
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterThrustGTA
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 4166a4df-23c0-4472-a827-866557d3d491
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterThrustGTA
+      m_Flags: 8
+    - m_Name: WS
+      m_Id: 2b179edf-2f43-4347-95b6-63e463875361
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterThrustGTA
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: dfff4ebc-345e-4ea2-8b58-73176c9f315f
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterThrustGTA
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: fd534d79-38b4-4003-9548-00787ae744bd
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterThrustGTA
+      m_Flags: 8
+    - m_Name: AD
+      m_Id: c13cd432-d462-4c38-be6b-2cf396154a94
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterYawGTA
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 7e61216a-0fdc-44c2-9345-9c908341739b
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterYawGTA
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 7524f6bf-8f53-415c-821c-37f3b113dd55
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterYawGTA
+      m_Flags: 8
+    - m_Name: AD
+      m_Id: 5bbdbfaf-36df-439b-8495-43d5da90e309
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterYawGTA
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 1c5562db-2ece-4ca7-80a9-edc19dca3c08
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterYawGTA
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: ae79a7c5-81cf-4ca8-be3a-fbf0b9b4014e
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterYawGTA
+      m_Flags: 8
+    - m_Name:
+      m_Id: d3f4c60b-85a5-40b1-a6cf-aba590e80dd0
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterRMBGTA
+      m_Flags: 0
+    - m_Name:
+      m_Id: b3bbf2da-a3ce-4ce8-91f8-2688f3a4442f
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors: Invert
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterRMBGTA
+      m_Flags: 0
+    - m_Name:
+      m_Id: d0f9c788-de6a-4acd-8873-c74f74c0631a
+      m_Path: '<Mouse>/delta'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterDeltaMouse
+      m_Flags: 0
+    - m_Name:
+      m_Id: aaecef9c-897e-40d2-bb08-305450df2d9a
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Jump
+      m_Flags: 0
+    - m_Name:
+      m_Id: a74176e2-d0a0-4f92-b67a-7b1fd96e7b11
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Jump
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8e69c9f3-9603-4c19-9a65-2b2a0875ea05
+      m_Path: '<VirtualActions>/Jump'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Jump
+      m_Flags: 0
+    - m_Name: WASD
+      m_Id: b2b79f2d-135e-4637-9354-6d79ffe7b9c2
+      m_Path: 2DVector(mode=2)
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 4
+    - m_Name: up
+      m_Id: eeba073d-a4de-473c-b98c-fddb72bf64ed
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 3390d83c-80c9-4c63-9003-6c1ee537c2ef
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 143f37d2-b512-4a77-a019-c4e89ed80959
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: right
+      m_Id: 677a42eb-bdf6-4d8b-a0f1-e455e7fda304
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: up
+      m_Id: bb1a8b62-2d72-4cdd-9953-3059c832d116
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 143d89f2-bc8f-438f-b2d0-9e6746b925cf
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 281c7125-5236-4a13-b684-8b0ca8dd3684
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: right
+      m_Id: a5a77cd0-cd70-4da4-b69e-a4e3067d149a
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Move
+      m_Flags: 8
+    - m_Name:
+      m_Id: bb1e1d36-72d6-4690-acbc-c0e79b3acf0e
+      m_Path: '<Keyboard>/v'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MeleeAttack
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7cc26ae2-553a-462f-842c-afdbc1f40112
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: MeleeAttack
+      m_Flags: 0
+    - m_Name:
+      m_Id: 6e74db89-17bd-4f9c-9fd4-c34a00bc3f9f
+      m_Path: '<VirtualActions>/MeleeAttack'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: MeleeAttack
+      m_Flags: 0
+    - m_Name:
+      m_Id: b90ed424-ab6d-4acc-8a8d-63116364342c
+      m_Path: '<Mouse>/middleButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: PingMark
+      m_Flags: 0
+    - m_Name:
+      m_Id: cc33a9bb-654e-48b7-aa42-260ea6312c6c
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: PingMark
+      m_Flags: 0
+    - m_Name:
+      m_Id: 72cb326b-a2de-416d-be9d-740f21c84c27
+      m_Path: '<Keyboard>/rightBracket'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RadioNextStation
+      m_Flags: 0
+    - m_Name:
+      m_Id: 19323f87-3310-4681-9c99-46ff9fa5ea97
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: RadioNextStation
+      m_Flags: 0
+    - m_Name:
+      m_Id: 50949cc4-d239-4af6-8cb8-dcb1e4eff6b0
+      m_Path: '<VirtualActions>/RadioNextStation'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: RadioNextStation
+      m_Flags: 0
+    - m_Name:
+      m_Id: 82d32f4d-3548-46a0-8e23-40c3679ae144
+      m_Path: '<Keyboard>/leftCtrl'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse;EditorTouch
+      m_Action: Crouch
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7f4390f1-9a97-4ab8-8f06-70651d3f9cb9
+      m_Path: '<Keyboard>/c'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: Crouch
+      m_Flags: 0
+    - m_Name:
+      m_Id: f592ea4c-3036-45d2-80f7-2a3256e1bbfb
+      m_Path: '<VirtualActions>/Crouch'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Crouch
+      m_Flags: 0
+    - m_Name:
+      m_Id: a066273d-7b50-4b20-93b8-452542f1a8d8
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: DropCargo
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1b29860f-f618-49ef-b9a0-580be465c652
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: DropCargo
+      m_Flags: 0
+    - m_Name:
+      m_Id: 88554ea8-5455-4fbb-9a67-8d435687583c
+      m_Path: '<VirtualActions>/DropCargo'
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: DropCargo
+      m_Flags: 0
+    - m_Name: WASD
+      m_Id: 886d1f8a-d59b-4bbc-847b-a9d3f3d2d8f9
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 4
+    - m_Name: up
+      m_Id: ccaabb38-31dc-4c04-99a6-da2823b5a85d
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 8
+    - m_Name: down
+      m_Id: bfd1bba0-a759-4115-aa52-34f3934f5023
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 10f0a543-493a-430a-8de7-d91afdad15d1
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 8
+    - m_Name: right
+      m_Id: bc750d9a-938c-43e1-9f02-79557353ccf0
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 8
+    - m_Name: WASD
+      m_Id: 44d3f6f3-474c-447a-b432-613e0de41429
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 4
+    - m_Name: up
+      m_Id: 10cc6bb0-25c2-4178-a834-71f8f2f5a63d
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 08bfcb6d-b61f-4015-aab2-e9ec6424b588
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 3d873493-defc-4a17-9787-4a2f64b3d84c
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 8
+    - m_Name: right
+      m_Id: ac461213-bffd-4f6d-8c6c-9ab821c0ef31
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterPitchRollCod
+      m_Flags: 8
+    - m_Name: LCTRL+Space
+      m_Id: b1a53c55-8826-4457-8e4c-1ee2a2a74cb7
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterThrustCoD
+      m_Flags: 4
+    - m_Name: Negative
+      m_Id: 57a9a598-ee20-49b9-a176-5768c80c3cd1
+      m_Path: '<Keyboard>/leftCtrl'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterThrustCoD
+      m_Flags: 8
+    - m_Name: Positive
+      m_Id: 0911de2a-2c79-4d8e-b826-b90d0e3743bd
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterThrustCoD
+      m_Flags: 8
+    - m_Name: LCTRL+Space
+      m_Id: 14b90025-996a-4fb3-8ff7-5b3f2c4557e9
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: HelicopterThrustCoD
+      m_Flags: 4
+    - m_Name: Negative
+      m_Id: 3adece43-ec23-464b-bc58-52ea2d85f329
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterThrustCoD
+      m_Flags: 8
+    - m_Name: Positive
+      m_Id: fa7eca18-162f-4b66-a789-32e9953f286a
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: HelicopterThrustCoD
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: dffd9943-0a1e-4782-800d-90e79454c934
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: CarBurnout
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 6328f1ff-08d7-4dea-bd52-39081c29c1f5
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: CarBurnout
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: 28682c87-24d0-4fdc-a220-3e3272579aac
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: CarBurnout
+      m_Flags: 8
+    - m_Name: One Modifier
+      m_Id: 84256f6a-fd3b-4e50-959c-de2c237899cf
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: CarBurnout
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 9cac4030-d882-4431-8c96-4b8abc830ba9
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: CarBurnout
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: e5227b3d-7a77-4084-8268-fbcb7535107b
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: CarBurnout
+      m_Flags: 8
+    - m_Name:
+      m_Id: 49f48032-3f0e-492d-a81f-fdf95e1d56ff
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarHandBrake
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3724f96d-5d9a-4384-9c95-cc4edcf3bddb
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: KeyboardMouse
+      m_Action: CarHandBrake
+      m_Flags: 0
+    - m_Name:
+      m_Id: b2c13dfb-a512-47e3-8b0f-ae47a4c0f2d5
+      m_Path: '<Keyboard>/g'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: CarHorn
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8b958d8a-7e5f-4f6c-9b3e-df558497ef7b
+      m_Path: '<VirtualActions>/Empty'
+      m_Interactions:
+      m_Processors:
+      m_Groups: ;KeyboardMouse
+      m_Action: CarHorn
+      m_Flags: 0
+  m_ControlSchemes:
+  - m_Name: KeyboardMouse
+    m_BindingGroup: KeyboardMouse
+    m_DeviceRequirements:
+    - m_ControlPath: '<Keyboard>'
+      m_Flags: 0
+    - m_ControlPath: '<Mouse>'
+      m_Flags: 0
+  - m_Name: Touch
+    m_BindingGroup: Touch
+    m_DeviceRequirements:
+    - m_ControlPath: '<Touchscreen>'
+      m_Flags: 0
+  - m_Name: EditorTouch
+    m_BindingGroup: EditorTouch
+    m_DeviceRequirements: []
+  m_IsProjectWide: 0

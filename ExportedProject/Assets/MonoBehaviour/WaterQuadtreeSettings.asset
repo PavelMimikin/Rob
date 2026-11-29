@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 658824919, guid: 8a13cf21329f0eaf930d5f1b81e48104, type: 3}
+  m_Name: WaterQuadtreeSettings
+  m_EditorClassIdentifier:
+  SmallestMeshVerticesPerSide: 24
+  SmallestMeshSize: 10
+  QuadTreeDeepness: 9
+  QuadTreeRootNodesPerSideCount: 15
+  QuadTreeDeepnessSimpleQuadsMeshesLast: 4
+  Offset:
+    x: 640
+    y: 640
+  NearShoreDistance: 200
+  FarFromShoreDistance: -3
+  TerrainHeightToHideWater: 1.5

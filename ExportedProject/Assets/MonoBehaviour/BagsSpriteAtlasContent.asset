@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 115598204, guid: ae1c5cf182788b443fb0404682e17e61, type: 3}
+  m_Name: BagsSpriteAtlasContent
+  m_EditorClassIdentifier:
+  _spriteAtlasesByResolution:
+  - SpriteAtlasReference:
+      m_AssetGUID: f529afa676226034a90ad6923de7b0ae
+      m_SubObjectName:
+      m_SubObjectType:
+    ResolutionHeight: 1080
+  - SpriteAtlasReference:
+      m_AssetGUID: fb153bff43142e84cba17ef4f11cc5b9
+      m_SubObjectName:
+      m_SubObjectType:
+    ResolutionHeight: 1440
+  _defaultSpriteAtlas:
+    m_AssetGUID: 3908ed81ad80e4646b3647e69efd0812
+    m_SubObjectName:
+    m_SubObjectType:
+  _spriteAtlasFamily:
+  - BagsSpriteAtlas_4K
+  - BagsSpriteAtlas_HD
+  - BagsSpriteAtlas_QHD

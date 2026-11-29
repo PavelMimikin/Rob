@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1245445789, guid: 0d20b27ab124189f24cef3f53b5b69ca, type: 3}
+  m_Name: Shot_3_R_arm_0_jnt_Rotation
+  m_EditorClassIdentifier:
+  Distance: 2147483647
+  AnimationKeys:
+  - Time: 0
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+  - Time: 0.0553814
+    Rotation: {x: 0.012624512, y: 0, z: 0, w: 0.9999203}
+  - Time: 0.1104035
+    Rotation: {x: 0.0054288344, y: 7.6364435E-05, z: 7.586849E-05, w: 0.9999853}
+  - Time: 0.3876698
+    Rotation: {x: 0.0003744641, y: -0.0077883904, z: -2.9165612E-06, w: 0.9999696}
+  - Time: 0.6645768
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+  - Time: 1
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+  _transformName: R_arm_0_jnt

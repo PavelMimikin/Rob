@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1466279368, guid: 4d68c64cb4f72ba91dec6fce3264fac8, type: 3}
+  m_Name: StandaloneShadowQualityPresetViewDescriptions
+  m_EditorClassIdentifier:
+  <List>k__BackingField:
+  - <Identified>k__BackingField:
+      _id: disabled
+    <Description>k__BackingField:
+      CastShadows: 0
+      ShadowsResolution: 4096
+      ShadowDistance: 200
+      ShadowCascadeCount: 4
+      _shadowCascadeSplit1: 1.25
+      _shadowCascadeSplit2: 5
+      _shadowCascadeSplit3: 20
+      _shadowCascadeLastBorder: 50
+  - <Identified>k__BackingField:
+      _id: low
+    <Description>k__BackingField:
+      CastShadows: 1
+      ShadowsResolution: 4096
+      ShadowDistance: 150
+      ShadowCascadeCount: 4
+      _shadowCascadeSplit1: 1.25
+      _shadowCascadeSplit2: 5
+      _shadowCascadeSplit3: 20
+      _shadowCascadeLastBorder: 30
+  - <Identified>k__BackingField:
+      _id: medium
+    <Description>k__BackingField:
+      CastShadows: 1
+      ShadowsResolution: 4096
+      ShadowDistance: 200
+      ShadowCascadeCount: 4
+      _shadowCascadeSplit1: 1
+      _shadowCascadeSplit2: 5
+      _shadowCascadeSplit3: 20
+      _shadowCascadeLastBorder: 50
+  - <Identified>k__BackingField:
+      _id: high
+    <Description>k__BackingField:
+      CastShadows: 1
+      ShadowsResolution: 8192
+      ShadowDistance: 200
+      ShadowCascadeCount: 4
+      _shadowCascadeSplit1: 1
+      _shadowCascadeSplit2: 5
+      _shadowCascadeSplit3: 20
+      _shadowCascadeLastBorder: 50
+  - <Identified>k__BackingField:
+      _id: maximum
+    <Description>k__BackingField:
+      CastShadows: 1
+      ShadowsResolution: 8192
+      ShadowDistance: 250
+      ShadowCascadeCount: 4
+      _shadowCascadeSplit1: 1
+      _shadowCascadeSplit2: 4
+      _shadowCascadeSplit3: 16
+      _shadowCascadeLastBorder: 40

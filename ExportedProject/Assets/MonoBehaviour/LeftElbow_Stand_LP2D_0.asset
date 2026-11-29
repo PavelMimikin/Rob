@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 836908130, guid: 0d20b27ab124189f24cef3f53b5b69ca, type: 3}
+  m_Name: LeftElbow_Stand_LP2D
+  m_EditorClassIdentifier:
+  <Name>k__BackingField: PhantomElbowLeft
+  <Distance>k__BackingField: 2147483647
+  _poseBones:
+  - {fileID: 11400000, guid: d69ff431b295b2a4686eb72ffa0be8b3, type: 2}
+  - {fileID: 11400000, guid: da44809c7cfa9bd47bb0114a793ecc85, type: 2}
+  - {fileID: 11400000, guid: 581925ca4048b4e4b8ce53fe580cbd42, type: 2}
+  - {fileID: 11400000, guid: 2c8c897a13c63d7478bacf756a15db65, type: 2}
+  - {fileID: 11400000, guid: 10547d1f375faac4cbc0458766d5494a, type: 2}
+  _positions:
+  - {x: 0, y: 1}
+  - {x: 0, y: -1}
+  - {x: -1, y: 0}
+  - {x: 1, y: 0}
+  - {x: 0, y: 0}
+  _arg1: 4
+  _arg2: 8

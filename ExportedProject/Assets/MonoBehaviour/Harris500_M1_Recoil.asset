@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -251386089, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name: Harris500_M1_Recoil
+  m_EditorClassIdentifier:
+  <BoundY>k__BackingField: 0
+  <ThresholdY>k__BackingField: 0
+  <CumulativeRandomScale>k__BackingField: 0
+  <BulletRandomScale>k__BackingField: 0.0004
+  <AttackDuration>k__BackingField: 0.05
+  <DecayStartDelay>k__BackingField: 0.15
+  <DecayEasingSpeed>k__BackingField: 10
+  <Offsets>k__BackingField:
+  - {x: -0.0108, y: -0.0456}
+  - {x: 0.0132, y: -0.0372}
+  - {x: -0.0072, y: -0.0312}
+  - {x: 0.0084, y: -0.0252}
+  - {x: -0.0048, y: -0.0204}
+  - {x: 0.0024, y: -0.0156}

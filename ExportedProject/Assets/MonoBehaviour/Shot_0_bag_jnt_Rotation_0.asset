@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1245445789, guid: 0d20b27ab124189f24cef3f53b5b69ca, type: 3}
+  m_Name: Shot_0_bag_jnt_Rotation
+  m_EditorClassIdentifier:
+  Distance: 2147483647
+  AnimationKeys:
+  - Time: 0
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+  - Time: 0.046263345
+    Rotation: {x: 7.614986E-05, y: 0.008726251, z: 0.008726251, w: 0.9999238}
+  - Time: 0.18884121
+    Rotation: {x: 0.008188281, y: -0.030685332, z: -0.017710062, w: -0.9993386}
+  - Time: 0.5665236
+    Rotation: {x: 0.009028503, y: -0.017296858, z: -0.017296858, w: 0.99966}
+  - Time: 1
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+  _transformName: bag_jnt

@@ -1,0 +1,245 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -179382495, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Localization Settings
+  m_EditorClassIdentifier:
+  m_StartupSelectors:
+  - rid: 1095041224294793257
+  - rid: 1095041224294793258
+  - rid: 1095041224294793259
+  m_AvailableLocales:
+    rid: 1095041224294793260
+  m_AssetDatabase:
+    rid: 1095041224294793261
+  m_StringDatabase:
+    rid: 1095041224294793262
+  m_Metadata:
+    m_Items: []
+  m_ProjectLocaleIdentifier:
+    m_Code: en-US
+  m_PreloadBehavior: 1
+  m_InitializeSynchronously: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class:, ns:, asm:}
+      data: {}
+    - rid: 206798571964989460
+      type: {class: TPSOPluralFormatter, ns: UI.Plural, asm: UI}
+      data:
+        m_Names:
+        - plural
+        - p
+        m_DefaultTwoLetterISOLanguageName: en
+    - rid: 1095041224294793257
+      type: {class: CommandLineLocaleSelector, ns: UnityEngine.Localization.Settings, asm: Unity.Localization}
+      data:
+        m_CommandLineArgument: -language =
+    - rid: 1095041224294793258
+      type: {class: SystemLocaleSelector, ns: UnityEngine.Localization.Settings, asm: Unity.Localization}
+      data: {}
+    - rid: 1095041224294793259
+      type: {class: SpecificLocaleSelector, ns: UnityEngine.Localization.Settings, asm: Unity.Localization}
+      data:
+        m_LocaleId:
+          m_Code: en-US
+    - rid: 1095041224294793260
+      type: {class: LocalesProvider, ns: UnityEngine.Localization.Settings, asm: Unity.Localization}
+      data: {}
+    - rid: 1095041224294793261
+      type: {class: LocalizedAssetDatabase, ns: UnityEngine.Localization.Settings, asm: Unity.Localization}
+      data:
+        m_DefaultTableReference:
+          m_TableCollectionName:
+        m_CustomTableProvider:
+          rid: -2
+        m_CustomTablePostprocessor:
+          rid: -2
+        m_AsynchronousBehaviour: 0
+        m_UseFallback: 0
+    - rid: 1095041224294793262
+      type: {class: LocalizedStringDatabase, ns: UnityEngine.Localization.Settings, asm: Unity.Localization}
+      data:
+        m_DefaultTableReference:
+          m_TableCollectionName:
+        m_CustomTableProvider:
+          rid: -2
+        m_CustomTablePostprocessor:
+          rid: -2
+        m_AsynchronousBehaviour: 0
+        m_UseFallback: 1
+        m_MissingTranslationState: 1
+        m_NoTranslationFoundMessage: No translation found
+        m_SmartFormat:
+          rid: 1095041224294793263
+    - rid: 1095041224294793263
+      type: {class: SmartFormatter, ns: UnityEngine.Localization.SmartFormat, asm: Unity.Localization}
+      data:
+        m_Settings:
+          rid: 1095041224294793264
+        m_Parser:
+          rid: 1095041224294793265
+        m_Sources:
+        - rid: 1095041224294793267
+        - rid: 8496581914428178436
+        m_Formatters:
+        - rid: 5691870603645288450
+        - rid: 1095041224294793266
+        - rid: 206798571964989460
+        - rid: 8496582031610740754
+        - rid: 8496581754805813266
+        - rid: 1095041224294793275
+        - rid: 1095041224294793276
+        - rid: 1095041224294793277
+        - rid: 1095041224294793278
+        - rid: 1095041224294793279
+        - rid: 1095041224294793280
+    - rid: 1095041224294793264
+      type: {class: SmartSettings, ns: UnityEngine.Localization.SmartFormat.Core.Settings, asm: Unity.Localization}
+      data:
+        m_FormatErrorAction: 2
+        m_ParseErrorAction: 2
+        m_CaseSensitivity: 0
+        m_ConvertCharacterStringLiterals: 1
+    - rid: 1095041224294793265
+      type: {class: Parser, ns: UnityEngine.Localization.SmartFormat.Core.Parsing, asm: Unity.Localization}
+      data:
+        m_OpeningBrace: 123
+        m_ClosingBrace: 125
+        m_Settings:
+          rid: 1095041224294793264
+        m_AlphanumericSelectors: 1
+        m_AllowedSelectorChars: _-
+        m_Operators: '[]().,'
+        m_AlternativeEscaping: 0
+        m_AlternativeEscapeChar: 92
+    - rid: 1095041224294793266
+      type: {class: ListFormatter, ns: UnityEngine.Localization.SmartFormat.Extensions, asm: Unity.Localization}
+      data:
+        m_Names:
+        - list
+        - l
+        m_SmartSettings:
+          rid: 1095041224294793264
+    - rid: 1095041224294793267
+      type: {class: PersistentVariablesSource, ns: UnityEngine.Localization.SmartFormat.Extensions, asm: Unity.Localization}
+      data:
+        m_Groups: []
+    - rid: 1095041224294793275
+      type: {class: TimeFormatter, ns: UnityEngine.Localization.SmartFormat.Extensions, asm: Unity.Localization}
+      data:
+        m_Names:
+        - timespan
+        m_DefaultFormatOptions: 4646
+    - rid: 1095041224294793276
+      type: {class: XElementFormatter, ns: UnityEngine.Localization.SmartFormat.Extensions, asm: Unity.Localization}
+      data:
+        m_Names:
+        - xelement
+        - xml
+        - x
+    - rid: 1095041224294793277
+      type: {class: ChooseFormatter, ns: UnityEngine.Localization.SmartFormat.Extensions, asm: Unity.Localization}
+      data:
+        m_Names:
+        - choose
+        - c
+        m_SplitChar: 124
+    - rid: 1095041224294793278
+      type: {class: SubStringFormatter, ns: UnityEngine.Localization.SmartFormat.Extensions, asm: Unity.Localization}
+      data:
+        m_Names:
+        - substr
+        m_ParameterDelimiter: 44
+        m_NullDisplayString: (null)
+        m_OutOfRangeBehavior: 0
+    - rid: 1095041224294793279
+      type: {class: IsMatchFormatter, ns: UnityEngine.Localization.SmartFormat.Extensions, asm: Unity.Localization}
+      data:
+        m_Names:
+        - ismatch
+    - rid: 1095041224294793280
+      type: {class: DefaultFormatter, ns: UnityEngine.Localization.SmartFormat.Extensions, asm: Unity.Localization}
+      data:
+        m_Names:
+        - default
+        - d
+        - 
+    - rid: 5691870603645288450
+      type: {class: PaletteColorLocalizationFormatter, ns:, asm: Kefir.ColorTheme}
+      data:
+        m_Names:
+        - palette_color
+        - palette
+    - rid: 8496581754805813266
+      type: {class: TPSOTimeFormatter, ns: UI, asm: UI}
+      data:
+        m_Names:
+        - time
+        - t
+        _localizedAbbreviations:
+          _days:
+            m_TableReference:
+              m_TableCollectionName: GUID:5b717dcf308f20b46984679ff0610659
+            m_TableEntryReference:
+              m_KeyId: 92523794432
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          _hours:
+            m_TableReference:
+              m_TableCollectionName: GUID:5b717dcf308f20b46984679ff0610659
+            m_TableEntryReference:
+              m_KeyId: 165466935296
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          _minutes:
+            m_TableReference:
+              m_TableCollectionName: GUID:5b717dcf308f20b46984679ff0610659
+            m_TableEntryReference:
+              m_KeyId: 236501667840
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          _extraMinutes:
+            m_TableReference:
+              m_TableCollectionName: GUID:5b717dcf308f20b46984679ff0610659
+            m_TableEntryReference:
+              m_KeyId: 336754502398902272
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+          _seconds:
+            m_TableReference:
+              m_TableCollectionName: GUID:5b717dcf308f20b46984679ff0610659
+            m_TableEntryReference:
+              m_KeyId: 388306112512
+              m_Key:
+            m_FallbackState: 0
+            m_WaitForCompletion: 0
+            m_LocalVariables: []
+    - rid: 8496581914428178436
+      type: {class: IndexSource, ns: UI.Source, asm: UI}
+      data: {}
+    - rid: 8496582031610740754
+      type: {class: TPSOConditionalFormatter, ns: UI.Conditional, asm: UI}
+      data:
+        m_Names:
+        - conditional
+        - cond
+        - 

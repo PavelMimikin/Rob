@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 836908130, guid: 0d20b27ab124189f24cef3f53b5b69ca, type: 3}
+  m_Name: LeftElbow_Aiming_Crouch_LP2D
+  m_EditorClassIdentifier:
+  <Name>k__BackingField: PhantomElbowLeft
+  <Distance>k__BackingField: 2147483647
+  _poseBones:
+  - {fileID: 11400000, guid: 2bed52e8766f8ee42bdbb835dc75a093, type: 2}
+  - {fileID: 11400000, guid: 9689e9ffe7943f744b5c0b47009ada2e, type: 2}
+  - {fileID: 11400000, guid: 328fcda9ab345bc45a079b1cb981822c, type: 2}
+  - {fileID: 11400000, guid: 6d50af39683fbf149966f21abaeb9d0c, type: 2}
+  - {fileID: 11400000, guid: 58e15d94b94efee4cac40d16e32b324b, type: 2}
+  _positions:
+  - {x: 0, y: 1}
+  - {x: 0, y: -1}
+  - {x: -1, y: 0}
+  - {x: 1, y: 0}
+  - {x: 0, y: 0}
+  _arg1: 4
+  _arg2: 8

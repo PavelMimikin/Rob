@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GolfCart_Paint_01
+  m_Shader: {fileID: 4800000, guid: e006c47e59755ed4594136de5d6b4d3f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 1e17f31828c0cc84cb1249b62ee7db58, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 28c045b765922bb4098512e01857e756, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FlakesBumpMap:
+        m_Texture: {fileID: 2800000, guid: cc2aaca270309c34186f79bd091286da, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _InteriorMap:
+        m_Texture: {fileID: 2800000, guid: d3c2624acae248140b9d47486a7839c6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: c983c7cd9cb2e12418fe6fb71d11b18c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _NoisesMap:
+        m_Texture: {fileID: 2800000, guid: a29c5e32aa8f2cf439e054719e551a5b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _PrintMap:
+        m_Texture: {fileID: 2800000, guid: 2fc78d41c6351974186baddb9b4ff32b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AntichromeMetalic: 1
+      _AntichromeSmoothness: 0.866
+      _ApplyPrintOnSubcolor: 0
+      _ApplyPrintWithoutMask: 0
+      _DiskMetalic: 0.94
+      _DiskSmoothness: 1
+      _DustHeight: 0.28
+      _DustSmoothnessReduction: 1.89
+      _FlakesIntensity: 0.05
+      _FlakesTile: 80
+      _FresnelAdd: 1
+      _FresnelMultiply: 0
+      _FresnelPower: 4
+      _FresnelReplace: 0
+      _HullClearCoat: 0.6
+      _HullCoatSmoothness: 0.787
+      _HullMetalic: 0.12
+      _HullSmoothness: 0.92
+      _InteriorMetalic: 0
+      _InteriorMode: 0
+      _InteriorSmoothness: 0.485
+      _InteriorTile: 10
+      _LampIntensity: 0
+      _MoldingsFromHull: 1
+      _ScuffsBlend: 0.413
+      _ScuffsIntensity: -0.21
+      _UseFresnel: 0
+      _UsingPrint: 1
+    m_Colors:
+      _AntichromeColor: {r: 0.76470596, g: 0.76470596, b: 0.76470596, a: 1}
+      _DiskColor: {r: 0.6320754, g: 0.6320754, b: 0.6320754, a: 0}
+      _DustColor: {r: 0.8784314, g: 0.79607844, b: 0.69803923, a: 0}
+      _DustTilingOffset: {r: 3, g: 3, b: 0, a: 0}
+      _FresnelColor: {r: 0.745, g: 0, b: 0.35032746, a: 1}
+      _InteriorColor: {r: 0.348, g: 0.32097086, b: 0.31759223, a: 0}
+      _LampIntensity: {r: 2, g: 0, b: 0, a: 0}
+      _MainColor: {r: 0.5660378, g: 0.11356217, b: 0.104129605, a: 1}
+      _PrintOffset: {r: 0, g: 0, b: 1, a: 1}
+      _ScuffsTilingOffset: {r: 4, g: 4, b: 0, a: 0}
+      _SubColor: {r: 0.5647059, g: 0.1137255, b: 0.10588236, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

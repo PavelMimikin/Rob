@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FukurouTensa_01_Paint_01
+  m_Shader: {fileID: 4800000, guid: 643d26a76a3b7044cb1dcb0fdb0f4283, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 4f5cdd8a602eca248a2dbbb8efdd6888, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 68dc1034e15c37e4a99ae583a26e1bb6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Emission_Map:
+        m_Texture: {fileID: 2800000, guid: ea735266fade2014bb03da11d7bd0187, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FlakesBumpMap:
+        m_Texture: {fileID: 2800000, guid: cc2aaca270309c34186f79bd091286da, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Interior_Map:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: ac25118c765f8fb4389d26b14f496b87, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _NoisesMap:
+        m_Texture: {fileID: 2800000, guid: a29c5e32aa8f2cf439e054719e551a5b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _PrintMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WetMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AlphaClipAccuracyError: 1E-05
+      _AntichromeMetalic: 1
+      _AntichromeSmoothness: 0.7
+      _ApplyPrintOnSubcolor: 0
+      _ApplyPrintWithoutMask: 0
+      _DiskMetalic: 0.8
+      _DiskSmoothness: 0.8
+      _DustAlpha: 1
+      _DustGradientMax: 0.754
+      _DustGradientMin: 0.166
+      _DustHeight: 0
+      _DustPassiveFactor: 0.2
+      _DustSmoothnessReduction: 1.65
+      _DustStart: 0
+      _DustingSpeed: 1
+      _FlakesIntencity: 0.028
+      _FlakesTile: 100
+      _FresnelAdd: 0
+      _FresnelMultiply: 0
+      _FresnelPower: 1
+      _FresnelReplace: 1
+      _HullClearCoat: 1
+      _HullCoatSmoothness: 1
+      _HullMetalic: 0
+      _HullSmoothness: 1
+      _InteriorMetalic: 1
+      _InteriorMode: 0
+      _InteriorSmoothness: 1
+      _InteriorTile: 1
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightsTint: 1
+      _MoldingsFromHull: 1
+      _NoiseSharpness: 25
+      _PanelLights: 15
+      _ScuffValueMax: 1
+      _ScuffValueMin: 0
+      _ScuffsBesidesHull: 0
+      _ScuffsBlend: 0.2
+      _ScuffsIntensity: 0
+      _UseFresnel: 1
+      _UsingPrint: 0
+      _WaterMapTiling: 1
+      _WaterPower: 0.579
+      _WetSharpness: 0.5
+    m_Colors:
+      _AntichromeColor: {r: 1, g: 1, b: 1, a: 1}
+      _DiskColor: {r: 0.73045814, g: 0.73045814, b: 0.73045814, a: 0}
+      _DustColor: {r: 0.764151, g: 0.69276005, b: 0.61636704, a: 0}
+      _DustTilingOffset: {r: 5, g: 5, b: 0, a: 0}
+      _FresnelColor: {r: 0.34117648, g: 0, b: 0.24480493, a: 0}
+      _FrontLightColor: {r: 0.9960785, g: 0.96470594, b: 0.8941177, a: 0}
+      _GroupBoundsCenterOS: {r: 0, g: 0, b: 0, a: 0}
+      _GroupBoundsSize: {r: 0, g: 0, b: 0, a: 0}
+      _InteriorColor: {r: 0.39215687, g: 0.39215687, b: 0.39215687, a: 0}
+      _LampIntencity: {r: 16, g: 0, b: 0, a: 15}
+      _MainColor: {r: 0.6745098, g: 0, b: 0.019607844, a: 1}
+      _PrintOffset: {r: 0, g: 0, b: 1, a: 1}
+      _ScuffsTilingOffset: {r: 10, g: 10, b: 0, a: 0}
+      _ScurffColor: {r: 0, g: 0, b: 0, a: 0}
+      _SubColor: {r: 0.7137255, g: 0.015686275, b: 0.043137256, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

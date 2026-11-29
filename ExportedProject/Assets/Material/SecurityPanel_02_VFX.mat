@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SecurityPanel_02_VFX
+  m_Shader: {fileID: 4800000, guid: 89949502292c95649b3a03cc943a72f1, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: f466a348a978a0f4bb423c68dc245604, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _ButtonMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 4.99, y: 2}
+        m_Offset: {x: -1.34, y: -1.01}
+      _ButtonMap2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AllowTints: 0
+      _AlphaClip: 0
+      _BaseMapGlitchPower: 0
+      _BaseMapSwitchLock: 0
+      _BaseMapSwitchUnlock: 0
+      _BaseTints: 1
+      _BlendNoiseScale: 1
+      _BlendNoiseSmoothEdge1: 1
+      _BlendNoiseSmoothEdge2: 1
+      _BlendPower: 0.135
+      _ButtonMap2State: 0
+      _Cutoff: 0.5
+      _GrungeSmoothness: 0.5
+      _Layer1Metallic: 0
+      _Layer1Normal: 1
+      _Layer1Smoothness: 0.866
+      _Layer1Tints: 1
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LinesPower: 0.1
+      _LinesScale: 50
+      _Metallic: 0
+      _Mode: 0
+      _OverrideReflectionProbeEnabled: 0
+      _ReflectionProbeBakingEmissionMultiplier: 0
+      _Smoothness: 0.5
+      _SupportEmission: 1
+      _SupportGrunge: 0
+      _SupportVertexAColoring: 0
+      _VertexAAO: 0
+      _VertexAMetallic: 0
+      _VertexASmoothness: 0
+      _VertexPaintBlendMode: 0
+      _WorldAOTwoSidesBlendEnabled: 0
+      _WorldAOTwoSidesIntensity: 1
+    m_Colors:
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _BaseColorSecondary: {r: 1, g: 1, b: 1, a: 1}
+      _BaseMapScalePos: {r: 1.2, g: 1.2, b: 0, a: -0}
+      _Circle1: {r: 0.06, g: 1, b: 0.08, a: 0.7}
+      _Circle1Offset: {r: 0, g: 0, b: 0, a: 0}
+      _Color1: {r: 0.2264151, g: 0, b: 0, a: 1}
+      _Color2: {r: 1, g: 0, b: 0, a: 1}
+      _ColorBaseMap: {r: 1, g: 0, b: 0.01960802, a: 1}
+      _ColorLock: {r: 1, g: 1, b: 1, a: 1}
+      _ColorsPos: {r: 0.3, g: 1, b: 5, a: 0}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _FxScreen: {r: 1.1, g: 0.86, b: 0, a: 0}
+      _GrungeColor: {r: 1, g: 1, b: 1, a: 1}
+      _Layer1BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _Layer1BaseColorSecondary: {r: 1, g: 0.87058824, b: 0.34509805, a: 1}
+      _MapsMult: {r: 0.57, g: 1, b: 1, a: 1}
+      _OverrideReflectionProbeBoxMax: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeBoxMin: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbePositionWS: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeRotation: {r: 0, g: 0, b: 0, a: 1}
+      _PanelScreen: {r: 1, g: 1, b: 0, a: 0}
+      _PatterntBreaced: {r: 10, g: 10, b: 8, a: 8}
+      _PatterntBreacedOffset: {r: -1.17, g: 0.29, b: 0.12, a: 0.27}
+      _PatterntCircle1: {r: 10, g: 2, b: 5, a: 2.5}
+      _PatterntCircle2: {r: 10, g: 2, b: 8, a: 6.94}
+      _PatterntCircle2detail: {r: 10, g: 2, b: 1.81, a: 2.5}
+      _PolarOffset: {r: 0, g: 0, b: 0, a: 0}
+      _ScreenBorder: {r: 1, g: 1.06, b: 1, a: 0.81}
+      _ScreenBorderColor: {r: 0.05660379, g: 0.05660379, b: 0.05660379, a: 1}
+      _ScreenInnerBorder: {r: 1, g: 10.6, b: 1, a: 0.81}
+      _ScreenInnerColor: {r: 0, g: 0.15633416, b: 0.2735849, a: 1}
+      _VertexAColor: {r: 0, g: 0, b: 0, a: 0}
+      _VertexPaintTintColor: {r: 1, g: 1, b: 1, a: 1}
+      _WorldAOTwoSidesPlaneNormal: {r: 0, g: 0, b: 0, a: 0}
+      _WorldAOTwoSidesPlanePosition: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

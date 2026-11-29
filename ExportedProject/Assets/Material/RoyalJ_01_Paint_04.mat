@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RoyalJ_01_Paint_04
+  m_Shader: {fileID: 4800000, guid: 643d26a76a3b7044cb1dcb0fdb0f4283, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 6833bfb5dc4638740bea4cf83dd76588, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: ce31d1d764cac8441a8158a8ee5e1295, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Emission_Map:
+        m_Texture: {fileID: 2800000, guid: 084817e4d751b074cae1c7e8e5eba568, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FlakesBumpMap:
+        m_Texture: {fileID: 2800000, guid: cc2aaca270309c34186f79bd091286da, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Interior_Map:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: a620a5396a8f62645833db9a619d9c10, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _NoisesMap:
+        m_Texture: {fileID: 2800000, guid: a29c5e32aa8f2cf439e054719e551a5b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _PrintMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WetMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AlphaClipAccuracyError: 1E-05
+      _AntichromeMetalic: 0
+      _AntichromeSmoothness: 0.579
+      _ApplyPrintOnSubcolor: 0
+      _ApplyPrintWithoutMask: 0
+      _DiskMetalic: 0
+      _DiskSmoothness: 1
+      _DustAlpha: 1
+      _DustGradientMax: 0.9
+      _DustGradientMin: 0.3
+      _DustHeight: 0
+      _DustPassiveFactor: 0.2
+      _DustSmoothnessReduction: 1.65
+      _DustStart: 0
+      _DustingSpeed: 1
+      _FlakesIntencity: 0.01
+      _FlakesTile: 100
+      _FresnelAdd: 0
+      _FresnelMultiply: 0
+      _FresnelPower: 0.5
+      _FresnelReplace: 1
+      _HullClearCoat: 1
+      _HullCoatSmoothness: 1
+      _HullMetalic: 0
+      _HullSmoothness: 0.691
+      _InteriorMetalic: 1
+      _InteriorMode: 0
+      _InteriorSmoothness: 0.095
+      _InteriorTile: 1
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightsTint: 1
+      _MoldingsFromHull: 0
+      _NoiseSharpness: 25
+      _PanelLights: 5
+      _ScuffValueMax: 1
+      _ScuffValueMin: 0
+      _ScuffsBesidesHull: 0
+      _ScuffsBlend: 0
+      _ScuffsIntensity: 0
+      _UseFresnel: 1
+      _UsingPrint: 0
+      _WaterMapTiling: 1
+      _WaterPower: 0.579
+      _WetSharpness: 0.5
+    m_Colors:
+      _AntichromeColor: {r: 0.13207549, g: 0.13207549, b: 0.13207549, a: 1}
+      _DiskColor: {r: 0.13207549, g: 0.13207549, b: 0.13207549, a: 0}
+      _DustColor: {r: 0.764151, g: 0.69276005, b: 0.61636704, a: 0}
+      _DustTilingOffset: {r: 5, g: 5, b: 0, a: 0}
+      _FresnelColor: {r: 0.2784314, g: 0.2784314, b: 0.2784314, a: 0}
+      _FrontLightColor: {r: 0.98823535, g: 0.92549026, b: 0.79215693, a: 0}
+      _GroupBoundsCenterOS: {r: 0, g: 0, b: 0, a: 0}
+      _GroupBoundsSize: {r: 0, g: 0, b: 0, a: 0}
+      _InteriorColor: {r: 0.98742133, g: 0.7047314, b: 0.48750043, a: 0}
+      _LampIntencity: {r: 5, g: 0, b: 0, a: 5}
+      _MainColor: {r: 0.0044736774, g: 0.6173685, b: 0.85, a: 1}
+      _PrintOffset: {r: 0, g: 0, b: 1, a: 1}
+      _ScuffsTilingOffset: {r: 10, g: 10, b: 0, a: 0}
+      _ScurffColor: {r: 0, g: 0, b: 0, a: 0}
+      _SubColor: {r: 0.09411766, g: 0.09411766, b: 0.09411766, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

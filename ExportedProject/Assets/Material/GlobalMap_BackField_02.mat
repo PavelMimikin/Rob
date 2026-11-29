@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GlobalMap_BackField_02
+  m_Shader: {fileID: 4800000, guid: 695a1fb298dd10b42b9164b2eeaea5b1, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ENVIRONMENTREFLECTIONS_OFF
+  - _RECEIVE_SHADOWS_OFF
+  - _SPECULARHIGHLIGHTS_OFF
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 41805893819839143b62d7ec1d2e72b9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BaseMapCity:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SkyMap:
+        m_Texture: {fileID: 8900000, guid: f341ad80214081d47a7c525f4b6e2051, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WaterBumpMap:
+        m_Texture: {fileID: 2800000, guid: 97449cdbf5c76e141afe071ed4812e54, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _CloudsMapSize: 112
+      _CloudsShadowIntensity: 2
+      _CloudsShadowPower: 1
+      _FogHorizontalIntensity: 0.5
+      _FogHorizontalMaxHeight: 8956
+      _FogHorizontalMinHeight: 4849
+      _FogHorizontalPower: 2.59
+      _FogVerticalIntensity: 0
+      _FogVerticalMaxHeight: 0.2
+      _FogVerticalMinHeight: 9.92
+      _FogVerticalPower: 7.15
+      _Metallic: 0
+      _SkyMapIntensity: 0.62
+      _SkyMapRotation: 0
+      _WaterBumpMapStrength: 0.222
+      _WaterFarRipplesStrength: 0.221
+      _WaterFarSmoothness: 0.815
+      _WaterFresnelPower: 7
+      _WaterMaskMultiplier: 1
+      _WaterRipplesFadeEnd: 32
+      _WaterRipplesFadeStart: 96
+      _WaterShadowEnlighting: 0.75
+      _WaterSmoothness: 0.9
+      _WaterSpecularStrength: 0.2
+    m_Colors:
+      _CloudsShadowColor: {r: 0.64705884, g: 0.8039216, b: 1, a: 0}
+      _FogColor: {r: 0.38039216, g: 0.5764706, b: 0.67058825, a: 1}
+      _SampleBumpMapParameters01: {r: 20, g: 0.0432, b: 1, a: 1}
+      _SampleBumpMapParameters02: {r: 30, g: 0.0864, b: 0.5, a: -0.5}
+      _SampleBumpMapParameters03: {r: 60, g: 0.0432, b: -1, a: 1}
+      _TintColor: {r: 1, g: 1, b: 1, a: 1}
+      _WaterFresnelColor: {r: 0.7176471, g: 0.7647059, b: 0.77254903, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

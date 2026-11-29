@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LonghornWildDecor_08_Paint01
+  m_Shader: {fileID: 4800000, guid: e006c47e59755ed4594136de5d6b4d3f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: b026855d5d1a2864c8a9cf8a573c3cd1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: cb3c4267b6dbdb44ebce1e878c64562c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FlakesBumpMap:
+        m_Texture: {fileID: 2800000, guid: cc2aaca270309c34186f79bd091286da, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _InteriorMap:
+        m_Texture: {fileID: 2800000, guid: a958706ceb700a14daa3a47ff4097b28, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: a3c8fcabece096445b6c7bca7c62799c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _NoisesMap:
+        m_Texture: {fileID: 2800000, guid: a29c5e32aa8f2cf439e054719e551a5b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _PrintMap:
+        m_Texture: {fileID: 2800000, guid: e594117f5b310fc4eaa9c1ced20d6261, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AntichromeMetalic: 1
+      _AntichromeSmoothness: 0.678
+      _ApplyPrintOnSubcolor: 0
+      _ApplyPrintWithoutMask: 0
+      _DiskMetalic: 0.9
+      _DiskSmoothness: 0.6
+      _DustHeight: 0
+      _DustSmoothnessReduction: 1.65
+      _FlakesIntensity: 0.01
+      _FlakesTile: 100
+      _FresnelAdd: 0
+      _FresnelMultiply: 1
+      _FresnelPower: 4
+      _FresnelReplace: 0
+      _HullClearCoat: 1
+      _HullCoatSmoothness: 1
+      _HullMetalic: 0
+      _HullSmoothness: 1
+      _InteriorMetalic: 0
+      _InteriorMode: 1
+      _InteriorSmoothness: 0.38
+      _InteriorTile: 1
+      _LampIntensity: 0
+      _MoldingsFromHull: 0
+      _ScuffsBlend: 0.14
+      _ScuffsIntensity: 0.131
+      _UseFresnel: 1
+      _UsingPrint: 1
+    m_Colors:
+      _AntichromeColor: {r: 0.3692721, g: 0.3692721, b: 0.3692721, a: 1}
+      _DiskColor: {r: 0.78431374, g: 0.8, b: 0.81960785, a: 0}
+      _DustColor: {r: 0.7647059, g: 0.69411767, b: 0.6156863, a: 0}
+      _DustTilingOffset: {r: 4, g: 4, b: 0, a: 0}
+      _FresnelColor: {r: 0.8392157, g: 0.8392157, b: 0.8392157, a: 1}
+      _InteriorColor: {r: 0.6549864, g: 0.21803445, b: 0.21803445, a: 0}
+      _MainColor: {r: 0.4878705, g: 0.109803654, b: 0.13005733, a: 1}
+      _PrintOffset: {r: 0, g: 0, b: 1, a: 1}
+      _ScuffsTilingOffset: {r: 8, g: 8, b: 0, a: 0}
+      _SubColor: {r: 0.10512123, g: 0.10512123, b: 0.10512123, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

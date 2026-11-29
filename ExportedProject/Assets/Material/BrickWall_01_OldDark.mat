@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: BrickWall_01_OldDark
+  m_Shader: {fileID: 4800000, guid: b8b72315bdcb6e847ac70a883fabe023, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _MODE_LAYERSBLEND
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 1801
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: b38f17d79468e2248beed0884dba5f6a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BlendNoise:
+        m_Texture: {fileID: 2800000, guid: e25d39710cdc87b4787733c98759a225, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 643413fa05873ad47b067f3563e5722b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _GrungeMap:
+        m_Texture: {fileID: 2800000, guid: b4320e314b584374b97c93452c4e7d71, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1BaseMap:
+        m_Texture: {fileID: 2800000, guid: 956af2700982cf641a8298ba5681b7a8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1BumpMap:
+        m_Texture: {fileID: 2800000, guid: 05ba358353936014e9c50c191351e55b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1MaskMap:
+        m_Texture: {fileID: 2800000, guid: 5552dd12cd80a264eb25c69804891909, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: ada5e46975000e34faef64de7861b09c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _OverrideReflectionProbe:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AllowTints: 0
+      _AlphaClip: 0
+      _BaseTints: 1
+      _BlendNoiseScale: 2.24
+      _BlendNoiseSmoothEdge1: 0.136
+      _BlendNoiseSmoothEdge2: 0.767
+      _BlendPower: 1
+      _Cutoff: 0.5
+      _GrungeSmoothness: 0
+      _Layer1Metallic: 1
+      _Layer1Normal: 1
+      _Layer1Smoothness: 1
+      _Layer1Tints: 1
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightProbesTwoSidedEnabled: 0
+      _Metallic: 1
+      _Mode: 1
+      _OverrideReflectionProbeEnabled: 0
+      _ReflectionProbeBakingEmissionMultiplier: 1
+      _Smoothness: 1
+      _StencilEnable: 0
+      _SupportEmission: 0
+      _SupportGrunge: 1
+      _SupportVertexAColoring: 1
+      _VertexAAO: 0
+      _VertexAMetallic: 0
+      _VertexASmoothness: 0
+      _VertexPaintBlendMode: 0
+      _WorldAOTwoSidesBlendEnabled: 0
+      _WorldAOTwoSidesIntensity: 1
+    m_Colors:
+      _BaseColor: {r: 1, g: 0.9645086, b: 0.8632076, a: 1}
+      _BaseColorSecondary: {r: 0.8160377, g: 1, b: 0.9189308, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _GrungeColor: {r: 0.3962264, g: 0.36226416, b: 0.2971698, a: 1}
+      _Layer1BaseColor: {r: 1, g: 0.9556533, b: 0.8726415, a: 1}
+      _Layer1BaseColorSecondary: {r: 0.7885814, g: 0.91457814, b: 0.9339623, a: 1}
+      _LightProbesTwoSidedParams0: {r: 0, g: 0, b: 0, a: 0}
+      _LightProbesTwoSidedParams1: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeBoxMax: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeBoxMin: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbePositionWS: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeRotation: {r: 0, g: 0, b: 0, a: 1}
+      _VertexAColor: {r: 0, g: 0, b: 0, a: 0}
+      _VertexPaintTintColor: {r: 1, g: 1, b: 1, a: 1}
+      _WorldAOTwoSidesPlaneNormal: {r: 0, g: 0, b: 0, a: 0}
+      _WorldAOTwoSidesPlanePosition: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: m_beard_english_mustache_Transparent
+  m_Shader: {fileID: 4800000, guid: 0232e69dd94d8834cb7d9834ad85bb12, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: 2999
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 0c81dd735dcfc8b4bac94d973d0fb18e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 455bb59b5ea67b34ea9311b167b1d1cc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FlowMap:
+        m_Texture: {fileID: 2800000, guid: e7504dce4452e7647962bca62b176c95, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: e10fd9164717a354a8a4370271e86583, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SpecularShiftMap:
+        m_Texture: {fileID: 2800000, guid: 1aecd5f96ca605643961733b34b36cfe, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AdditionalLightSpecularBoost: 1
+      _AlphatestOn: 1
+      _AnisotropicBrightness: 1.12
+      _AnisotropicPrimaryBrightnessMultiplier: 0.98
+      _AnisotropicPrimaryShift: 0.08
+      _AnisotropicPrimarySmoothnessMultiply: 1
+      _AnisotropicPrimarySmoothnessOffset: 0.252
+      _AnisotropicRotation: 0.25
+      _AnisotropicSecondaryBrightnessMultiplier: 0.81
+      _AnisotropicSecondaryShift: 0.16
+      _AnisotropicSecondarySmoothnessMultiply: 0.45
+      _AnisotropicSecondarySmoothnessOffset: 0.857
+      _AnisotropicSmoothnessMultiplier: 0.5
+      _BaldDebugView: 0
+      _BaldViewFactor: 1
+      _BaldViewMax: 0.25
+      _BaldViewMin: -0.2
+      _BaseMapAsSecondMask: 1
+      _Cutoff: 0.762
+      _CutoffShadow: 0.5
+      _DirectLightPowerInShadows: 0.1
+      _DitherAlpha: 1
+      _EdgeFresnelIntensity: 0.4
+      _EdgeFresnelPower: 2
+      _FinalColorMultiplier: 1
+      _HairAlbedoMinBrightness: 0.01176
+      _HairAlpha: 1
+      _HairPaintOption: 1
+      _HeightLimitEvaluate: 0
+      _IgnoreVertexColorBSmoothness: 0
+      _IsCharacterDithering: 0
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightWrap: 0.5
+      _MatCapMapPower: 2
+      _MatCapMapStrength: 3.02
+      _MelaninAddsToAlpha: 1
+      _MelaninGradientByUV: 1
+      _MelaninLoss: 1
+      _MelaninProgressByStep: 0
+      _MelaninStep: 0
+      _ReflectionProbeFresnel: 1
+      _ReflectionProbeIntensity: 0.5
+      _RimLightIntensity: 1
+      _RimLightPower: 11
+      _RimLightScale: 5
+      _SSSFactor: 0.5
+      _SSSPower: 1.17
+      _ShadowmapIntensity: 1
+      _SpecularShiftFactor: 0.129
+      _SpecularShiftMapTile: 1
+      _UseEdgeFresnel: 0
+      _UseFlowMap: 1
+      _UseZInFlowMap: 1
+    m_Colors:
+      _HairColorA: {r: 0.260118, g: 0.26256, b: 0.265, a: 1}
+      _HairColorB: {r: 0.260118, g: 0.26256, b: 0.265, a: 1}
+      _HairColorG: {r: 0.141176, g: 0.145098, b: 0.14902, a: 1}
+      _HairColorR: {r: 0.141176, g: 0.145098, b: 0.14902, a: 1}
+      _HairSecondColorA: {r: 0.170527, g: 0.175264, b: 0.18, a: 1}
+      _HairSecondColorB: {r: 0.170527, g: 0.175264, b: 0.18, a: 1}
+      _HairSecondColorG: {r: 0.066901, g: 0.073676, b: 0.083839, a: 1}
+      _HairSecondColorR: {r: 0.066901, g: 0.073676, b: 0.083839, a: 1}
+      _HeightLimitNormalWS: {r: 0, g: 0, b: 0, a: 0}
+      _HeightLimitPositionWS: {r: 0, g: 0, b: 0, a: 0}
+      _ScatterColor: {r: 0.9919999, g: 0.808, b: 0.518, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

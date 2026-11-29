@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LonghornVan_01_Glass_Underwater_Paint01
+  m_Shader: {fileID: 4800000, guid: cf0ac341e12af614aa60f3e43c81fd67, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2010
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 58bbaedb5c7d8c24ea21f02ede901ac6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DustNormal:
+        m_Texture: {fileID: 2800000, guid: f1cf696fd48148047a600fbb4d8651d6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _NoisesMap:
+        m_Texture: {fileID: 2800000, guid: a29c5e32aa8f2cf439e054719e551a5b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WetMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _DustGradientMax: 1
+      _DustGradientMin: 0
+      _DustHeight: 0
+      _DustHeightOffset: 0
+      _DustingSpeed: 1
+      _FramesUsingCustomColor: 1
+      _GlassMetalic: 0.615
+      _GlassSmoothness: 0.95
+      _IsUnderwater: 1
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _NoiseSharpness: 25
+      _ScuffsBlend: 0.231
+      _ScuffsIntensity: 0.639
+      _WaterMapTiling: 1
+      _WaterPower: 0.522
+      _WetSharpness: 0.5
+    m_Colors:
+      _BackGlassColor: {r: 0.14899984, g: 0.14899984, b: 0.14899984, a: 0.9019608}
+      _BackLightsGlassColor: {r: 0, g: 0, b: 0, a: 0.5019608}
+      _DustColor: {r: 0.36900002, g: 0.3413693, b: 0.31143603, a: 1}
+      _DustTilingOffset: {r: 5, g: 5, b: 0, a: 0}
+      _FramesColor: {r: 0.098039225, g: 0.09019608, b: 0.09019608, a: 0}
+      _FrontGlassColor: {r: 0.16981122, g: 0.16981122, b: 0.16981122, a: 0.6392157}
+      _FrontLightsGlassColor: {r: 0.14325899, g: 0.15675128, b: 0.159, a: 0.09803922}
+      _GroupBoundsCenterOS: {r: 0, g: 0, b: 0, a: 0}
+      _GroupBoundsSize: {r: 0, g: 0, b: 0, a: 0}
+      _ScuffsTilingOffset: {r: 8, g: 8, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

@@ -1,0 +1,1958 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: DefaultSurfaceTypeViewDescriptions
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1563174712, guid: f9997d74e92e80c0ba26108ac5d26488, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _descriptions:
+  - _id: Default
+    <SurfaceType>k__BackingField:
+      Value: 0
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 591a468b793c87d479a66833fb372037, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 867aab48b3963a647b8db32e018e6260, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 600bb93619b90924b8d83230574ad680, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4b4388daa2cbdb14f9f0dd1db56f124a, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: dc27a753a6863e948af2430f44bd20a7, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3
+        value: 0
+        inSlope: 1.3756453E-07
+        outSlope: 1.3756453E-07
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 1
+      - serializedVersion: 3
+        time: 10.796783
+        value: 0.012
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.73949295
+      - serializedVersion: 3
+        time: 20.218689
+        value: 0.0105334325
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.6330427
+        outWeight: 1
+      - serializedVersion: 3
+        time: 80.01843
+        value: 0.010164093
+        inSlope: -6.176268E-06
+        outSlope: -6.176268E-06
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 11eea4a4c1b2ddf4aa93b595dc6aa699
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 6a0c24d2fb7eb5e4c9f3b3d07be574a1
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Grass
+    <SurfaceType>k__BackingField:
+      Value: 1
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: a308b6c6f56a3ff48b238b439517a1e4, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: dfc930b6e08476b43965f20d3e7b9190, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 85f033f0fdcefff4989327727bffa15f, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7a5962ecb7e63ef4cad5303222cd637b, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 99ccdced2e4da654b886f50b87b75764, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 678431d692c0e484485c0fbe42d4438b, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 1
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.20041685
+      - serializedVersion: 3
+        time: 20
+        value: 0.07
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.6330427
+        outWeight: 1
+      - serializedVersion: 3
+        time: 30.244604
+        value: 0.06889038
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.5081143
+      - serializedVersion: 3
+        time: 80.23712
+        value: 0.06889038
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: b761d0497b9fc6d4f925b7130111f905
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 2ac20c0e11f5dea4e8726e7068d9c3bb
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: b67bbc7fe1c6c0647abf037e48377e07
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: ec6f208ed7e2bb3439ff4b1fdb91d992
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: 5cf9643aa8dbe714d89d6a8135f9bc18
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: e290264ac58e4a94ca01844a39cbc583
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: bf7b1ab9dc0875c4299ff3a129b78d5a
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: b781e58b7059c094c94730d1336e5fd2
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: a58906d7be99d7844b20670c63173283
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Sand
+    <SurfaceType>k__BackingField:
+      Value: 2
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: f8fc11cbc1976a84ab1632579334fc09, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 42de8d152672fee4e805cb7b07b3a0f6, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 5816a3c356fb94545a19e20db9172528, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 823d5f188ad8e3547b9b00bfc51f7887, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 6d5ee52d634cd3c40a9895716af95274, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 91e416e313b55fe408c59c318bb0aa65, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 1
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3
+        value: 0
+        inSlope: -2.5368495E-06
+        outSlope: -2.5368495E-06
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.77950126
+      - serializedVersion: 3
+        time: 15
+        value: 0.02
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.6330427
+        outWeight: 1
+      - serializedVersion: 3
+        time: 29.671354
+        value: 0.01734377
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.5081143
+      - serializedVersion: 3
+        time: 80
+        value: 0.01734377
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: d296793299236e84e8b0a472f96d2dc3
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 75de8910ae3208646aedbe7a4294d1c9
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: f49db970cd00ff6428bd447113a33d0f
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: a4b29c0ecfc9360449929d588561d9fb
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: 5cf9643aa8dbe714d89d6a8135f9bc18
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: badc1b0bc8ec31c47b5918534ca082b1
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: SolidSand
+    <SurfaceType>k__BackingField:
+      Value: 11
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: f8fc11cbc1976a84ab1632579334fc09, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 42de8d152672fee4e805cb7b07b3a0f6, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 5816a3c356fb94545a19e20db9172528, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 823d5f188ad8e3547b9b00bfc51f7887, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 6d5ee52d634cd3c40a9895716af95274, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 91e416e313b55fe408c59c318bb0aa65, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 1
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.97609353
+      - serializedVersion: 3
+        time: 20
+        value: 0.052
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.6330427
+        outWeight: 1
+      - serializedVersion: 3
+        time: 30.244604
+        value: 0.05
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.5081143
+      - serializedVersion: 3
+        time: 80.23712
+        value: 0.05
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 911556d2a04849f49a0b77ad457a8b13
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: a0c1b6abaa61db0479af9e688ddb5657
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: c74303d3b085dff4c9f03ae20342c852
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 313313f0ff0e1ec4ca904d2d77ddc9f8
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: 5cf9643aa8dbe714d89d6a8135f9bc18
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: badc1b0bc8ec31c47b5918534ca082b1
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Concrete
+    <SurfaceType>k__BackingField:
+      Value: 3
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: ac9196d8a2b426d498f14495e91f4188, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 867aab48b3963a647b8db32e018e6260, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7985468ea19a54046b0aa94791b8932c, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3d17498a10c482a4bb3f84ea1f99ccc0, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4e20a63961448c6408663ebdd05f498f, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 2aeeff0a696d7d74fa456f362c67ec8f, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 6.3763185
+        value: 0
+        inSlope: 4.463867E-05
+        outSlope: 4.463867E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 1
+      - serializedVersion: 3
+        time: 14.776573
+        value: 0
+        inSlope: 6.6023946E-05
+        outSlope: 6.6023946E-05
+        weightedMode: 0
+        inWeight: 0.97511196
+        outWeight: 1
+      - serializedVersion: 3
+        time: 22.897392
+        value: 0.002750903
+        inSlope: 0.00018458987
+        outSlope: 0.00018458987
+        weightedMode: 0
+        inWeight: 0.6330427
+        outWeight: 1
+      - serializedVersion: 3
+        time: 34.011246
+        value: 0.0054512266
+        inSlope: 0.00023534923
+        outSlope: 0.00023534923
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 1
+      - serializedVersion: 3
+        time: 43.21856
+        value: 0.0068805437
+        inSlope: 0.00014422162
+        outSlope: 0.00014422162
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 51.23708
+        value: 0.007948659
+        inSlope: 8.5112195E-05
+        outSlope: 8.5112195E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 60.305386
+        value: 0.008284353
+        inSlope: 4.2867185E-05
+        outSlope: 4.2867185E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 67.82264
+        value: 0.008650564
+        inSlope: 5.262762E-05
+        outSlope: 5.262762E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 80.237114
+        value: 0.009352468
+        inSlope: 7.34298E-05
+        outSlope: 7.34298E-05
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 0efaaafd2c5d05143a1fbdc893ecb28d
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 806755aa534edbb4584ce4aa29956637
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 4f4155480bbecf84ea5bc77f95b7fdc0
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: 360695153e3d1b94ebc939b6bfe62a4b
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 199c38887d9e58846941536826fcdf44
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Water
+    <SurfaceType>k__BackingField:
+      Value: 4
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 5371c291c07a875429c5551ecced59ac, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: eba6b58ba1241af44950d48c18d7dc05, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: d3fa2132c81ac264fb411904fba6901c, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4b4388daa2cbdb14f9f0dd1db56f124a, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: dc27a753a6863e948af2430f44bd20a7, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 0
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 252d6035a0bc78f44846754fd266c6ea
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 04a695eec807aaa4da86b44eee394045
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Wood
+    <SurfaceType>k__BackingField:
+      Value: 5
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: acfa772962777954d83cf208926010d9, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1ec23106ce142a949932b2fb3cb562ab, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 8daf2ee1c57ad30439fdd6f857e921e6, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: d968d725dc0afac4f845cc373111286a, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3db7b94bb3a39aa47aa1ba22bda0239a, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 678431d692c0e484485c0fbe42d4438b, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3
+        value: 0
+        inSlope: 0.0001256823
+        outSlope: 0.0001256823
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 21.693758
+        value: 0.02479992
+        inSlope: 0.00024797366
+        outSlope: 0.00024797366
+        weightedMode: 0
+        inWeight: 0.743061
+        outWeight: 0.07936396
+      - serializedVersion: 3
+        time: 49.845913
+        value: 0.027961727
+        inSlope: 5.6155677E-05
+        outSlope: 5.6155677E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 60.073185
+        value: 0.027961727
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 69.90837
+        value: 0.027961727
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 80.00491
+        value: 0.027961727
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: d1e0384f260c05e43a06054bc8e3218e
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 951a3a7974958b641a9de254e7317f2e
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 86251819bfdc56f4097f7d07b6411eb9
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: 87f5a16a017a31e42a9925d85512a36f
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: c827a93e9c3be0145b844e5c9907483a
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Metal
+    <SurfaceType>k__BackingField:
+      Value: 6
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 96cf68af75a14bd45898a61ab2aea5e0, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: c68a5c3d27c2c3f4886f27d0d10c268d, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: f437e33b55d06b040889ea215bc2a8c5, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 237e42cd49a14404f9991183c2dee879, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: a923f2c310665ac45917ffaf0c1e1c44, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 1.1148063E-05
+        outSlope: 1.1148063E-05
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.3970588
+        value: 4.4264366E-06
+        inSlope: 1.074927E-05
+        outSlope: 1.074927E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 20.068169
+        value: 0.00023188908
+        inSlope: 3.2541273E-05
+        outSlope: 3.2541273E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.2517937
+      - serializedVersion: 3
+        time: 29.68257
+        value: 0.0033447295
+        inSlope: 4.6424142E-05
+        outSlope: 4.6424142E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.5081143
+      - serializedVersion: 3
+        time: 39.179634
+        value: 0.0033447295
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 49.516087
+        value: 0.0033447295
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 59.74336
+        value: 0.0033447295
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 69.578545
+        value: 0.0033447295
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 79.67509
+        value: 0.0033447295
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: f5148f93f18e13f4fadf4c4fd0c56827
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: f9f86dd93c2c08447b00056f4fb5942b
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: a18c23f22baf6ce4aa68cc664d1da198
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: d1b92aceaf0cf2a4e809897ce354d871
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: a4cace706c2bce34ca6686366c75ecdd
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Ground
+    <SurfaceType>k__BackingField:
+      Value: 7
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: ea65474fd51ff9341a1eb2eb1c16aacd, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 774c2bfb30087d445ace33fc01f1e5cb, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 2074fd5df04e78d41b81ba313493a9a9, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 823d5f188ad8e3547b9b00bfc51f7887, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 6d5ee52d634cd3c40a9895716af95274, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 91e416e313b55fe408c59c318bb0aa65, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 1
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3
+        value: 0
+        inSlope: -1.5238629E-05
+        outSlope: -1.5238629E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 1
+      - serializedVersion: 3
+        time: 19.61026
+        value: 0.038
+        inSlope: -4.5092467E-05
+        outSlope: -4.5092467E-05
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.56833273
+      - serializedVersion: 3
+        time: 29.854864
+        value: 0.036465928
+        inSlope: 4.6424142E-05
+        outSlope: 4.6424142E-05
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.5081143
+      - serializedVersion: 3
+        time: 39.35193
+        value: 0.036465928
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 49.68838
+        value: 0.036465928
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 59.915653
+        value: 0.036465928
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 69.75084
+        value: 0.036465928
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 79.84738
+        value: 0.036465928
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: e912292ab443906428cb661bfacce5af
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: faab1bf6387d7e740a70d038f308be1e
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: b67bbc7fe1c6c0647abf037e48377e07
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: ec6f208ed7e2bb3439ff4b1fdb91d992
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: 5cf9643aa8dbe714d89d6a8135f9bc18
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: a58906d7be99d7844b20670c63173283
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Glass
+    <SurfaceType>k__BackingField:
+      Value: 8
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: d1ab4a05b4fc3cc4892f134d52ecfd8b, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 506c6d69f779c754395750914df7afc3, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: ff13dc2efbc90014790d2247d5c893d6, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4b4388daa2cbdb14f9f0dd1db56f124a, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: dc27a753a6863e948af2430f44bd20a7, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 981eb5bd00bd1794fa103d53df3f8c0f
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 990a85fe955a6cb45b7c481414778136
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: ArmoredGlass
+    <SurfaceType>k__BackingField:
+      Value: 14
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 06772c5e8c1ab1e46946bb8cb11a6319, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: b3cfc5bc15f546c41a82b505b35ae623, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3ef050fd6380c6f44bd859f63b1c08b3, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4b4388daa2cbdb14f9f0dd1db56f124a, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: dc27a753a6863e948af2430f44bd20a7, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 981eb5bd00bd1794fa103d53df3f8c0f
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 990a85fe955a6cb45b7c481414778136
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Character
+    <SurfaceType>k__BackingField:
+      Value: 9
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7171b2c161e99624c957bba71f271a85, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7e3199e250d30c847bf90e747d8aeb0d, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: e467f24b7fea56246becde557e767f7e, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 8463f7f38451d8246bf93dadf1883f05, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 0
+    <CanCarSkiddingThisSurface>k__BackingField: 0
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 94f9985ea87023c48a869741f0d54f06
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 94f9985ea87023c48a869741f0d54f06
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Vehicle
+    <SurfaceType>k__BackingField:
+      Value: 10
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 3ec5de368775e8741939292f1c9650f3, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: d1142800c4a729046812ff046d74505a, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 9ff84e1d9e549f24c9dd71a6f73b802d, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 237e42cd49a14404f9991183c2dee879, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: a923f2c310665ac45917ffaf0c1e1c44, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 0
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: a3f8615206eea7a4da90fb3a647ae27f
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 14ec3deb114510b41a1a31ef4c98e7a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: a18c23f22baf6ce4aa68cc664d1da198
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: d1b92aceaf0cf2a4e809897ce354d871
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: a4cace706c2bce34ca6686366c75ecdd
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: KinematicSurface
+    <SurfaceType>k__BackingField:
+      Value: 12
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: ac9196d8a2b426d498f14495e91f4188, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 867aab48b3963a647b8db32e018e6260, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7985468ea19a54046b0aa94791b8932c, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4b4388daa2cbdb14f9f0dd1db56f124a, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: dc27a753a6863e948af2430f44bd20a7, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 0
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 11eea4a4c1b2ddf4aa93b595dc6aa699
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 6a0c24d2fb7eb5e4c9f3b3d07be574a1
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Hole
+    <SurfaceType>k__BackingField:
+      Value: 255
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: acfa772962777954d83cf208926010d9, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 1ec23106ce142a949932b2fb3cb562ab, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 8daf2ee1c57ad30439fdd6f857e921e6, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4b4388daa2cbdb14f9f0dd1db56f124a, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: dc27a753a6863e948af2430f44bd20a7, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 1
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 11eea4a4c1b2ddf4aa93b595dc6aa699
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 6a0c24d2fb7eb5e4c9f3b3d07be574a1
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: CharacterArmor
+    <SurfaceType>k__BackingField:
+      Value: 13
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7171b2c161e99624c957bba71f271a85, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 7e3199e250d30c847bf90e747d8aeb0d, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: e467f24b7fea56246becde557e767f7e, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 0}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 8463f7f38451d8246bf93dadf1883f05, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 0
+    <CanCarSkiddingThisSurface>k__BackingField: 0
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 30
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 94f9985ea87023c48a869741f0d54f06
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 94f9985ea87023c48a869741f0d54f06
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  - _id: Ramp
+    <SurfaceType>k__BackingField:
+      Value: 15
+    <SoundSwitch>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      groupIdInternal: 0
+      groupGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 591a468b793c87d479a66833fb372037, type: 2}
+    <MeleeHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 867aab48b3963a647b8db32e018e6260, type: 2}
+    <WeaponHit>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 600bb93619b90924b8d83230574ad680, type: 2}
+    <VehicleCollisionLowVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 4b4388daa2cbdb14f9f0dd1db56f124a, type: 2}
+    <VehicleCollisionHighVelocitySound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: dc27a753a6863e948af2430f44bd20a7, type: 2}
+    <VehicleScratchSound>k__BackingField:
+      idInternal: 0
+      valueGuidInternal:
+      WwiseObjectReference: {fileID: 11400000, guid: 685f2c2900d5ce04d9834d3b42504952, type: 2}
+    <NeedContactVfx>k__BackingField: 1
+    <CanCarSkiddingThisSurface>k__BackingField: 0
+    <CanCarDustingThisSurface>k__BackingField: 0
+    <CarSuspensionShakingBySpeed>k__BackingField:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3
+        value: 0
+        inSlope: 1.3756453E-07
+        outSlope: 1.3756453E-07
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 1
+      - serializedVersion: 3
+        time: 10.796783
+        value: 0.010289292
+        inSlope: 1.2426558E-05
+        outSlope: 1.2426558E-05
+        weightedMode: 0
+        inWeight: 1
+        outWeight: 0.73949295
+      - serializedVersion: 3
+        time: 20.218689
+        value: 0.0105334325
+        inSlope: -2.919669E-05
+        outSlope: -2.919669E-05
+        weightedMode: 0
+        inWeight: 0.6330427
+        outWeight: 1
+      - serializedVersion: 3
+        time: 30.025915
+        value: 0.010164093
+        inSlope: 4.228265E-06
+        outSlope: 4.228265E-06
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 1
+      - serializedVersion: 3
+        time: 39.52298
+        value: 0.010164093
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 49.859432
+        value: 0.010164093
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 60.086704
+        value: 0.010164093
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 69.92189
+        value: 0.010164093
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 80.01843
+        value: 0.010164093
+        inSlope: 0
+        outSlope: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    _hitAsset:
+      m_AssetGUID: 11eea4a4c1b2ddf4aa93b595dc6aa699
+      m_SubObjectName:
+      m_SubObjectType:
+    _simplifiedHitAsset:
+      m_AssetGUID: 6a0c24d2fb7eb5e4c9f3b3d07be574a1
+      m_SubObjectName:
+      m_SubObjectType:
+    _burnoutAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _dustAsset:
+      m_AssetGUID: 17f78446f6828c84a8dfa46a0c33d1a0
+      m_SubObjectName:
+      m_SubObjectType:
+    _skidTrailAsset:
+      m_AssetGUID: a3b3e216b95d9fa4e8679bfb449a0a9c
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleLowVelocityContactVfx:
+      m_AssetGUID: 8a202701085e84c4fbe190c9ea41f939
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleHighVelocityContactVfx:
+      m_AssetGUID: c9e12e367c6e9254c92b36d63405daf2
+      m_SubObjectName:
+      m_SubObjectType:
+    _vehicleScratchVfx:
+      m_AssetGUID: 4e0651aba990c4640aa74c2915ef1bf9
+      m_SubObjectName:
+      m_SubObjectType:
+    _helicopterBladesVfx:
+      m_AssetGUID: ea1126e7b2bcdef419c10eb98cce6bee
+      m_SubObjectName:
+      m_SubObjectType:
+  <SoundScratchDuration>k__BackingField: 10
+  <VfxScratchDuration>k__BackingField: 100
+  <DustVelocityThreshold>k__BackingField: 0.36
+  _maxHitPlayerVfxDistance: 30
+  _maxHitCharacterVfxDistance: 17.5

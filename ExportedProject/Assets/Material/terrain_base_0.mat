@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: terrain_base
+  m_Shader: {fileID: 4800000, guid: 9633d097a73385b4b9083beabd2313a3, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _WET_SAND_ENABLED
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Layer0BaseMap:
+        m_Texture: {fileID: 2800000, guid: f0bbbea92f2da0e478a3dd6c5d0fec35, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer0SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: bdc8f766e011097499a6c8a1846aaf39, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1BaseMap:
+        m_Texture: {fileID: 2800000, guid: 2201f3723efdfe948b0d7c3f377256d4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: c1b3581b54140e6448266f2e445f86cd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer2BaseMap:
+        m_Texture: {fileID: 2800000, guid: b4d1b426f4a03da49abaf5a9f146977f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer2SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: 6517c7a9c499b3945830c263eb7fc7d3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer3BaseMap:
+        m_Texture: {fileID: 2800000, guid: ef55990398ab3be4093cd4f139b1e26c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer3SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: baac5126beb224f48a65dfe10b6c08e2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer4BaseMap:
+        m_Texture: {fileID: 2800000, guid: 16d91a1d039712143abacb1d3f3a3e24, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer4SmoothnessAONormalMap:
+        m_Texture: {fileID: 2800000, guid: 54db32caa93e29647ba7303e100ab21c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _LayersNoiseMap:
+        m_Texture: {fileID: 2800000, guid: 148e71d9a4d66c94b90b7ccaf540ee55, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SplatMap:
+        m_Texture: {fileID: 2800000, guid: 0cb270f167ec88047b3df8de2ede86d9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WetSandNoise:
+        m_Texture: {fileID: 2800000, guid: 20aa710aabf2d744d93479dcaf55e5a9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WindNoises:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _DebugSplatMap: 0
+      _Layer0Tiling: 240
+      _Layer1SplatSmoothstep0: 1
+      _Layer1SplatSmoothstep1: 0.5
+      _Layer1Tiling: 240
+      _Layer2SplatSmoothstep0: 1
+      _Layer2SplatSmoothstep1: 0.5
+      _Layer2Tiling: 192.00002
+      _Layer3SplatSmoothstep0: 0.5
+      _Layer3SplatSmoothstep1: -0.5
+      _Layer3Tiling: 320
+      _Layer4SplatSmoothstep0: 0.5
+      _Layer4SplatSmoothstep1: -0.5
+      _Layer4Tiling: 320
+      _LayersNoiseScale: 12
+      _MainMaskIntensity: 0
+      _SplatMapShowMaskChannel: 0
+      _SplatMapWorldSize: 1600
+      _SubtractMaskIntensity: 0
+      _WET_SAND_ENABLED: 1
+      _WIND_ENABLED: 0
+      _WetSandMetallic: 0.21
+      _WetSandNoiseDistanceToShorePower: 16.1
+      _WetSandNoiseScale: 20
+      _WetSandSmoothness: 0.36
+      _WindFadeoutDistanceSq: 0
+      _WindSmoothness: 0
+      _WindSpeed: 0
+    m_Colors:
+      _DistortionMinMax: {r: 0, g: 0, b: 0, a: 0}
+      _WetSandColor0: {r: 0.7924528, g: 0.77951366, b: 0.75881094, a: 1}
+      _WetSandColor1: {r: 0.9150943, g: 0.90096766, b: 0.876246, a: 1}
+      _WetSandDistanceFromShoreMinMax: {r: -10, g: 15, b: 0, a: 0}
+      _WetSandHeightMinMax: {r: 0.2, g: 1, b: 0, a: 0}
+      _WetSandMetallicAndSmoothnessHeightEndMinMax: {r: -3, g: 0, b: 0, a: 0}
+      _WindBlendNoiseSize: {r: 0, g: 0, b: 0, a: 0}
+      _WindColor: {r: 0, g: 0, b: 0, a: 0}
+      _WindMainNoiseSize: {r: 0, g: 0, b: 0, a: 0}
+      _WindMainNoiseSpeedMinMax: {r: 0, g: 0, b: 0, a: 0}
+      _WindSubtractNoiseSize: {r: 0, g: 0, b: 0, a: 0}
+      _WindSubtractNoiseSpeedMinMax: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

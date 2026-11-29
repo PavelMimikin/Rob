@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LampTiffany_01_GreenLight
+  m_Shader: {fileID: 4800000, guid: b8b72315bdcb6e847ac70a883fabe023, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _MODE_SIMPLE
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 1800
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 94149e9f2969c5d4a9fe084b355b45c7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BlendNoise:
+        m_Texture: {fileID: 2800000, guid: dd69fee2c0983b543a5ebfc995cb2ddf, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 0134a590d6f92f24184fd039b07d5a9d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _EmissionMap:
+        m_Texture: {fileID: 2800000, guid: a1fdb0476c5a9044fb115dece2385a1a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _GrungeMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1BaseMap:
+        m_Texture: {fileID: 2800000, guid: 4c83dc289e13ca244ac9152c24d36ffd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1BumpMap:
+        m_Texture: {fileID: 2800000, guid: 14fe726f9a856cf4e9553aac2bc00577, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1MaskMap:
+        m_Texture: {fileID: 2800000, guid: e3622c623b8f5664591b3d1d805d667f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 835e0d9c205568a46a5f2c7cd4121643, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _OverrideReflectionProbe:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AllowTints: 0
+      _AlphaClip: 0
+      _BaseTints: 1
+      _BlendNoiseScale: 1
+      _BlendNoiseSmoothEdge1: 1
+      _BlendNoiseSmoothEdge2: 1
+      _BlendPower: 0.135
+      _Cutoff: 0.5
+      _GrungeSmoothness: 0.5
+      _Layer1Metallic: 0
+      _Layer1Normal: 1
+      _Layer1Smoothness: 0.866
+      _Layer1Tints: 1
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightProbesTwoSidedEnabled: 0
+      _Metallic: 1
+      _Mode: 0
+      _OverrideReflectionProbeEnabled: 0
+      _ReflectionProbeBakingEmissionMultiplier: 0
+      _Smoothness: 1
+      _StencilEnable: 0
+      _SupportEmission: 1
+      _SupportGrunge: 0
+      _SupportVertexAColoring: 0
+      _VertexAAO: 0
+      _VertexAMetallic: 0
+      _VertexASmoothness: 0
+      _VertexPaintBlendMode: 0
+      _WorldAOTwoSidesBlendEnabled: 0
+      _WorldAOTwoSidesIntensity: 1
+    m_Colors:
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _BaseColorSecondary: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0.24335718, g: 1.2167859, b: 0.42169523, a: 1}
+      _GrungeColor: {r: 1, g: 1, b: 1, a: 1}
+      _Layer1BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _Layer1BaseColorSecondary: {r: 1, g: 0.87058824, b: 0.34509805, a: 1}
+      _LightProbesTwoSidedParams0: {r: 0, g: 0, b: 0, a: 0}
+      _LightProbesTwoSidedParams1: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeBoxMax: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeBoxMin: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbePositionWS: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeRotation: {r: 0, g: 0, b: 0, a: 1}
+      _VertexAColor: {r: 0, g: 0, b: 0, a: 0}
+      _VertexPaintTintColor: {r: 1, g: 1, b: 1, a: 1}
+      _WorldAOTwoSidesPlaneNormal: {r: 0, g: 0, b: 0, a: 0}
+      _WorldAOTwoSidesPlanePosition: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

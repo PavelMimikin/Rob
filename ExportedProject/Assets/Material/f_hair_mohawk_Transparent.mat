@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: f_hair_mohawk_Transparent
+  m_Shader: {fileID: 4800000, guid: 0232e69dd94d8834cb7d9834ad85bb12, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2999
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 97c74141a6aaa2547ad33014e6522929, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: a19756b007d62e34b9feaf317737dd36, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FlowMap:
+        m_Texture: {fileID: 2800000, guid: e07c444ad65e7e44da0b5fe6aaf7db95, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 19438d675f48d5b4290312e78f4f1f7d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SpecularShiftMap:
+        m_Texture: {fileID: 2800000, guid: 17c61e7e6d1741a4e908245932983cde, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AddPrecomputedVelocity: 0
+      _AdditionalLightSpecularBoost: 1
+      _AlphaClip: 0
+      _AlphaToMask: 0
+      _AnisotropicBrightness: 0.28
+      _AnisotropicPrimaryShift: 0
+      _AnisotropicPrimarySmoothnessMultiply: 0.715
+      _AnisotropicSecondaryShift: 0
+      _AnisotropicSecondarySmoothnessMultiply: 0.45
+      _BaseMapAsSecondMask: 1
+      _Blend: 0
+      _BlendModePreserveSpecular: 1
+      _BumpScale: 1
+      _ClearCoatMask: 0
+      _ClearCoatSmoothness: 0
+      _Cull: 2
+      _Cutoff: 0.826
+      _CutoffDepthNormals: 0.8
+      _CutoffShadow: 0.5
+      _DetailAlbedoMapScale: 1
+      _DetailNormalMapScale: 1
+      _DirectLightPowerInShadows: 0.1
+      _DitherAlpha: 1
+      _DstBlend: 0
+      _DstBlendAlpha: 0
+      _EdgeFresnelIntensity: 0.4
+      _EdgeFresnelPower: 2
+      _EnvironmentReflections: 1
+      _FinalColorMultiplier: 1
+      _GlossMapScale: 0
+      _Glossiness: 0
+      _GlossyReflections: 0
+      _HairAlpha: 1
+      _HairPaintOption: 1
+      _HeightLimitEvaluate: 0
+      _IgnoreVertexColorBSmoothness: 0
+      _IsCharacterDithering: 1
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightWrap: 0.5
+      _MelaninGradientByUV: 1
+      _MelaninLoss: 1
+      _MelaninProgressByStep: 1
+      _MelaninStep: 0
+      _Metallic: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.005
+      _QueueOffset: 0
+      _ReceiveShadows: 1
+      _ReflectionProbeFresnel: 1
+      _ReflectionProbeIntensity: 0.5
+      _RimLightIntensity: 1
+      _RimLightPower: 11
+      _RimLightScale: 5
+      _ShadowPassDither: 1
+      _Smoothness: 0.5
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _SpecularShiftFactor: 0.22
+      _SpecularShiftMapTile: 0.72
+      _SrcBlend: 1
+      _SrcBlendAlpha: 1
+      _Surface: 0
+      _UseEdgeFresnel: 1
+      _UseFlowMap: 1
+      _UseZInFlowMap: 1
+      _WorkflowMode: 1
+      _XRMotionVectorsPass: 1
+      _ZWrite: 1
+    m_Colors:
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _HairColorA: {r: 0.260118, g: 0.26256, b: 0.265, a: 1}
+      _HairColorB: {r: 0.41960788, g: 0.34509805, b: 0.29411766, a: 1}
+      _HairColorG: {r: 0.141176, g: 0.145098, b: 0.14902, a: 1}
+      _HairColorR: {r: 0.60784316, g: 0.49411768, b: 0.43921572, a: 1}
+      _HairSecondColorA: {r: 0.170527, g: 0.175264, b: 0.18, a: 1}
+      _HairSecondColorB: {r: 0.43921572, g: 0.38823533, b: 0.27058825, a: 1}
+      _HairSecondColorG: {r: 0.066901, g: 0.073676, b: 0.083839, a: 1}
+      _HairSecondColorR: {r: 0.27450982, g: 0.21568629, b: 0.16862746, a: 1}
+      _HeightLimitNormalWS: {r: 0, g: 0, b: 0, a: 0}
+      _HeightLimitPositionWS: {r: 0, g: 0, b: 0, a: 0}
+      _ScatterColor: {r: 0.9919999, g: 0.808, b: 0.518, a: 1}
+      _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

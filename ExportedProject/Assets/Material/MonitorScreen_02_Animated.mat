@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MonitorScreen_02_Animated
+  m_Shader: {fileID: 4800000, guid: f33eb6053f708c040915840524028c0e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _ALPHATEST_ON
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 5b49aaadff299e043a91de300ceb9408, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _EmissionMap:
+        m_Texture: {fileID: 2800000, guid: 5b49aaadff299e043a91de300ceb9408, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AdditionalPushPower: -0.28
+      _AdditionalPushPowerRadius: 0.64
+      _AlphaClip: 1
+      _AlphaClipThreshold: 0.5
+      _CenterHeightOffset: -0.08
+      _Cull: 0
+      _DebugPseudoTime: 0
+      _Emission: 1
+      _FloorHeight: -2.2
+      _FloorScaleReduction: 80
+      _GradientPush: 0.52
+      _GradientPushRandomMax: 1.58
+      _GradientPushRandomMin: 0.37
+      _GradientPushRotation: 0
+      _GradientPushRotationFalloff: 5
+      _Gravity: 0.48
+      _GravityLate: 0
+      _GravityLateGlobal: 0.24
+      _HitDirection: 0.91966224
+      _MaxRotation: 0.77
+      _MinRotation: 0.63
+      _PushFalloff: 5
+      _PushPower: 0.02
+      _PushPowerRadius: 3.76
+      _Scale: 2
+      _SlowMotionAmplitude: 0
+      _SlowMotionOffset: 1
+      _SlowMotionWidth: 1
+      _SpreadPower: 0.74
+      _SpreadRadius: 1.6
+      _StartTime: 0
+      _TimeLateByVectorFactor: 0
+      _TimeSpeed: 3
+      _UseCustomCenter: 0
+      _UseDebugTime: 0
+      _UseHitVector: 0
+      _WeightCoeff: 1
+    m_Colors:
+      _BaseColor: {r: 0, g: 0, b: 0, a: 1}
+      _Base_Color_A: {r: 0, g: 0, b: 0, a: 0}
+      _Base_Map_Tiling_Offset: {r: 1, g: 1, b: 0, a: 0}
+      _Center: {r: 0.040744867, g: -0.19476414, b: 0.24050616, a: 0}
+      _CenterCustom: {r: 0, g: 0, b: 0, a: 0}
+      _EmissionColor: {r: 1.4980392, g: 1.4980392, b: 1.4980392, a: 1}
+      _GradientPushAxisRotation: {r: 1, g: 1, b: 1, a: 1}
+      _HitVector: {r: 0.38416266, g: -0.08148906, b: -0.91966224, a: 0}
+      _TimeLateVector: {r: 0, g: 0, b: 1, a: 0}
+      _VectorGradientPush: {r: 0, g: 1, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

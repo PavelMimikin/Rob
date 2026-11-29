@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GlobalMapCloud02
+  m_Shader: {fileID: 4800000, guid: 2cb5da39d63f8744cab83156976deacb, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _USE_DISTORTION
+  m_InvalidKeywords:
+  - _SURFACE_TYPE_TRANSPARENT
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Disolve:
+        m_Texture: {fileID: 2800000, guid: 5cdc6944770dcac4bbd5c167180ccf24, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Distortion_Map:
+        m_Texture: {fileID: 2800000, guid: 5232086c9fe174c4593aed3ef2cb13be, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Shape:
+        m_Texture: {fileID: 2800000, guid: 5cdc6944770dcac4bbd5c167180ccf24, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _Distortion_Strength: 0.03
+      _QueueControl: 1
+      _QueueOffset: 0
+      _ROTATE_DISSOLVE_MAP: 0
+      _Rotation_Speed: 0
+      _SOFT_PARTICLES: 0
+      _SoftParticlesDistanceToPlane: 0.5
+      _SoftParticlesPlaneYWorld: 0
+      _Soft_Particles_Distance: 0
+      _USESOFTPARTICLESWORLDPLANE: 0
+      _USE_DISTORTION: 1
+    m_Colors:
+      _Distortion_Scroll: {r: 0.05, g: 0, b: 0, a: 0}
+      _Tint_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

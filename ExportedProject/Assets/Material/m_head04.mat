@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: m_head04
+  m_Shader: {fileID: 4800000, guid: d3f289a4417dbfc46a74531996ae5ac2, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _EYEGLINTENABLED_ON
+  - _TYPE_HEAD
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: e69eaff26fb0c994785e8a1ac804ea61, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BloodMap:
+        m_Texture: {fileID: 2800000, guid: af5c2fa96aeda204d960e00fa59df9c1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 2d4f2546d07841949810c642f32abb51, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DirtBaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MakeupMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 8ee1f349218218f4881394b4ad87ec62, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MatCapMap:
+        m_Texture: {fileID: 2800000, guid: a0157e6924aa242418ff59cabbbe1e10, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SSSMap:
+        m_Texture: {fileID: 2800000, guid: 681a6241a5043a14db68374a37c7b30b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TattooBaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WaterNoiseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BackLitPower: 1
+      _BloodAmount: 0
+      _BloodSmoothnessClothMultiply: 2
+      _BloodSmoothnessOnSkin: 0.8
+      _DirtAmount: 0
+      _DirtBaseHeight: 1.8
+      _DitherAlpha: 1
+      _EyeGlintEnabled: 1
+      _EyeGlintHardness: 0.759
+      _EyeGlintHeightOffset: -0.1
+      _EyeGlintSize: 0.99703
+      _IsCharacterDithering: 0
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightWrap: 0.13
+      _MatCapMapClothSmoothnessMultiplier: 1
+      _MatCapMapPower: 2
+      _MatCapMapSkinSmoothnessMultiplier: 1
+      _MatCapMapStrength: 4
+      _SSSColorIntensity: 3.2
+      _SmoothAbsorptionThreshold: 0.35
+      _TYPE: 1
+      _TattooBaseMapMipMapsBiasOffset: -1
+      _TattooCurrentSegment: 0
+      _WaterAmount: 0
+      _WaterBaseHeight: 1.8
+      _WaterDarkening: 0.2
+      _WaterGradientMultiplier: 1
+      _WaterGradientPower: 1
+      _WaterNoiseMaxLevel: 1
+      _WaterNoiseMidPointLevel: 0.5
+      _WaterNoiseMinLevel: 0
+    m_Colors:
+      _BloodColorOnCloth: {r: 0.4699999, g: 0, b: 0, a: 1}
+      _BloodColorOnSkin: {r: 0.31, g: 0, b: 0, a: 1}
+      _DirtBaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _EyeGlintColor: {r: 1, g: 1, b: 1, a: 1}
+      _MakeupColor0: {r: 1, g: 1, b: 1, a: 1}
+      _MakeupColor1: {r: 1, g: 1, b: 1, a: 1}
+      _MakeupColor2: {r: 1, g: 1, b: 1, a: 1}
+      _SSSColor: {r: 0.86, g: 0.65, b: 0.54, a: 1}
+      _SkinColor: {r: 0.4509804, g: 0.4509804, b: 0.4509804, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

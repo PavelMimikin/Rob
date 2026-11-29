@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ConstructionSite_Sand_Blend
+  m_Shader: {fileID: 4800000, guid: 1c18a754855bd64418eadfa48285f4f9, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _AlphaNoise:
+        m_Texture: {fileID: 2800000, guid: 7c9ed1d2755209a4e9dc37cc8751725e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 6e8df8e6e1295b2429ee53e64103d354, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BlendNoise:
+        m_Texture: {fileID: 2800000, guid: b104ab79778a45848ae10d96811d09f2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 3ce9576820f523e419ef44f089a79187, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1BaseMap:
+        m_Texture: {fileID: 2800000, guid: 6e8df8e6e1295b2429ee53e64103d354, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1BumpMap:
+        m_Texture: {fileID: 2800000, guid: 3ce9576820f523e419ef44f089a79187, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Layer1MaskMap:
+        m_Texture: {fileID: 2800000, guid: ceadc9411b7e7fe4692db949c1303ba3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: ceadc9411b7e7fe4692db949c1303ba3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _OverrideReflectionProbe:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AlphaBlendType: 0
+      _AlphaNoiseScale: 0.75
+      _AlphaNoiseSmoothEdge1: 0.755
+      _AlphaNoiseSmoothEdge2: 1
+      _AlphaPower: 1
+      _BlendNoiseScale: 2.06
+      _BlendNoiseSmoothEdge1: 0
+      _BlendNoiseSmoothEdge2: 1
+      _BlendPower: 0.489
+      _BlendType: 0
+      _HeightOffset: 1
+      _Layer1HeightOffset: -0.01
+      _Layer1Metallic: 0
+      _Layer1Smoothness: 0.549
+      _OverrideReflectionProbeEnabled: 0
+      _QueueControl: 1
+      _QueueOffset: 0
+      _UseExplicitQueues: 0
+    m_Colors:
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _Layer1BaseColor: {r: 0.7433963, g: 0.7433963, b: 0.7433963, a: 1}
+      _OverrideReflectionProbeBoxMax: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeBoxMin: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbePositionWS: {r: 0, g: 0, b: 0, a: 0}
+      _OverrideReflectionProbeRotation: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

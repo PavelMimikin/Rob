@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: f_tattoo_body_01
+  m_Shader: {fileID: 4800000, guid: 01007b063dd8f9c429155418d40dfda5, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 8e79b75de485d714299f2d9e04809023, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 08ae6e665272c4248b2ff79ff4950ca5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DirtBaseMap:
+        m_Texture: {fileID: 2800000, guid: 347ff9a764dd73444afb3316642b0e11, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MakeupMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 73c6eaa7c66e8f443a1bc2b6f9b37aeb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MatCapMap:
+        m_Texture: {fileID: 2800000, guid: a0157e6924aa242418ff59cabbbe1e10, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SSSMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SweatStaticMap:
+        m_Texture: {fileID: 2800000, guid: cbb9cfaac4d4e4b448a26fab52646073, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TattooBaseMap:
+        m_Texture: {fileID: 2800000, guid: 755bbb1bb605895429f41be698553f5c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TattooEdgeMap:
+        m_Texture: {fileID: 2800000, guid: 8c2164845326f82408990cc60ec12477, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TattooSubsegmentMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TattooTransitionMap:
+        m_Texture: {fileID: 2800000, guid: 8c2164845326f82408990cc60ec12477, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WaterNoiseMap:
+        m_Texture: {fileID: 2800000, guid: f64500721b591b641a460a4119091a94, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WetInkMap:
+        m_Texture: {fileID: 2800000, guid: 809e05782edc4e646b994683ae1458c8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BackLitPower: 1
+      _DirtAmount: 0
+      _DirtBaseHeight: 1.17
+      _DissolveScale: 7.5
+      _DitherAlpha: 0.35876048
+      _EdgeLineThickness: 0.001
+      _EdgeTile: 7.2
+      _IsCharacterDithering: 0
+      _LightProbesBufferId: 0
+      _LightProbesBufferUsed: 0
+      _LightWrap: 0.13
+      _MatCapMapClothSmoothnessMultiplier: 1
+      _MatCapMapPower: 2
+      _MatCapMapSkinSmoothnessMultiplier: 1
+      _MatCapMapStrength: 4
+      _SSSColorIntensity: 3.2
+      _SegmentCount: 3
+      _SweatAnimIntensity: 1
+      _SweatAnimSpecularAA: 2
+      _SweatDropHeight: 0.102
+      _SweatFilmIntensity: 0.589
+      _SweatFilmSmoothness: 0.543
+      _SweatFilmTiling: 16.76
+      _SweatGlintHeight: 0.431
+      _SweatGlintIntensity: 9.2
+      _SweatGlintSmoothness: 0.569
+      _SweatHeadSmoothness: 0.777
+      _SweatIntensity: 1
+      _SweatNormalStrength: 0.354
+      _SweatStaticDarkening: 0.106
+      _SweatStaticGlintIntensity: 3
+      _SweatStaticGlintNormalStrength: 1.442
+      _SweatStaticGlintSmoothness: 1
+      _SweatStaticIntensity: 0.675
+      _SweatStaticNormalStrength: 2
+      _SweatStaticSecondIntensity: 0.445
+      _SweatStaticSecondTiling: 9.75
+      _SweatStaticSmoothness: 0.428
+      _SweatStaticSpecularAA: 0.141
+      _SweatStaticTiling: 19.75
+      _SweatStaticWetnessInfluence: 1
+      _SweatTailGlintHeight: 0
+      _SweatTailGlintIntensity: 4
+      _SweatTailGlintSmoothness: 0.64
+      _SweatTailHeight: 0.326
+      _SweatTailSmoothness: 0
+      _SweatTailWidth: 0.322
+      _SweatTrailDryingSoftness: 0.268
+      _SweatTrailGlintIntensity: 1.4
+      _TattooAnimation: 1
+      _TattooBaseMapMipMapsBiasOffset: -1
+      _TattooCurrentSegment: 32
+      _TattooEdgeWidth: 0.055
+      _WaterAmount: 0
+      _WaterBaseHeight: 1.8
+      _WaterDarkening: 0.575
+      _WaterGradientMultiplier: 1
+      _WaterGradientPower: 1
+      _WaterNoiseMaxLevel: 0.46
+      _WaterNoiseMidPointLevel: 1.65
+      _WaterNoiseMinLevel: 0
+      _WetInkMapTile: 82.71
+      _WetInkOffset: 0
+      _WetInkSmoothness: 1
+      _WetInkWidth: 0.41
+    m_Colors:
+      _DirtBaseColor: {r: 0.83137256, g: 0.7294118, b: 0.60784316, a: 1}
+      _EdgeLineColor: {r: 0.07499998, g: 0.079999976, b: 0.064999975, a: 1}
+      _EdgeSmooth: {r: 0.53, g: 0.85, b: 0, a: 1}
+      _MakeupColor0: {r: 1, g: 1, b: 1, a: 1}
+      _MakeupColor1: {r: 1, g: 1, b: 1, a: 1}
+      _MakeupColor2: {r: 1, g: 1, b: 1, a: 1}
+      _SSSColor: {r: 0.88, g: 0.77, b: 0.72, a: 1}
+      _SkinColor: {r: 1, g: 1, b: 1, a: 1}
+      _SweatGlintDirection: {r: 17.92, g: -1.24, b: 7.62, a: 0}
+      _TattooMarkColor: {r: 0.26999995, g: 0.13999996, b: 0.39999998, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

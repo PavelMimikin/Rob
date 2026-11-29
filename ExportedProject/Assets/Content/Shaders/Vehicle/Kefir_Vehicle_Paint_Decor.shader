@@ -1,0 +1,88 @@
+Shader "Kefir/Kefir_Vehicle_Paint_Decor" {
+	Properties {
+		[Header(Textures)] [NoScaleOffset] _BaseMap ("Base Map(RGB) Emission(A)", 2D) = "white" {}
+		[NoScaleOffset] _BumpMap ("Normal Map", 2D) = "bump" {}
+		[NoScaleOffset] _MaskMap ("MAS Map", 2D) = "white" {}
+		[NoScaleOffset] _InteriorMap ("Interior Map", 2D) = "white" {}
+		[NoScaleOffset] _NoisesMap ("Dust(R) Scuffs(G) Map", 2D) = "white" {}
+		_InteriorTile ("Interior Tile", Float) = 1
+		[NoScaleOffset] _FlakesBumpMap ("Flakes Normal Map", 2D) = "bump" {}
+		_FlakesTile ("Flakes Tile", Float) = 100
+		_FlakesIntensity ("FlakesIntencity", Range(0, 1)) = 0.015
+		[Header(Print)] [ToggleNoKeywords] _UsingPrint ("Use Print", Float) = 0
+		[ToggleNoKeywords] _ApplyPrintWithoutMask ("Apply Print Without Mask", Float) = 0
+		[ToggleNoKeywords] _ApplyPrintOnSubcolor ("Dont Paint SubColor Detail", Float) = 0
+		[NoScaleOffset] _PrintMap ("Print Map", 2D) = "white" {}
+		_PrintOffset ("Print Offset(XY) Tiling(ZW)", Vector) = (0,0,0,0)
+		[Header(LightBlock)] _LampIntensity ("Lamp Intencity", Range(0, 10)) = 0
+		[Header(Color)] _MainColor ("MainColor", Vector) = (0,0,0,0)
+		_SubColor ("SubColor", Vector) = (0,0,0,0)
+		[ToggleNoKeywords] _MoldingsFromHull ("Moldings From Hull", Float) = 0
+		_HullSmoothness ("Hull Smoothness", Range(0, 1)) = 0.6
+		_HullClearCoat ("Hull Clear Coat", Range(0, 1)) = 0
+		_HullCoatSmoothness ("Hull Coat Smoothness", Range(0, 1)) = 1
+		_HullMetalic ("Hull Metalic", Range(0, 1)) = 0.4
+		_DiskColor ("DiskColor", Vector) = (0.7169812,0.7169812,0.7169812,0)
+		_DiskSmoothness ("Disk Smoothness", Range(0, 1)) = 0.5
+		_DiskMetalic ("Disk Metalic", Range(0, 1)) = 0.5
+		[ToggleNoKeywords] _InteriorMode ("Interior from BaseMap", Float) = 0
+		_InteriorColor ("Interior Color", Vector) = (1,1,1,0)
+		_InteriorMetalic ("Interior Metalic", Range(0, 1)) = 1
+		_InteriorSmoothness ("Interior Smoothness", Range(0, 1)) = 1
+		[Header(Fresnel)] [ToggleNoKeywords] _UseFresnel ("UseFresnel", Float) = 1
+		_FresnelColor ("Fresnel Color", Vector) = (1,1,1,0)
+		_FresnelPower ("Fresnel Power", Range(0, 5)) = 1
+		[ToggleNoKeywords] _FresnelAdd ("Fresnel Add Operation", Float) = 0
+		[ToggleNoKeywords] _FresnelMultiply ("Fresnel Multiply Operation", Float) = 0
+		[ToggleNoKeywords] _FresnelReplace ("Fresnel Replace Operation", Float) = 0
+		[Header(Dust)] _DustColor ("DustColor", Vector) = (0.6509434,0.45256,0.2118637,0)
+		_DustSmoothnessReduction ("Dust Smoothness Reduction", Range(0, 2)) = 1.65
+		_DustTilingOffset ("Dust Tiling(XY) Offset(ZW)", Vector) = (1,1,0,0)
+		_DustHeight ("DustHeight", Range(0, 1)) = 0
+		[Header(Scuffs)] _ScuffsIntensity ("Scuffs Intensity", Range(-1, 1)) = 1
+		_ScuffsBlend ("Scuffs Blend", Range(0, 1)) = 0
+		_ScuffsTilingOffset ("Scuffs Tiling(XY) Offset(ZW)", Vector) = (10,10,0,0)
+		[Header(Antichrome)] _AntichromeColor ("Antichrome Color", Vector) = (1,1,1,1)
+		_AntichromeMetalic ("Antichrome Metalic Multiplier", Range(0, 1)) = 1
+		_AntichromeSmoothness ("Antichrome Smoothness Multiplier", Range(0, 1)) = 1
+	}
+	//DummyShaderTextExporter
+	SubShader{
+		Tags { "RenderType" = "Opaque" }
+		LOD 200
+
+		Pass
+		{
+			HLSLPROGRAM
+			#pragma vertex vert
+			#pragma fragment frag
+
+			float4x4 unity_ObjectToWorld;
+			float4x4 unity_MatrixVP;
+
+			struct Vertex_Stage_Input
+			{
+				float4 pos : POSITION;
+			};
+
+			struct Vertex_Stage_Output
+			{
+				float4 pos : SV_POSITION;
+			};
+
+			Vertex_Stage_Output vert(Vertex_Stage_Input input)
+			{
+				Vertex_Stage_Output output;
+				output.pos = mul(unity_MatrixVP, mul(unity_ObjectToWorld, input.pos));
+				return output;
+			}
+
+			float4 frag(Vertex_Stage_Output input) : SV_TARGET
+			{
+				return float4(1.0, 1.0, 1.0, 1.0); // RGBA
+			}
+
+			ENDHLSL
+		}
+	}
+}

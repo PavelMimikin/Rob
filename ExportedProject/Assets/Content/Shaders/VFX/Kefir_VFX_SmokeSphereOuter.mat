@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Kefir_VFX_SmokeSphereOuter
+  m_Shader: {fileID: 4800000, guid: f6c7683841e16814b94039f852c32e70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _NoiseTexture:
+        m_Texture: {fileID: 2800000, guid: d6f2c782cf6164045afd2be4dbaa74d3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _WobblingTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _DepthFade: 1
+      _FresnelAlphaPower: 1
+      _FresnelSmoothstep: 1.02
+      _NoiseCutStepMax: 0.35
+      _NoiseCutStepMin: 0.1
+      _NoiseIntensity: 0.43
+      _QueueControl: -1
+      _QueueOffset: 0
+      _WobblingIntensity: 0.8
+    m_Colors:
+      _NoiseColor: {r: 0.764151, g: 0.764151, b: 0.764151, a: 0}
+      _NoiseSpeed: {r: 0.02, g: 0.01, b: 0, a: 0}
+      _NoiseTiling: {r: 1, g: 1, b: 0, a: 0}
+      _WobblingSpeed: {r: 0.02, g: -0.03, b: 0, a: 0}
+      _WobblingTiling: {r: 0.25, g: 0.25, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

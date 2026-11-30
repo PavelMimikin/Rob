@@ -49,7 +49,7 @@ namespace Rob.Practice
             obj.transform.SetParent(parent, false);
             obj.transform.localPosition = position;
             obj.transform.localScale = scale;
-            obj.GetComponent<Collider>().enabled = false;
+            if (obj.TryGetComponent<Collider>(out var collider)) collider.enabled = false;
             var renderer = obj.GetComponent<MeshRenderer>();
             renderer.sharedMaterial = surface;
             properties.SetColor("_Color", color);

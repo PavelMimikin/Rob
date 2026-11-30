@@ -36,6 +36,8 @@ namespace Rob.Practice
         Transform model;
         PracticeWeapon weapon;
 
+        public float Radius { get; private set; } = 1f;
+
         public WeaponView(Transform mount, Material surface)
         {
             this.mount = mount;
@@ -88,6 +90,7 @@ namespace Rob.Practice
 
             float extent = Mathf.Max(bounds.size.x, Mathf.Max(bounds.size.y, bounds.size.z));
             float scale = 1f / Mathf.Max(0.001f, extent);
+            Radius = Mathf.Max(0.001f, bounds.extents.magnitude * scale);
             model.localScale = Vector3.one * scale;
             model.localPosition = -bounds.center * scale;
             SetPaint(paint);

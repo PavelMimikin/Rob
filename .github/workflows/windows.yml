@@ -1,0 +1,29 @@
+name: Windows portable app
+on:
+  push:
+    branches: [rob-practice-desktop]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compile and package
+        shell: pwsh
+        run: |
+          $env:JAVA_HOME = $env:JAVA_HOME_21_X64
+          cmd /c build.cmd
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $app = Start-Process -FilePath 'dist/RobPractice/RobPractice.exe' -ArgumentList '--self-test' -Wait -PassThru
+          exit $app.ExitCode
+      - name: Upload Windows program
+        uses: actions/upload-artifact@v4
+        with:
+          name: RobPractice-Windows-x64
+          path: dist/RobPractice/
+          if-no-files-found: error

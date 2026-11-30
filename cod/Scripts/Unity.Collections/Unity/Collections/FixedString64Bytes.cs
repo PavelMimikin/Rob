@@ -1,0 +1,468 @@
+using System;
+using System.Collections;
+using System.ComponentModel;
+using System.Diagnostics;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using Unity.Collections.LowLevel.Unsafe;
+using Unity.Properties;
+using UnityEngine;
+
+namespace Unity.Collections
+{
+	[Serializable]
+	[StructLayout(LayoutKind.Sequential, Size = 64)]
+	[GenerateTestsForBurstCompatibility]
+	public struct FixedString64Bytes : INativeList<byte>, IIndexable<byte>, IUTF8Bytes, IComparable<string>, IEquatable<string>, IComparable<FixedString32Bytes>, IEquatable<FixedString32Bytes>, IComparable<FixedString64Bytes>, IEquatable<FixedString64Bytes>, IComparable<FixedString128Bytes>, IEquatable<FixedString128Bytes>, IComparable<FixedString512Bytes>, IEquatable<FixedString512Bytes>, IComparable<FixedString4096Bytes>, IEquatable<FixedString4096Bytes>
+	{
+		public struct Enumerator : IEnumerator
+		{
+			private FixedString64Bytes target;
+
+			private int offset;
+
+			private Unicode.Rune current;
+
+			public Unicode.Rune Current
+			{
+				[MethodImpl(MethodImplOptions.AggressiveInlining)]
+				get
+				{
+					return default(Unicode.Rune);
+				}
+			}
+
+			object IEnumerator.Current
+			{
+				get
+				{
+					return null;
+				}
+			}
+
+			public Enumerator(FixedString64Bytes other)
+			{
+				target = default(FixedString64Bytes);
+				offset = 0;
+				current = default(Unicode.Rune);
+			}
+
+			public void Dispose()
+			{
+			}
+
+			[MethodImpl(MethodImplOptions.AggressiveInlining)]
+			public bool MoveNext()
+			{
+				return false;
+			}
+
+			public void Reset()
+			{
+			}
+		}
+
+		internal const ushort utf8MaxLengthInBytes = 61;
+
+		[SerializeField]
+		internal ushort utf8LengthInBytes;
+
+		[SerializeField]
+		internal FixedBytes62 bytes;
+
+		public static int UTF8MaxLengthInBytes
+		{
+			get
+			{
+				return 0;
+			}
+		}
+
+		[CreateProperty]
+		[EditorBrowsable(EditorBrowsableState.Never)]
+		[ExcludeFromBurstCompatTesting("Returns managed string")]
+		public string Value
+		{
+			get
+			{
+				return null;
+			}
+		}
+
+		public int Length
+		{
+			[MethodImpl(MethodImplOptions.AggressiveInlining)]
+			[IsReadOnly]
+			get
+			{
+				return 0;
+			}
+			set
+			{
+			}
+		}
+
+		public int Capacity
+		{
+			[MethodImpl(MethodImplOptions.AggressiveInlining)]
+			[IsReadOnly]
+			get
+			{
+				return 0;
+			}
+			set
+			{
+			}
+		}
+
+		public bool IsEmpty
+		{
+			[MethodImpl(MethodImplOptions.AggressiveInlining)]
+			[IsReadOnly]
+			get
+			{
+				return false;
+			}
+		}
+
+		public byte this[int index]
+		{
+			[MethodImpl(MethodImplOptions.AggressiveInlining)]
+			[IsReadOnly]
+			get
+			{
+				return 0;
+			}
+			[MethodImpl(MethodImplOptions.AggressiveInlining)]
+			set
+			{
+			}
+		}
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		[IsReadOnly]
+		public unsafe byte* GetUnsafePtr()
+		{
+			return null;
+		}
+
+		public bool TryResize(int newLength, NativeArrayOptions clearOptions = (NativeArrayOptions)1)
+		{
+			return false;
+		}
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		public ref byte ElementAt(int index)
+		{
+			throw null;
+		}
+
+		public void Clear()
+		{
+		}
+
+		public void Add([In][IsReadOnly] ref byte value)
+		{
+		}
+
+		public Enumerator GetEnumerator()
+		{
+			return default(Enumerator);
+		}
+
+		[ExcludeFromBurstCompatTesting("Takes managed string")]
+		public int CompareTo(string other)
+		{
+			return 0;
+		}
+
+		[ExcludeFromBurstCompatTesting("Takes managed string")]
+		public bool Equals(string other)
+		{
+			return false;
+		}
+
+		public ref FixedList64Bytes<byte> AsFixedList()
+		{
+			throw null;
+		}
+
+		[ExcludeFromBurstCompatTesting("Takes managed string")]
+		public FixedString64Bytes(string source)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		[ExcludeFromBurstCompatTesting("Takes managed string")]
+		internal CopyError Initialize(string source)
+		{
+			return CopyError.None;
+		}
+
+		public FixedString64Bytes(Unicode.Rune rune, int count = 1)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		internal FormatError Initialize(Unicode.Rune rune, int count = 1)
+		{
+			return FormatError.None;
+		}
+
+		internal unsafe FormatError Initialize(byte* srcBytes, int srcLength)
+		{
+			return FormatError.None;
+		}
+
+		public FixedString64Bytes(NativeText.ReadOnly other)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		public FixedString64Bytes([In][IsReadOnly] ref UnsafeText other)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		public int CompareTo(FixedString32Bytes other)
+		{
+			return 0;
+		}
+
+		public FixedString64Bytes([In][IsReadOnly] ref FixedString32Bytes other)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		internal FormatError Initialize([In][IsReadOnly] ref FixedString32Bytes other)
+		{
+			return FormatError.None;
+		}
+
+		public static bool operator ==([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString32Bytes b)
+		{
+			return false;
+		}
+
+		public static bool operator !=([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString32Bytes b)
+		{
+			return false;
+		}
+
+		public bool Equals(FixedString32Bytes other)
+		{
+			return false;
+		}
+
+		public int CompareTo(FixedString64Bytes other)
+		{
+			return 0;
+		}
+
+		public FixedString64Bytes([In][IsReadOnly] ref FixedString64Bytes other)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		internal FormatError Initialize([In][IsReadOnly] ref FixedString64Bytes other)
+		{
+			return FormatError.None;
+		}
+
+		public static bool operator ==([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString64Bytes b)
+		{
+			return false;
+		}
+
+		public static bool operator !=([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString64Bytes b)
+		{
+			return false;
+		}
+
+		public bool Equals(FixedString64Bytes other)
+		{
+			return false;
+		}
+
+		public int CompareTo(FixedString128Bytes other)
+		{
+			return 0;
+		}
+
+		public FixedString64Bytes([In][IsReadOnly] ref FixedString128Bytes other)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		internal FormatError Initialize([In][IsReadOnly] ref FixedString128Bytes other)
+		{
+			return FormatError.None;
+		}
+
+		public static bool operator ==([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString128Bytes b)
+		{
+			return false;
+		}
+
+		public static bool operator !=([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString128Bytes b)
+		{
+			return false;
+		}
+
+		public bool Equals(FixedString128Bytes other)
+		{
+			return false;
+		}
+
+		public static implicit operator FixedString128Bytes([In][IsReadOnly] ref FixedString64Bytes fs)
+		{
+			return default(FixedString128Bytes);
+		}
+
+		public int CompareTo(FixedString512Bytes other)
+		{
+			return 0;
+		}
+
+		public FixedString64Bytes([In][IsReadOnly] ref FixedString512Bytes other)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		internal FormatError Initialize([In][IsReadOnly] ref FixedString512Bytes other)
+		{
+			return FormatError.None;
+		}
+
+		public static bool operator ==([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString512Bytes b)
+		{
+			return false;
+		}
+
+		public static bool operator !=([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString512Bytes b)
+		{
+			return false;
+		}
+
+		public bool Equals(FixedString512Bytes other)
+		{
+			return false;
+		}
+
+		public static implicit operator FixedString512Bytes([In][IsReadOnly] ref FixedString64Bytes fs)
+		{
+			return default(FixedString512Bytes);
+		}
+
+		public int CompareTo(FixedString4096Bytes other)
+		{
+			return 0;
+		}
+
+		public FixedString64Bytes([In][IsReadOnly] ref FixedString4096Bytes other)
+		{
+			utf8LengthInBytes = 0;
+			bytes = default(FixedBytes62);
+		}
+
+		internal FormatError Initialize([In][IsReadOnly] ref FixedString4096Bytes other)
+		{
+			return FormatError.None;
+		}
+
+		public static bool operator ==([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString4096Bytes b)
+		{
+			return false;
+		}
+
+		public static bool operator !=([In][IsReadOnly] ref FixedString64Bytes a, [In][IsReadOnly] ref FixedString4096Bytes b)
+		{
+			return false;
+		}
+
+		public bool Equals(FixedString4096Bytes other)
+		{
+			return false;
+		}
+
+		public static implicit operator FixedString4096Bytes([In][IsReadOnly] ref FixedString64Bytes fs)
+		{
+			return default(FixedString4096Bytes);
+		}
+
+		[ExcludeFromBurstCompatTesting("Takes managed string")]
+		public static bool operator ==([In][IsReadOnly] ref FixedString64Bytes a, string b)
+		{
+			return false;
+		}
+
+		[ExcludeFromBurstCompatTesting("Takes managed string")]
+		public static bool operator !=([In][IsReadOnly] ref FixedString64Bytes a, string b)
+		{
+			return false;
+		}
+
+		[ExcludeFromBurstCompatTesting("Takes managed string")]
+		public static implicit operator FixedString64Bytes(string b)
+		{
+			return default(FixedString64Bytes);
+		}
+
+		[ExcludeFromBurstCompatTesting("Returns managed string")]
+		public override string ToString()
+		{
+			return null;
+		}
+
+		public override int GetHashCode()
+		{
+			return 0;
+		}
+
+		[ExcludeFromBurstCompatTesting("Takes managed object")]
+		public override bool Equals(object obj)
+		{
+			return false;
+		}
+
+		[MethodImpl(MethodImplOptions.AggressiveInlining)]
+		[IsReadOnly]
+		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
+		[Conditional("UNITY_DOTS_DEBUG")]
+		private void CheckIndexInRange(int index)
+		{
+		}
+
+		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
+		[Conditional("UNITY_DOTS_DEBUG")]
+		private void CheckLengthInRange(int length)
+		{
+		}
+
+		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
+		[Conditional("UNITY_DOTS_DEBUG")]
+		private void CheckCapacityInRange(int capacity)
+		{
+		}
+
+		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
+		[Conditional("UNITY_DOTS_DEBUG")]
+		private static void CheckCopyError(CopyError error, string source)
+		{
+		}
+
+		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
+		[Conditional("UNITY_DOTS_DEBUG")]
+		private static void CheckFormatError(FormatError error)
+		{
+		}
+	}
+}

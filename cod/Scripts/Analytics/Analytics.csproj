@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{A1C82334-F43C-4D27-BD27-B38ADE96BE0C}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Analytics</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Text.Json">
+      <HintPath>E:\git\Rob\cod\Assemblies\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Analytics">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Analytics.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Utility">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Utility.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Analytics\AnalyticsColumn.cs" />
+    <Compile Include="Analytics\AnalyticsJsonContext.cs" />
+    <Compile Include="Analytics\AnalyticsRequest.cs" />
+    <Compile Include="Analytics\ClientEvents\ClientEventAnalyticsRequest.cs" />
+    <Compile Include="Analytics\ClientEvents\ClientEventLabel.cs" />
+    <Compile Include="Analytics\ClientEvents\ClientEventTag.cs" />
+    <Compile Include="Analytics\Converters\ClientEventLabelConverter.cs" />
+    <Compile Include="Analytics\Converters\NullAsEmptyStringConverter.cs" />
+    <Compile Include="Analytics\Converters\ShortestFloatConverter.cs" />
+    <Compile Include="Analytics\DevToDevAnalytics.cs" />
+    <Compile Include="Analytics\GameStart\GameStartAnalyticsRequest.cs" />
+    <Compile Include="Analytics\GameStart\GameStartErrorAnalyticsRequest.cs" />
+    <Compile Include="Analytics\GameStart\GameStartLoadBattleAnalyticsRequest.cs" />
+    <Compile Include="Analytics\GameStart\GameStartStep.cs" />
+    <Compile Include="Analytics\HttpSink.cs" />
+    <Compile Include="Analytics\Network\HttpConnectionId.cs" />
+    <Compile Include="Analytics\Network\HttpNetworkConnectAnalyticsRequest.cs" />
+    <Compile Include="Analytics\Network\HttpNetworkConnectErrorAnalyticsRequest.cs" />
+    <Compile Include="Analytics\Network\NetworkAnalyticsConfig.cs" />
+    <Compile Include="Analytics\Network\UdpNetworkConnectAnalyticsRequest.cs" />
+    <Compile Include="Analytics\Network\UdpNetworkConnectErrorAnalyticsRequest.cs" />
+    <Compile Include="Analytics\Performance\BattleFrequentDisconnectsPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\BattleInputsDeliveryPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\BattleReplicationPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\ChangeScenePerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\ChangeSceneStartPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\DeviceInfoPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\EosProductUserIdPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\GraphicsSettingsPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\LocationFpsPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\NetworkPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\SpawnFpsPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\SpawnMemoryPerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\StartGamePerformanceRequest.cs" />
+    <Compile Include="Analytics\Performance\WwisePerformanceRequest.cs" />
+    <Compile Include="Analytics\Providers\EmptyAnalyticsProvider.cs" />
+    <Compile Include="Analytics\Providers\FluentAnalyticsColumn.cs" />
+    <Compile Include="Analytics\Providers\FluentAnalyticsProvider.cs" />
+    <Compile Include="Analytics\Providers\FluentBatchAnalyticsProvider.cs" />
+    <Compile Include="Analytics\Providers\IAnalyticsProvider.cs" />
+    <Compile Include="Analytics\Providers\IFluentAnalyticsBatchProvider.cs" />
+    <Compile Include="Analytics\Providers\IFluentAnalyticsProvider.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

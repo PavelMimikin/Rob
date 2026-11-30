@@ -1,0 +1,11 @@
+namespace System.Reflection.Metadata
+{
+	internal enum SignatureKind : byte
+	{
+		Method = 0,
+		Field = 6,
+		LocalVariables = 7,
+		Property = 8,
+		MethodSpecification = 10
+	}
+}

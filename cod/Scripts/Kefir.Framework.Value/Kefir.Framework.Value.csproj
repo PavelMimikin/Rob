@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{9A7DD475-1BE0-4F13-A3A0-FAE6458FEA37}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Kefir.Framework.Value</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Framework\Value\Decoder\Decoder.cs" />
+    <Compile Include="Framework\Value\Decoder\IDecoder.cs" />
+    <Compile Include="Framework\Value\Extensions\ValueExtension.cs" />
+    <Compile Include="Framework\Value\Format\Format.cs" />
+    <Compile Include="Framework\Value\Format\IFormat.cs" />
+    <Compile Include="Framework\Value\Stream\IStream.cs" />
+    <Compile Include="Framework\Value\Values\BoolValue.cs" />
+    <Compile Include="Framework\Value\Values\ByteArrayValue.cs" />
+    <Compile Include="Framework\Value\Values\ByteValue.cs" />
+    <Compile Include="Framework\Value\Values\CompositeValue.cs" />
+    <Compile Include="Framework\Value\Values\DictionaryValue.cs" />
+    <Compile Include="Framework\Value\Values\DoubleValue.cs" />
+    <Compile Include="Framework\Value\Values\EquatableValue.cs" />
+    <Compile Include="Framework\Value\Values\FloatValue.cs" />
+    <Compile Include="Framework\Value\Values\FormattableValue.cs" />
+    <Compile Include="Framework\Value\Values\IntValue.cs" />
+    <Compile Include="Framework\Value\Values\IValue.cs" />
+    <Compile Include="Framework\Value\Values\KeyValueCollectionValue.cs" />
+    <Compile Include="Framework\Value\Values\ListValue.cs" />
+    <Compile Include="Framework\Value\Values\LongValue.cs" />
+    <Compile Include="Framework\Value\Values\MapValue.cs" />
+    <Compile Include="Framework\Value\Values\NullValue.cs" />
+    <Compile Include="Framework\Value\Values\PrimitiveValue.cs" />
+    <Compile Include="Framework\Value\Values\ShortValue.cs" />
+    <Compile Include="Framework\Value\Values\StringValue.cs" />
+    <Compile Include="Framework\Value\Values\StructValue.cs" />
+    <Compile Include="Framework\Value\Values\Value.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

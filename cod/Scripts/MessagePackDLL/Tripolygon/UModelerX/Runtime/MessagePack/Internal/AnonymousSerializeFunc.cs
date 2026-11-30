@@ -1,0 +1,4 @@
+namespace Tripolygon.UModelerX.Runtime.MessagePack.Internal
+{
+	internal delegate int AnonymousSerializeFunc<T>(byte[][] stringByteKeysField, object[] customFormatters, ref byte[] bytes, int offset, T value, IFormatterResolver resolver);
+}

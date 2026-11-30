@@ -1,0 +1,18 @@
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using Models.Physics.Shapes.Data.Hull;
+using Unity.Mathematics;
+
+namespace Models.Physics.Shapes.Hull.Factory.Primitives
+{
+	public static class HullFactoryTriangle
+	{
+		public static void BuildTriangleHull(ref HullShapeData hull, [In][IsReadOnly] ref float3 a, [In][IsReadOnly] ref float3 b, [In][IsReadOnly] ref float3 c)
+		{
+		}
+
+		private static void AssertTriangleParams([In][IsReadOnly] ref float3 a, [In][IsReadOnly] ref float3 b, [In][IsReadOnly] ref float3 c)
+		{
+		}
+	}
+}

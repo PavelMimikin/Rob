@@ -1,0 +1,26 @@
+using System;
+
+namespace Epic.OnlineServices.RTC
+{
+	internal struct RoomBeforeJoinCallbackInfoInternal : ICallbackInfoInternal, IGettable<RoomBeforeJoinCallbackInfo>
+	{
+		private IntPtr m_ClientData;
+
+		private IntPtr m_LocalUserId;
+
+		private IntPtr m_RoomName;
+
+		public IntPtr ClientDataPointer
+		{
+			get
+			{
+				return (IntPtr)0;
+			}
+		}
+
+		public void Get(out RoomBeforeJoinCallbackInfo other)
+		{
+			other = default(RoomBeforeJoinCallbackInfo);
+		}
+	}
+}

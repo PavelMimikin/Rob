@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{F1FD623A-E800-43C7-81E8-59759DC721FC}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>AK.Wwise.Unity.API</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Ak3DAudioSinkCapabilities.cs" />
+    <Compile Include="Ak3dData.cs" />
+    <Compile Include="Ak3DPositionType.cs" />
+    <Compile Include="Ak3DSpatializationMode.cs" />
+    <Compile Include="AkAcousticSurface.cs" />
+    <Compile Include="AkAcousticSurfaceArray.cs" />
+    <Compile Include="AkActionOnEventType.cs" />
+    <Compile Include="AkAndroidSettings.cs" />
+    <Compile Include="AkAttenuationCurveType.cs" />
+    <Compile Include="AkAudioDeviceEvent.cs" />
+    <Compile Include="AkAudioDeviceState.cs" />
+    <Compile Include="AkAudioFormat.cs" />
+    <Compile Include="AkAudioInputManager.cs" />
+    <Compile Include="AkAudioInterruptionCallbackInfo.cs" />
+    <Compile Include="AkAudioObjectDestination.cs" />
+    <Compile Include="AkAudioSettings.cs" />
+    <Compile Include="AkAudioSourceChangeCallbackInfo.cs" />
+    <Compile Include="AkAuxSendArray.cs" />
+    <Compile Include="AkAuxSendValue.cs" />
+    <Compile Include="AkBankCallbackInfo.cs" />
+    <Compile Include="AkBankContent.cs" />
+    <Compile Include="AkBankManager.cs" />
+    <Compile Include="AkBankTypeEnum.cs" />
+    <Compile Include="AkBaseArray.cs" />
+    <Compile Include="AkBasePathGetter.cs" />
+    <Compile Include="AkBasePlatformSettings.cs" />
+    <Compile Include="AkBehavioralPositioningData.cs" />
+    <Compile Include="AkCallbackCategory.cs" />
+    <Compile Include="AkCallbackInfo.cs" />
+    <Compile Include="AkCallbackManager.cs" />
+    <Compile Include="AkCallbackSerializer.cs" />
+    <Compile Include="AkCallbackType.cs" />
+    <Compile Include="AkChannelConfig.cs" />
+    <Compile Include="AkChannelConfigType.cs" />
+    <Compile Include="AkChannelEmitter.cs" />
+    <Compile Include="AkChannelEmitterArray.cs" />
+    <Compile Include="AkChannelOrdering.cs" />
+    <Compile Include="AkCommonAdvancedSettings.cs" />
+    <Compile Include="AkCommonCommSettings.cs" />
+    <Compile Include="AkCommonOutputSettings.cs" />
+    <Compile Include="AkCommonPlatformSettings.cs" />
+    <Compile Include="AkCommonUserSettings.cs" />
+    <Compile Include="AkCommunicationSettings.cs" />
+    <Compile Include="AkConnectionType.cs" />
+    <Compile Include="AkCurveInterpolation.cs" />
+    <Compile Include="AkDeviceDescription.cs" />
+    <Compile Include="AkDeviceDescriptionArray.cs" />
+    <Compile Include="AkDeviceSettings.cs" />
+    <Compile Include="AkDiffractionPathInfo.cs" />
+    <Compile Include="AkDiffractionPathInfoArray.cs" />
+    <Compile Include="AkDurationCallbackInfo.cs" />
+    <Compile Include="AkDynamicSequenceItemCallbackInfo.cs" />
+    <Compile Include="AkDynamicSequenceOp.cs" />
+    <Compile Include="AkDynamicSequenceSelectCallbackInfo.cs" />
+    <Compile Include="AkDynamicSequenceType.cs" />
+    <Compile Include="AkEngineRenderingMode.cs" />
+    <Compile Include="AkEnumFlagAttribute.cs" />
+    <Compile Include="AkEventCallbackInfo.cs" />
+    <Compile Include="AkExtent.cs" />
+    <Compile Include="AkExternalSourceInfo.cs" />
+    <Compile Include="AkExternalSourceInfoArray.cs" />
+    <Compile Include="AkFloorPlane.cs" />
+    <Compile Include="AkGeometryInstanceParams.cs" />
+    <Compile Include="AkGlobalCallbackLocation.cs" />
+    <Compile Include="AkGroupType.cs" />
+    <Compile Include="AkImageSourceParams.cs" />
+    <Compile Include="AkImageSourceSettings.cs" />
+    <Compile Include="AkInitializationSettings.cs" />
+    <Compile Include="AkInitSettings.cs" />
+    <Compile Include="AkiOSSettings.cs" />
+    <Compile Include="AkIterator.cs" />
+    <Compile Include="AkListenerOp.cs" />
+    <Compile Include="AkLogger.cs" />
+    <Compile Include="AkMacSettings.cs" />
+    <Compile Include="AkMarkerCallbackInfo.cs" />
+    <Compile Include="AkMeteringFlags.cs" />
+    <Compile Include="AkMIDICC.cs" />
+    <Compile Include="AkMIDICcTypes.cs" />
+    <Compile Include="AkMIDIChannelAftertouch.cs" />
+    <Compile Include="AkMIDIEvent.cs" />
+    <Compile Include="AkMIDIEventCallbackInfo.cs" />
+    <Compile Include="AkMIDIEventTypes.cs" />
+    <Compile Include="AkMIDIGen.cs" />
+    <Compile Include="AkMIDINote.cs" />
+    <Compile Include="AkMIDINoteAftertouch.cs" />
+    <Compile Include="AkMIDIPitchbend.cs" />
+    <Compile Include="AkMIDIPost.cs" />
+    <Compile Include="AkMIDIPostArray.cs" />
+    <Compile Include="AkMIDIProgramChange.cs" />
+    <Compile Include="AkMIDIWwiseCmd.cs" />
+    <Compile Include="AkMonitorErrorCode.cs" />
+    <Compile Include="AkMonitorErrorLevel.cs" />
+    <Compile Include="AkMonitoringCallbackInfo.cs" />
+    <Compile Include="AkMotionDeviceData.cs" />
+    <Compile Include="AkMotionDeviceType.cs" />
+    <Compile Include="AkMotionInputProfile.cs" />
+    <Compile Include="AkMultiPositionType.cs" />
+    <Compile Include="AkMusicPlaylistCallbackInfo.cs" />
+    <Compile Include="AkMusicSyncCallbackInfo.cs" />
+    <Compile Include="AkObjectInfo.cs" />
+    <Compile Include="AkObjectInfoArray.cs" />
+    <Compile Include="AkObstructionOcclusionValues.cs" />
+    <Compile Include="AkObstructionOcclusionValuesArray.cs" />
+    <Compile Include="AkOutputDeviceInfo.cs" />
+    <Compile Include="AkOutputSettings.cs" />
+    <Compile Include="AkPanningRule.cs" />
+    <Compile Include="AkPlatformInitSettings.cs" />
+    <Compile Include="AkPlaylist.cs" />
+    <Compile Include="AkPlaylistArray.cs" />
+    <Compile Include="AkPlaylistItem.cs" />
+    <Compile Include="AkPluginType.cs" />
+    <Compile Include="AkPositionArray.cs" />
+    <Compile Include="AkPositioningData.cs" />
+    <Compile Include="AkPositioningInfo.cs" />
+    <Compile Include="AkPreparationType.cs" />
+    <Compile Include="AkQueryRTPCValue.cs" />
+    <Compile Include="AkRamp.cs" />
+    <Compile Include="AkReflectionPathInfo.cs" />
+    <Compile Include="AkReflectionPathInfoArray.cs" />
+    <Compile Include="AkResourceMonitorDataSummary.cs" />
+    <Compile Include="AKRESULT.cs" />
+    <Compile Include="AkRoomDistanceBehavior.cs" />
+    <Compile Include="AkRoomParams.cs" />
+    <Compile Include="AkSegmentInfo.cs" />
+    <Compile Include="AkSerializedCallbackHeader.cs" />
+    <Compile Include="AkSetPositionFlags.cs" />
+    <Compile Include="AkShowOnlyAttribute.cs" />
+    <Compile Include="AkSoundEngine.cs" />
+    <Compile Include="AkSoundEngineInitialization.cs" />
+    <Compile Include="AkSourceSettings.cs" />
+    <Compile Include="AkSourceSettingsArray.cs" />
+    <Compile Include="AkSpatialAudioInitSettings.cs" />
+    <Compile Include="AkSpeakerPanningType.cs" />
+    <Compile Include="AkStdMovePolicy.cs" />
+    <Compile Include="AkStreamMgrSettings.cs" />
+    <Compile Include="AkThreadProperties.cs" />
+    <Compile Include="AkTransform.cs" />
+    <Compile Include="AkTransmissionOperation.cs" />
+    <Compile Include="AkTriangle.cs" />
+    <Compile Include="AkTriangleArray.cs" />
+    <Compile Include="AkTrivialStdMovePolicy.cs" />
+    <Compile Include="AkUnitySoundEngine.cs" />
+    <Compile Include="AkUnitySoundEngineInitialization.cs" />
+    <Compile Include="AkUnitySoundEnginePINVOKE.cs" />
+    <Compile Include="AkVector.cs" />
+    <Compile Include="AkVector64.cs" />
+    <Compile Include="AkVertex.cs" />
+    <Compile Include="AkVertexArray.cs" />
+    <Compile Include="AkWindowsSettings.cs" />
+    <Compile Include="AkWorldTransform.cs" />
+    <Compile Include="AkWwiseInitializationSettings.cs" />
+    <Compile Include="MonitorErrorInfo.cs" />
+    <Compile Include="MsgContext.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

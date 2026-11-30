@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{707ACD67-FEF9-4F96-84D0-F3E15503AA86}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Cinemachine</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.DirectorModule" />
+    <Reference Include="Unity.Timeline">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule" />
+    <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="Unity.InputSystem">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule" />
+    <Reference Include="Unity.Postprocessing.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Postprocessing.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule" />
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule" />
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CinemachineCameraOffset.cs" />
+    <Compile Include="CinemachineMixer.cs" />
+    <Compile Include="CinemachineRecomposer.cs" />
+    <Compile Include="CinemachineShot.cs" />
+    <Compile Include="CinemachineShotPlayable.cs" />
+    <Compile Include="CinemachineTouchInputMapper.cs" />
+    <Compile Include="CinemachineTrack.cs" />
+    <Compile Include="Cinemachine\AxisBase.cs" />
+    <Compile Include="Cinemachine\AxisState.cs" />
+    <Compile Include="Cinemachine\AxisStatePropertyAttribute.cs" />
+    <Compile Include="Cinemachine\BlendSourceVirtualCamera.cs" />
+    <Compile Include="Cinemachine\CameraState.cs" />
+    <Compile Include="Cinemachine\Cinemachine3rdPersonAim.cs" />
+    <Compile Include="Cinemachine\Cinemachine3rdPersonFollow.cs" />
+    <Compile Include="Cinemachine\CinemachineBasicMultiChannelPerlin.cs" />
+    <Compile Include="Cinemachine\CinemachineBlend.cs" />
+    <Compile Include="Cinemachine\CinemachineBlendDefinition.cs" />
+    <Compile Include="Cinemachine\CinemachineBlendDefinitionPropertyAttribute.cs" />
+    <Compile Include="Cinemachine\CinemachineBlenderSettings.cs" />
+    <Compile Include="Cinemachine\CinemachineBlendListCamera.cs" />
+    <Compile Include="Cinemachine\CinemachineBrain.cs" />
+    <Compile Include="Cinemachine\CinemachineClearShot.cs" />
+    <Compile Include="Cinemachine\CinemachineCollider.cs" />
+    <Compile Include="Cinemachine\CinemachineCollisionImpulseSource.cs" />
+    <Compile Include="Cinemachine\CinemachineComponentBase.cs" />
+    <Compile Include="Cinemachine\CinemachineComposer.cs" />
+    <Compile Include="Cinemachine\CinemachineConfiner.cs" />
+    <Compile Include="Cinemachine\CinemachineConfiner2D.cs" />
+    <Compile Include="Cinemachine\CinemachineCore.cs" />
+    <Compile Include="Cinemachine\CinemachineDollyCart.cs" />
+    <Compile Include="Cinemachine\CinemachineEmbeddedAssetPropertyAttribute.cs" />
+    <Compile Include="Cinemachine\CinemachineExtension.cs" />
+    <Compile Include="Cinemachine\CinemachineExternalCamera.cs" />
+    <Compile Include="Cinemachine\CinemachineFixedSignal.cs" />
+    <Compile Include="Cinemachine\CinemachineFollowZoom.cs" />
+    <Compile Include="Cinemachine\CinemachineFramingTransposer.cs" />
+    <Compile Include="Cinemachine\CinemachineFreeLook.cs" />
+    <Compile Include="Cinemachine\CinemachineGroupComposer.cs" />
+    <Compile Include="Cinemachine\CinemachineHardLockToTarget.cs" />
+    <Compile Include="Cinemachine\CinemachineHardLookAt.cs" />
+    <Compile Include="Cinemachine\CinemachineImpulseChannelPropertyAttribute.cs" />
+    <Compile Include="Cinemachine\CinemachineImpulseDefinition.cs" />
+    <Compile Include="Cinemachine\CinemachineImpulseDefinitionPropertyAttribute.cs" />
+    <Compile Include="Cinemachine\CinemachineImpulseEnvelopePropertyAttribute.cs" />
+    <Compile Include="Cinemachine\CinemachineImpulseListener.cs" />
+    <Compile Include="Cinemachine\CinemachineImpulseManager.cs" />
+    <Compile Include="Cinemachine\CinemachineImpulseSource.cs" />
+    <Compile Include="Cinemachine\CinemachineIndependentImpulseListener.cs" />
+    <Compile Include="Cinemachine\CinemachineInputAxisDriver.cs" />
+    <Compile Include="Cinemachine\CinemachineInputProvider.cs" />
+    <Compile Include="Cinemachine\CinemachineMixingCamera.cs" />
+    <Compile Include="Cinemachine\CinemachineOrbitalTransposer.cs" />
+    <Compile Include="Cinemachine\CinemachinePath.cs" />
+    <Compile Include="Cinemachine\CinemachinePathBase.cs" />
+    <Compile Include="Cinemachine\CinemachinePipeline.cs" />
+    <Compile Include="Cinemachine\CinemachinePixelPerfect.cs" />
+    <Compile Include="Cinemachine\CinemachinePOV.cs" />
+    <Compile Include="Cinemachine\CinemachineSameAsFollowTarget.cs" />
+    <Compile Include="Cinemachine\CinemachineSmoothPath.cs" />
+    <Compile Include="Cinemachine\CinemachineStateDrivenCamera.cs" />
+    <Compile Include="Cinemachine\CinemachineStoryboard.cs" />
+    <Compile Include="Cinemachine\CinemachineTargetGroup.cs" />
+    <Compile Include="Cinemachine\CinemachineTrackedDolly.cs" />
+    <Compile Include="Cinemachine\CinemachineTransposer.cs" />
+    <Compile Include="Cinemachine\CinemachineTriggerAction.cs" />
+    <Compile Include="Cinemachine\CinemachineVirtualCamera.cs" />
+    <Compile Include="Cinemachine\CinemachineVirtualCameraBase.cs" />
+    <Compile Include="Cinemachine\ClipperLib.cs" />
+    <Compile Include="Cinemachine\ConfinerOven.cs" />
+    <Compile Include="Cinemachine\Documentation.cs" />
+    <Compile Include="Cinemachine\DocumentationSortingAttribute.cs" />
+    <Compile Include="Cinemachine\GroupWeightManipulator.cs" />
+    <Compile Include="Cinemachine\ICameraOverrideStack.cs" />
+    <Compile Include="Cinemachine\ICinemachineCamera.cs" />
+    <Compile Include="Cinemachine\ICinemachineTargetGroup.cs" />
+    <Compile Include="Cinemachine\ISignalSource6D.cs" />
+    <Compile Include="Cinemachine\LensSettings.cs" />
+    <Compile Include="Cinemachine\LensSettingsPropertyAttribute.cs" />
+    <Compile Include="Cinemachine\NoiseSettings.cs" />
+    <Compile Include="Cinemachine\NoiseSettingsPropertyAttribute.cs" />
+    <Compile Include="Cinemachine\NoSaveDuringPlayAttribute.cs" />
+    <Compile Include="Cinemachine\OrbitalTransposerHeadingPropertyAttribute.cs" />
+    <Compile Include="Cinemachine\PostFX\CinemachinePostProcessing.cs" />
+    <Compile Include="Cinemachine\PostFX\CinemachineVolumeSettings.cs" />
+    <Compile Include="Cinemachine\RuntimeUtility.cs" />
+    <Compile Include="Cinemachine\SaveDuringPlayAttribute.cs" />
+    <Compile Include="Cinemachine\SignalSourceAsset.cs" />
+    <Compile Include="Cinemachine\StaticPointVirtualCamera.cs" />
+    <Compile Include="Cinemachine\TagFieldAttribute.cs" />
+    <Compile Include="Cinemachine\TargetPositionCache.cs" />
+    <Compile Include="Cinemachine\UpdateTracker.cs" />
+    <Compile Include="Cinemachine\Utility\CinemachineDebug.cs" />
+    <Compile Include="Cinemachine\Utility\Damper.cs" />
+    <Compile Include="Cinemachine\Utility\GaussianWindow1d.cs" />
+    <Compile Include="Cinemachine\Utility\GaussianWindow1D_CameraRotation.cs" />
+    <Compile Include="Cinemachine\Utility\GaussianWindow1D_Quaternion.cs" />
+    <Compile Include="Cinemachine\Utility\GaussianWindow1D_Vector3.cs" />
+    <Compile Include="Cinemachine\Utility\HeadingTracker.cs" />
+    <Compile Include="Cinemachine\Utility\PositionPredictor.cs" />
+    <Compile Include="Cinemachine\Utility\SplineHelpers.cs" />
+    <Compile Include="Cinemachine\Utility\UnityQuaternionExtensions.cs" />
+    <Compile Include="Cinemachine\Utility\UnityRectExtensions.cs" />
+    <Compile Include="Cinemachine\Utility\UnityVectorExtensions.cs" />
+    <Compile Include="Cinemachine\VcamTargetPropertyAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

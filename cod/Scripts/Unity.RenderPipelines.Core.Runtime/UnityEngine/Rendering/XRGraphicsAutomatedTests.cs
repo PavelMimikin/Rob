@@ -1,0 +1,23 @@
+using UnityEngine.Experimental.Rendering;
+
+namespace UnityEngine.Rendering
+{
+	public static class XRGraphicsAutomatedTests
+	{
+		public static bool running;
+
+		private static bool activatedFromCommandLine
+		{
+			get
+			{
+				return false;
+			}
+		}
+
+		public static bool enabled { get; set; }
+
+		internal static void OverrideLayout(XRLayout layout, Camera camera)
+		{
+		}
+	}
+}

@@ -1,0 +1,138 @@
+using System;
+using System.Collections.Generic;
+using System.Numerics;
+using System.Runtime.CompilerServices;
+using Models.Physics.PhysicsBodies;
+using Models.References.Interact;
+using Models.References.SecurityAlarm;
+using Models.Utils.EnumItem;
+using References.Attributes;
+
+namespace Models.References.SecurityPanel
+{
+	[BinarySerializable]
+	public class LocationPanelDescription : MyEnumItem
+	{
+		[CompilerGenerated]
+		private readonly int _003CEntityId_003Ek__BackingField;
+
+		[CompilerGenerated]
+		private readonly Func<SecurityPanelDescription> _003CPanelDescriptionFunc_003Ek__BackingField;
+
+		[CompilerGenerated]
+		private readonly Vector3 _003CPosition_003Ek__BackingField;
+
+		[CompilerGenerated]
+		private readonly Quaternion _003COrientation_003Ek__BackingField;
+
+		[CompilerGenerated]
+		private readonly Vector3 _003CInteractPoint_003Ek__BackingField;
+
+		[CompilerGenerated]
+		private readonly InteractDescription _003CInteractDescription_003Ek__BackingField;
+
+		[CompilerGenerated]
+		private readonly HashSet<PhysicsBodyId> _003CInteractIgnoreStaticBodies_003Ek__BackingField;
+
+		[CompilerGenerated]
+		private readonly Func<LocationSecurityAlarmDescription> _003CSecurityAlarmDescriptionFunc_003Ek__BackingField;
+
+		public int EntityId
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _003CEntityId_003Ek__BackingField;
+			}
+		}
+
+		public Func<SecurityPanelDescription> PanelDescriptionFunc
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _003CPanelDescriptionFunc_003Ek__BackingField;
+			}
+		}
+
+		public SecurityPanelDescription PanelDescription
+		{
+			get
+			{
+				return null;
+			}
+		}
+
+		public Vector3 Position
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _003CPosition_003Ek__BackingField;
+			}
+		}
+
+		public Quaternion Orientation
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _003COrientation_003Ek__BackingField;
+			}
+		}
+
+		public Vector3 InteractPoint
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _003CInteractPoint_003Ek__BackingField;
+			}
+		}
+
+		public InteractDescription InteractDescription
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _003CInteractDescription_003Ek__BackingField;
+			}
+		}
+
+		public HashSet<PhysicsBodyId> InteractIgnoreStaticBodies
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _003CInteractIgnoreStaticBodies_003Ek__BackingField;
+			}
+		}
+
+		public Func<LocationSecurityAlarmDescription> SecurityAlarmDescriptionFunc
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _003CSecurityAlarmDescriptionFunc_003Ek__BackingField;
+			}
+		}
+
+		public LocationSecurityAlarmDescription SecurityAlarmDescription
+		{
+			get
+			{
+				return null;
+			}
+		}
+
+		public LocationPanelDescription(string id, int index, int entityId, Func<SecurityPanelDescription> panelDescriptionFunc, Vector3 position, Quaternion orientation, Vector3 interactPoint, InteractDescription interactDescription, HashSet<PhysicsBodyId> interactIgnoreStaticBodies, Func<LocationSecurityAlarmDescription> securityAlarmDescriptionFunc)
+			: base(null, 0)
+		{
+		}
+
+		public static LocationPanelDescription New(string id, int index, int entityId, SecurityPanelDescription panelDescription, Vector3 position, Quaternion orientation, Vector3 interactPoint, InteractDescription interactDescription, HashSet<PhysicsBodyId> interactIgnoreStaticBodies, LocationSecurityAlarmDescription securityAlarmDescription)
+		{
+			return null;
+		}
+	}
+}

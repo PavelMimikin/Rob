@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{4EF706FB-E1E5-4BC0-8CD4-EDB09C90085E}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Game</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Global">
+      <HintPath>E:\git\Rob\cod\Assemblies\Global.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Content">
+      <HintPath>E:\git\Rob\cod\Assemblies\Content.dll</HintPath>
+    </Reference>
+    <Reference Include="MainMenu">
+      <HintPath>E:\git\Rob\cod\Assemblies\MainMenu.dll</HintPath>
+    </Reference>
+    <Reference Include="Battle">
+      <HintPath>E:\git\Rob\cod\Assemblies\Battle.dll</HintPath>
+    </Reference>
+    <Reference Include="Realm">
+      <HintPath>E:\git\Rob\cod\Assemblies\Realm.dll</HintPath>
+    </Reference>
+    <Reference Include="Client">
+      <HintPath>E:\git\Rob\cod\Assemblies\Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Network">
+      <HintPath>E:\git\Rob\cod\Assemblies\Network.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Localization">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Localization.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Models">
+      <HintPath>E:\git\Rob\cod\Assemblies\Models.dll</HintPath>
+    </Reference>
+    <Reference Include="Inputs">
+      <HintPath>E:\git\Rob\cod\Assemblies\Inputs.dll</HintPath>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Auth">
+      <HintPath>E:\git\Rob\cod\Assemblies\Auth.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Replication">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Replication.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Http">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Network.Client">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Network.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="EpicOnlineServices.Utils.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\EpicOnlineServices.Utils.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>E:\git\Rob\cod\Assemblies\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.ResourceManager">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.ResourceManager.dll</HintPath>
+    </Reference>
+    <Reference Include="EpicOnlineServices.SDK">
+      <HintPath>E:\git\Rob\cod\Assemblies\EpicOnlineServices.SDK.dll</HintPath>
+    </Reference>
+    <Reference Include="Analytics">
+      <HintPath>E:\git\Rob\cod\Assemblies\Analytics.dll</HintPath>
+    </Reference>
+    <Reference Include="UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Value">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Value.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Ecs">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Ecs.dll</HintPath>
+    </Reference>
+    <Reference Include="Sentry">
+      <HintPath>E:\git\Rob\cod\Assemblies\Sentry.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="SymbolicLinks">
+      <HintPath>E:\git\Rob\cod\Assemblies\SymbolicLinks.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="AK.Wwise.Unity.API.WwiseTypes">
+      <HintPath>E:\git\Rob\cod\Assemblies\AK.Wwise.Unity.API.WwiseTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="UiState">
+      <HintPath>E:\git\Rob\cod\Assemblies\UiState.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule" />
+    <Reference Include="UnityEngine.ParticleSystemModule" />
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Game\BuiltInModel.cs" />
+    <Compile Include="Game\BuiltInUpdater.cs" />
+    <Compile Include="Game\CanvasScalerView.cs" />
+    <Compile Include="Game\CanvasScalerViewDescription.cs" />
+    <Compile Include="Game\ClientBuildInspector\ClientBuildInspectorBinder.cs" />
+    <Compile Include="Game\ClientBuildInspector\ClientBuildInspectorReportCoder.cs" />
+    <Compile Include="Game\ClientBuildInspector\ClientBuildInspectorReportExtensions.cs" />
+    <Compile Include="Game\ClientBuildInspector\ClientBuildInspectorView.cs" />
+    <Compile Include="Game\ClientBuildInspector\GameStartReporter.cs" />
+    <Compile Include="Game\ClientBuildInspector\IClientBuildInspectorReporter.cs" />
+    <Compile Include="Game\ClientBuildInspector\PlayerInfoReporter.cs" />
+    <Compile Include="Game\ClientBuildInspector\UnityLogReporter.cs" />
+    <Compile Include="Game\Device\InputDeviceResolver.cs" />
+    <Compile Include="Game\ExitScreen\BanScreenView.cs" />
+    <Compile Include="Game\ExitScreen\ErrorScreenView.cs" />
+    <Compile Include="Game\ExitScreen\MaintenanceScreenView.cs" />
+    <Compile Include="Game\Game.cs" />
+    <Compile Include="Game\GameModel.cs" />
+    <Compile Include="Game\GameStartScreen\LoadingScreenView.cs" />
+    <Compile Include="Game\Global\Settings\GameSettingsProcessor.cs" />
+    <Compile Include="Game\Global\Sounds\LoadingSoundStatesUpdater.cs" />
+    <Compile Include="Game\HardwareWarningDialog\HardwareWarningDialogModel.cs" />
+    <Compile Include="Game\HardwareWarningDialog\HardwareWarningDialogUpdater.cs" />
+    <Compile Include="Game\HardwareWarningDialog\HardwareWarningDialogView.cs" />
+    <Compile Include="Game\HardwareWarningDialog\HardwareWarningInputActionUpdater.cs" />
+    <Compile Include="Game\IDevelopGameModel.cs" />
+    <Compile Include="Game\IServerAdapter.cs" />
+    <Compile Include="Game\MobileConnectionDialog\MobileConnectionDialogModel.cs" />
+    <Compile Include="Game\MobileConnectionDialog\MobileConnectionDialogView.cs" />
+    <Compile Include="Game\MobileConnectionDialog\MobileConnectionInputActionUpdater.cs" />
+    <Compile Include="Game\Network\BattleReadyForInitUpdater.cs" />
+    <Compile Include="Game\Network\CitySnapshotModel.cs" />
+    <Compile Include="Game\Network\ConnectionLostUpdater.cs" />
+    <Compile Include="Game\Network\MainMenuRegionRules.cs" />
+    <Compile Include="Game\Network\NetworkAnalyticsUpdater.cs" />
+    <Compile Include="Game\Network\NetworkCommandUpdater.cs" />
+    <Compile Include="Game\Network\NetworkStateSendMessageUpdater.cs" />
+    <Compile Include="Game\Network\NetworkStateUpdater.cs" />
+    <Compile Include="Game\Network\NetworkUpdater.cs" />
+    <Compile Include="Game\Network\ProxyAddressesRefreshUpdater.cs" />
+    <Compile Include="Game\Network\RegionSwitchProcessingUpdater.cs" />
+    <Compile Include="Game\Network\RegionUserConnectionInfoUpdater.cs" />
+    <Compile Include="Game\Network\RegionUserPartyModelUpdater.cs" />
+    <Compile Include="Game\Network\RegionUserRequestReceiverUpdater.cs" />
+    <Compile Include="Game\Network\ReplacedConnectionUpdater.cs" />
+    <Compile Include="Game\Network\SecurityViolationCheckUpdater.cs" />
+    <Compile Include="Game\Network\SendPlatformUpdater.cs" />
+    <Compile Include="Game\Network\UserBanCheckUpdater.cs" />
+    <Compile Include="Game\Network\UserInitUpdater.cs" />
+    <Compile Include="Game\Network\UserRequestReceiverUpdater.cs" />
+    <Compile Include="Game\Network\UserTimeModelUpdater.cs" />
+    <Compile Include="Game\PlatformDevice.cs" />
+    <Compile Include="Game\Playable\PlayableDirectorBinder.cs" />
+    <Compile Include="Game\ReconnectScreen\ReconnectDialogModel.cs" />
+    <Compile Include="Game\ReconnectScreen\ReconnectInputActionsUpdater.cs" />
+    <Compile Include="Game\ReconnectScreen\ReconnectScreenUpdater.cs" />
+    <Compile Include="Game\ReconnectScreen\ReconnectScreenView.cs" />
+    <Compile Include="Game\ReloadAddressablesDialog\ReloadAddressablesDialogModel.cs" />
+    <Compile Include="Game\ReloadAddressablesDialog\ReloadAddressablesDialogUpdater.cs" />
+    <Compile Include="Game\ReloadAddressablesDialog\ReloadAddressablesDialogView.cs" />
+    <Compile Include="Game\ReloadAddressablesDialog\ReloadAddressablesInputActionUpdater.cs" />
+    <Compile Include="Game\RemoteServerAdapter.cs" />
+    <Compile Include="Game\ScreenContent\BattleScreenContentConfig.cs" />
+    <Compile Include="Game\ScreenContent\BattleScreenLoadedContent.cs" />
+    <Compile Include="Game\ScreenContent\GlobalScreenLoadedContent.cs" />
+    <Compile Include="Game\ScreenContent\MainMenuScreenContentConfig.cs" />
+    <Compile Include="Game\ScreenContent\MainMenuScreenLoadedContent.cs" />
+    <Compile Include="Game\ScreenContent\RealmScreenContentConfig.cs" />
+    <Compile Include="Game\ScreenContent\RealmScreenLoadedContent.cs" />
+    <Compile Include="Game\ScreenContent\StartGameContentConfig.cs" />
+    <Compile Include="Game\ScreenContent\StartGameLoadedContent.cs" />
+    <Compile Include="Game\ScreenManager.cs" />
+    <Compile Include="Game\Screens\MainLogoScreen\LogoScreenView.cs" />
+    <Compile Include="Game\Screens\MaintenanceScreenUpdater.cs" />
+    <Compile Include="Game\Screens\MobileConnectionDialogUpdater.cs" />
+    <Compile Include="Game\Screens\ScreensUpdater.cs" />
+    <Compile Include="Game\Screens\SystemScreenFactory.cs" />
+    <Compile Include="Game\ServerConnectionContext.cs" />
+    <Compile Include="Game\Start\AuthorizationSetup.cs" />
+    <Compile Include="Game\Start\AuthorizeClientBuilder.cs" />
+    <Compile Include="Game\Start\BuiltInStartGameProcessor.cs" />
+    <Compile Include="Game\Start\CommandLineConfigProvider.cs" />
+    <Compile Include="Game\Start\ConfigParser.cs" />
+    <Compile Include="Game\Start\ConfigProvider.cs" />
+    <Compile Include="Game\Start\DevelopOptions.cs" />
+    <Compile Include="Game\Start\EmptyEosInitializer.cs" />
+    <Compile Include="Game\Start\EosInitializer.cs" />
+    <Compile Include="Game\Start\EosOptions.cs" />
+    <Compile Include="Game\Start\GameConfigDto.cs" />
+    <Compile Include="Game\Start\GameConfigJsonContext.cs" />
+    <Compile Include="Game\Start\GameErrorHandler.cs" />
+    <Compile Include="Game\Start\GameExceptionHandlersBinder.cs" />
+    <Compile Include="Game\Start\GameTokenProvider\DevelopTokenProvider.cs" />
+    <Compile Include="Game\Start\IConfigProvider.cs" />
+    <Compile Include="Game\Start\IEosInitializer.cs" />
+    <Compile Include="Game\Start\LoadingScreenViewUpdater.cs" />
+    <Compile Include="Game\Start\OfflineConfigProvider.cs" />
+    <Compile Include="Game\Start\Options.cs" />
+    <Compile Include="Game\Start\PlatformConfigDto.cs" />
+    <Compile Include="Game\Start\PreparedStartGameResult.cs" />
+    <Compile Include="Game\Start\ProxyConfigProvider.cs" />
+    <Compile Include="Game\Start\ReferencesProvider\IReferencesProvider.cs" />
+    <Compile Include="Game\Start\ReferencesProvider\LocalReferencesProvider.cs" />
+    <Compile Include="Game\Start\ReferencesProvider\RemoteReferencesProvider.cs" />
+    <Compile Include="Game\Start\RemoteContentDownloader.cs" />
+    <Compile Include="Game\Start\SaveSlotSelector.cs" />
+    <Compile Include="Game\Start\StartGameProcessor.cs" />
+    <Compile Include="Game\Start\StartLoadingModel.cs" />
+    <Compile Include="Game\Start\StartLoadingRules.cs" />
+    <Compile Include="Game\Start\StopSoundBeforeQuittingUpdater.cs" />
+    <Compile Include="Game\Start\UnityRuntimeSetup.cs" />
+    <Compile Include="Game\Start\VirtualActionsGlobalScreenControl.cs" />
+    <Compile Include="Game\UnityTextWriter.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Network\GameRequestUpdater.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Start\UnityEntry.cs" />
+    <Compile Include="Start\ViewContainer.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\FrameStatistic\CpuMainThreadMetric.cs" />
+    <Compile Include="Utils\FrameStatistic\CpuRenderThreadMetric.cs" />
+    <Compile Include="Utils\FrameStatistic\CpuTotalFrameTimeMetric.cs" />
+    <Compile Include="Utils\FrameStatistic\FloatBufferMetric.cs" />
+    <Compile Include="Utils\FrameStatistic\FpsMetric.cs" />
+    <Compile Include="Utils\FrameStatistic\FrameStatistic.cs" />
+    <Compile Include="Utils\FrameStatistic\GcAllocatedInFrameMetric.cs" />
+    <Compile Include="Utils\FrameStatistic\GcAllocationInFrameCountMetric.cs" />
+    <Compile Include="Utils\FrameStatistic\GpuFrameTimeMetric.cs" />
+    <Compile Include="Utils\FrameStatistic\GridTableDrawer.cs" />
+    <Compile Include="Utils\FrameStatistic\LogTableDrawer.cs" />
+    <Compile Include="Utils\FrameStatistic\MetricAggregation.cs" />
+    <Compile Include="Utils\FrameStatistic\MetricBase.cs" />
+    <Compile Include="Utils\FrameStatistic\ProfilerMetricBase.cs" />
+    <Compile Include="VirtualActions.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

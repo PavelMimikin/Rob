@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{AB89565D-6D88-4579-B281-FA9E2877548F}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>MeshCutoutTool</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Unity.Collections">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Burst.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\MeshTransformationTool\BorderVertex.cs" />
+    <Compile Include="Utils\MeshTransformationTool\BorderVertexComparer.cs" />
+    <Compile Include="Utils\MeshTransformationTool\Container.cs" />
+    <Compile Include="Utils\MeshTransformationTool\CutoutHandler.cs" />
+    <Compile Include="Utils\MeshTransformationTool\CutoutJob.cs" />
+    <Compile Include="Utils\MeshTransformationTool\DelayedCutoutJobContainer.cs" />
+    <Compile Include="Utils\MeshTransformationTool\ExecutionOptions.cs" />
+    <Compile Include="Utils\MeshTransformationTool\JobType.cs" />
+    <Compile Include="Utils\MeshTransformationTool\MathHelper.cs" />
+    <Compile Include="Utils\MeshTransformationTool\MeshIndices.cs" />
+    <Compile Include="Utils\MeshTransformationTool\MeshResult.cs" />
+    <Compile Include="Utils\MeshTransformationTool\MeshTransformationTool.cs" />
+    <Compile Include="Utils\MeshTransformationTool\MeshUtility.cs" />
+    <Compile Include="Utils\MeshTransformationTool\MeshVertices.cs" />
+    <Compile Include="Utils\MeshTransformationTool\Obb.cs" />
+    <Compile Include="Utils\MeshTransformationTool\Ref.cs" />
+    <Compile Include="Utils\MeshTransformationTool\SimplificationOptions.cs" />
+    <Compile Include="Utils\MeshTransformationTool\SimplifyHandler.cs" />
+    <Compile Include="Utils\MeshTransformationTool\SimplifyJob.cs" />
+    <Compile Include="Utils\MeshTransformationTool\Simplify\DelayedSimplifyJobContainer.cs" />
+    <Compile Include="Utils\MeshTransformationTool\Submesh.cs" />
+    <Compile Include="Utils\MeshTransformationTool\SymmetricMatrix.cs" />
+    <Compile Include="Utils\MeshTransformationTool\Triangle.cs" />
+    <Compile Include="Utils\MeshTransformationTool\UVChannels.cs" />
+    <Compile Include="Utils\MeshTransformationTool\Vector3d.cs" />
+    <Compile Include="Utils\MeshTransformationTool\Vertex.cs" />
+    <Compile Include="__JobReflectionRegistrationOutput__17549995511069365752.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

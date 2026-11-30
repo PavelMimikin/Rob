@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{497C5A52-0FBC-4D6F-AC6E-CEF9571069C1}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Core</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Kefir.Framework.Value">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Value.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Replication">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Replication.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>E:\git\Rob\cod\Assemblies\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="Models">
+      <HintPath>E:\git\Rob\cod\Assemblies\Models.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Core\Collections\BidirectionalDictionary.cs" />
+    <Compile Include="Core\Collections\CircularBuffer.cs" />
+    <Compile Include="Core\CursorLockKey.cs" />
+    <Compile Include="Core\CursorLockModel.cs" />
+    <Compile Include="Core\DataValues.cs" />
+    <Compile Include="Core\DeviceIdDataStorage.cs" />
+    <Compile Include="Core\EnumExtension.cs" />
+    <Compile Include="Core\EnumValue.cs" />
+    <Compile Include="Core\EnumViewDescription.cs" />
+    <Compile Include="Core\EnumViewDescriptions.cs" />
+    <Compile Include="Core\EnumViewDescriptionsProperty.cs" />
+    <Compile Include="Core\EventBus\SoundEventBus.cs" />
+    <Compile Include="Core\Extensions.cs" />
+    <Compile Include="Core\Formats.cs" />
+    <Compile Include="Core\IdentifiedProperty.cs" />
+    <Compile Include="Core\IdentifiedViewDescription.cs" />
+    <Compile Include="Core\IDeviceIdDataStorage.cs" />
+    <Compile Include="Core\IO\Directory.cs" />
+    <Compile Include="Core\IO\File.cs" />
+    <Compile Include="Core\IO\IDirectory.cs" />
+    <Compile Include="Core\IO\IFile.cs" />
+    <Compile Include="Core\IRegisterDisposable.cs" />
+    <Compile Include="Core\IScheduler.cs" />
+    <Compile Include="Core\JsonFormat.cs" />
+    <Compile Include="Core\JsonValueStream.cs" />
+    <Compile Include="Core\LayerId.cs" />
+    <Compile Include="Core\Pool\UpdaterPool.cs" />
+    <Compile Include="Core\Pool\UpdaterPoolItem.cs" />
+    <Compile Include="Core\PropertySet.cs" />
+    <Compile Include="Core\PropertySetIdentified.cs" />
+    <Compile Include="Core\RegisterDisposable.cs" />
+    <Compile Include="Core\Scheduler.cs" />
+    <Compile Include="Core\SchedulerExtensions.cs" />
+    <Compile Include="Core\ShaderId.cs" />
+    <Compile Include="Core\Tags.cs" />
+    <Compile Include="Core\TimelineList.cs" />
+    <Compile Include="Core\Updater\CompositeUpdater.cs" />
+    <Compile Include="Core\Updater\CompositeUpdaterExtension.cs" />
+    <Compile Include="Core\Updater\IDisposableUpdater.cs" />
+    <Compile Include="Core\Updater\IStoppedUpdater.cs" />
+    <Compile Include="Core\Updater\IUpdater.cs" />
+    <Compile Include="Core\Updater\StoppedUpdaterExtension.cs" />
+    <Compile Include="Core\UriExtensions.cs" />
+    <Compile Include="Core\ViewDescriptions.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\Builder\Scripts\Editor\Other\HitTypeValue.cs" />
+    <Compile Include="Utils\Builder\Scripts\Editor\Other\SurfaceTypeValue.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

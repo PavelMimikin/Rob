@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{61E88E8A-2730-47FD-B02E-D24B7E9F603A}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>InstancedRenderer</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Unity.Mathematics">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Geometry">
+      <HintPath>E:\git\Rob\cod\Assemblies\Geometry.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Burst.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\InstancedRendering\Basic\InstancedBatch.cs" />
+    <Compile Include="Utils\InstancedRendering\Basic\InstancedRenderer.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\Instance.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\InstancedPrototype.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\InstancedPrototypeLod.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\InstancedPrototypeLodSettings.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\InstanceDrawData.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\InstancedRendererData.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\InstancedRendererIndirectData.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\InstancesPerPrototype.cs" />
+    <Compile Include="Utils\InstancedRendering\Data\LodSpan.cs" />
+    <Compile Include="Utils\InstancedRendering\Indirect\InstancedIndirectBatch.cs" />
+    <Compile Include="Utils\InstancedRendering\Indirect\InstancedIndirectPackedMatrix.cs" />
+    <Compile Include="Utils\InstancedRendering\Indirect\InstancedMeshProperties.cs" />
+    <Compile Include="Utils\InstancedRendering\Indirect\InstancedRendererIndirect.cs" />
+    <Compile Include="Utils\InstancedRendering\InstancedRendererBase.cs" />
+    <Compile Include="Utils\InstancedRendering\InstancedRendererFactory.cs" />
+    <Compile Include="Utils\InstancedRendering\InstancedRendererUtils.cs" />
+    <Compile Include="Utils\InstancedRendering\SharedJobs\ClearCountsJob.cs" />
+    <Compile Include="Utils\InstancedRendering\SharedJobs\InstancesCullingFrustumCountingJob.cs" />
+    <Compile Include="Utils\InstancedRendering\SharedJobs\PrefixSumJob.cs" />
+    <Compile Include="Utils\InstancedRendering\SharedJobs\SortFrontToBackJob.cs" />
+    <Compile Include="Utils\InstancedRendering\SharedJobs\WriteInstancesJob.cs" />
+    <Compile Include="__JobReflectionRegistrationOutput__4869089457657288119.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

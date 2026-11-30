@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{410CCA52-1719-4309-95F3-C6557F7B0525}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>WaterSystem</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Geometry">
+      <HintPath>E:\git\Rob\cod\Assemblies\Geometry.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Burst.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\Data\BasicWaves.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\Data\FoamSettings.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\Data\WaterQualityPreset.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\Data\WaterSettings.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\Data\WaterShaderQuality.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\Data\Wave.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\RendererFeature\WaterFFTPass.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\RendererFeature\WaterFFTRendererFeature.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\WaterFFTEqualizerPreset.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\WaterFFTLocalWavesPreset.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\WaterFFTModuleSettings.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\WaterFFTRuntimeData.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\WaterFFTShaderConstantsCommon.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\WaterFFTShaderConstantsFFTCompute.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\WaterFFTShaderConstantsGlobal.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\FFT\WaterFFTSpectrumParams.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\Jobs\WaterQuadTreeCulling.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\Jobs\WaterQuadTreeNodeRenderData.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\WaterQuadTreeData.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\WaterQuadTreeMeshes.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\WaterQuadTreeNode.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\WaterQuadTreeQualitySettings.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\WaterQuadTreeRenderBatch.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\WaterQuadTreeRenderer.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\QuadTree\WaterQuadTreeSettings.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\TopDownTextures\WaterTopDownTexturesData.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\WaterController.cs" />
+    <Compile Include="Utils\Builder\Content\Water\Scripts\WaterShaderConstants.cs" />
+    <Compile Include="WaterFFTSwellPreset.cs" />
+    <Compile Include="__JobReflectionRegistrationOutput__5323591777538244679.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

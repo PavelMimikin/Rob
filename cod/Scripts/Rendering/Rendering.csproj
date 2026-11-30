@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{4FDA1AD5-8399-4D76-BBD2-9F6351972FFA}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Rendering</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Unity.Mathematics">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="OccaSoftware.MotionBlur.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\OccaSoftware.MotionBlur.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="LODGroupQuality">
+      <HintPath>E:\git\Rob\cod\Assemblies\LODGroupQuality.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Game\Rendering\BlindedEffect\BlindedEffect.cs" />
+    <Compile Include="Game\Rendering\BlindedEffect\BlindedPass.cs" />
+    <Compile Include="Game\Rendering\BlindedEffect\BlindedRendererFeature.cs" />
+    <Compile Include="Game\Rendering\BlindedEffect\BlindingPropertiesRuntime.cs" />
+    <Compile Include="Game\Rendering\BlindedEffect\BlindingSettings.cs" />
+    <Compile Include="Game\Rendering\BlindedEffect\Compression.cs" />
+    <Compile Include="Game\Rendering\CloudsShadow\CloudsShadowRenderFeature.cs" />
+    <Compile Include="Game\Rendering\CloudsShadow\CloudsShadowRenderPass.cs" />
+    <Compile Include="Game\Rendering\CopySceneColor\CopySceneColorRenderFeature.cs" />
+    <Compile Include="Game\Rendering\CopySceneColor\CopySceneColorRenderPass.cs" />
+    <Compile Include="Game\Rendering\GrassEffects\GrassEffectFeature.cs" />
+    <Compile Include="Game\Rendering\GrassEffects\GrassEffectGridPass.cs" />
+    <Compile Include="Game\Rendering\GrassEffects\GrassEffectShaderConstants.cs" />
+    <Compile Include="Game\Rendering\OutZones\OutZonesRendererFeature.cs" />
+    <Compile Include="Game\Rendering\OutZones\OutZonesRenderPass.cs" />
+    <Compile Include="Game\Rendering\OutZones\OutZonesStencilView.cs" />
+    <Compile Include="Game\Rendering\OutZones\OutZonesStencilViewHolder.cs" />
+    <Compile Include="Game\Rendering\OutZones\OutZonesVolumeComponent.cs" />
+    <Compile Include="Game\Rendering\RenderFeaturesNames.cs" />
+    <Compile Include="Game\Rendering\SceneTextureProvider\SceneTextureProviderRenderFeature.cs" />
+    <Compile Include="Game\Rendering\SceneTextureProvider\SceneTextureProviderRenderPass.cs" />
+    <Compile Include="Game\Rendering\SceneTextureProvider\SceneTextureReceiver.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\EmitterRuntimeData.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\EmitterSdfData.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFEffectsContextItem.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFEffectsFeature.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFEffectsGridPass.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFEffectShaderConstants.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFEffectsSupport.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFEffectType.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFEffectView.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFs\BoxSdf.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFs\CapsuleSdf.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFs\CylinderSdf.cs" />
+    <Compile Include="Game\Rendering\SDFEffects\SDFs\SphereSdf.cs" />
+    <Compile Include="Game\Rendering\ShadowResolutionExtended.cs" />
+    <Compile Include="Game\Rendering\ShadowsQualityPreset.cs" />
+    <Compile Include="Game\Rendering\SmokeScreenEffect\SmokeScreenEffect.cs" />
+    <Compile Include="Game\Rendering\SmokeScreenEffect\SmokeScreenFeature.cs" />
+    <Compile Include="Game\Rendering\SmokeScreenEffect\SmokeScreenPass.cs" />
+    <Compile Include="Game\Rendering\SmokeScreenEffect\SmokeScreenPropertiesRuntime.cs" />
+    <Compile Include="Game\Rendering\SmokeScreenEffect\SmokeScreenSettings.cs" />
+    <Compile Include="Game\Rendering\TransparentMotionVectors\TransparentDepthPostpassPass.cs" />
+    <Compile Include="Game\Rendering\TransparentMotionVectors\TransparentMotionVectorsFeature.cs" />
+    <Compile Include="Game\Rendering\TransparentMotionVectors\TransparentMotionVectorsPass.cs" />
+    <Compile Include="Game\Rendering\UIBlur\UIBlurReceiver.cs" />
+    <Compile Include="Game\Rendering\UIBlur\UIBlurReceiverCounterContainer.cs" />
+    <Compile Include="Game\Rendering\UIBlur\UIBlurRenderFeature.cs" />
+    <Compile Include="Game\Rendering\UIBlur\UIBlurRenderPass.cs" />
+    <Compile Include="Game\Rendering\URPExtensions.cs" />
+    <Compile Include="Game\Rendering\WaterEffects\WaterEffectsFeature.cs" />
+    <Compile Include="Game\Rendering\WaterEffects\WaterEffectsReceiver.cs" />
+    <Compile Include="Game\Rendering\WaterEffects\WaterEffectsSettings.cs" />
+    <Compile Include="Game\Rendering\WaterEffects\WaterEffectsShaderConstants.cs" />
+    <Compile Include="Game\Rendering\WaterEffects\WaterEffectsSimulationPass.cs" />
+    <Compile Include="Game\Rendering\WaterRendererFeature\WaterDepthOnlyPass.cs" />
+    <Compile Include="Game\Rendering\WaterRendererFeature\WaterRendererFeature.cs" />
+    <Compile Include="Game\Rendering\WaterRendererFeature\WaterShadingPass.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,14 @@
+using Models.Utils.EnumItem;
+using References.Attributes;
+
+namespace Models.References.Clan
+{
+	[BinarySerializable]
+	public class ClanEmblemDescription : MyEnumItem
+	{
+		public ClanEmblemDescription(string id, int index)
+			: base(null, 0)
+		{
+		}
+	}
+}

@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{544DD102-E9B3-4E53-986E-4B4890FC484C}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>UI</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Models">
+      <HintPath>E:\git\Rob\cod\Assemblies\Models.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="TweenAnimation">
+      <HintPath>E:\git\Rob\cod\Assemblies\TweenAnimation.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Localization">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Localization.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.ColorTheme">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.ColorTheme.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.API.WwiseTypes">
+      <HintPath>E:\git\Rob\cod\Assemblies\AK.Wwise.Unity.API.WwiseTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule" />
+    <Reference Include="UiState">
+      <HintPath>E:\git\Rob\cod\Assemblies\UiState.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="UnityEngine.UIModule" />
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Currency.cs" />
+    <Compile Include="Game\Battle\Ui\MinSecTimerView.cs" />
+    <Compile Include="Game\UI\ClickableItemsModel.cs" />
+    <Compile Include="Game\UI\ClickableListModel.cs" />
+    <Compile Include="Game\UI\PointerItemsModel.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Sign.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="UI\BarView.cs" />
+    <Compile Include="UI\BaseDateView.cs" />
+    <Compile Include="UI\BaseHealthBarView.cs" />
+    <Compile Include="UI\Box.cs" />
+    <Compile Include="UI\ClickableButtonWithLoadingView.cs" />
+    <Compile Include="UI\ClickableItemsInputUpdater.cs" />
+    <Compile Include="UI\ClickableListInputUpdater.cs" />
+    <Compile Include="UI\ClickButtonActionUpdater.cs" />
+    <Compile Include="UI\ClickButtonView.cs" />
+    <Compile Include="UI\ColorStyleViewDescription.cs" />
+    <Compile Include="UI\CompositeButtonView.cs" />
+    <Compile Include="UI\Conditional\TPSOConditionalFormatter.cs" />
+    <Compile Include="UI\Configuration.cs" />
+    <Compile Include="UI\ContentSizeFitterWithBind.cs" />
+    <Compile Include="UI\CountdownNotificationView.cs" />
+    <Compile Include="UI\CurrencyDescription.cs" />
+    <Compile Include="UI\DamageDirectionView.cs" />
+    <Compile Include="UI\DateView.cs" />
+    <Compile Include="UI\DefaultAbbreviations.cs" />
+    <Compile Include="UI\DraggableItemView.cs" />
+    <Compile Include="UI\DropdownChangeActionUpdater.cs" />
+    <Compile Include="UI\DropdownView.cs" />
+    <Compile Include="UI\ForceRebuildLayout.cs" />
+    <Compile Include="UI\GlobalNotificationView.cs" />
+    <Compile Include="UI\HealthBarView.cs" />
+    <Compile Include="UI\HighlightAnimationView.cs" />
+    <Compile Include="UI\HoldButtonActionUpdater.cs" />
+    <Compile Include="UI\HoldPointerButtonProgressUpdater.cs" />
+    <Compile Include="UI\HoldPointerButtonView.cs" />
+    <Compile Include="UI\HorizontalWheelScrollRect.cs" />
+    <Compile Include="UI\HyperlinkInputActionUpdater.cs" />
+    <Compile Include="UI\IBox.cs" />
+    <Compile Include="UI\IClickableItemsModel.cs" />
+    <Compile Include="UI\ILocalizationArgument.cs" />
+    <Compile Include="UI\ImageExtend.cs" />
+    <Compile Include="UI\ImageView.cs" />
+    <Compile Include="UI\IncomingDamageNotificationsView.cs" />
+    <Compile Include="UI\InfiniteScroll\SlidingList.cs" />
+    <Compile Include="UI\InfiniteScroll\SlidingSegmentTree.cs" />
+    <Compile Include="UI\InfiniteScroll\VerticalSegmentScroll.cs" />
+    <Compile Include="UI\INotificationView.cs" />
+    <Compile Include="UI\InputFieldCultureCurrencyView.cs" />
+    <Compile Include="UI\InputFieldView.cs" />
+    <Compile Include="UI\InputValidators\NoWhitespacesTrimInputValidator.cs" />
+    <Compile Include="UI\InputValidators\OnlyDigitInputValidator.cs" />
+    <Compile Include="UI\InputValidators\RealmIdInputValidator.cs" />
+    <Compile Include="UI\InputValidators\TextValidator.cs" />
+    <Compile Include="UI\InputValidators\WhitespacesTrimInputValidator.cs" />
+    <Compile Include="UI\Inspector\Attributes\RangeDecimalAttribute.cs" />
+    <Compile Include="UI\IText.cs" />
+    <Compile Include="UI\ITimeAbbreviations.cs" />
+    <Compile Include="UI\Layout\LayoutGroupElement.cs" />
+    <Compile Include="UI\LocalizedAbbreviations.cs" />
+    <Compile Include="UI\LocalizedDateView.cs" />
+    <Compile Include="UI\LocalizedStringBox.cs" />
+    <Compile Include="UI\LocalizedStringTextLabel.cs" />
+    <Compile Include="UI\Money.cs" />
+    <Compile Include="UI\MoneyFloat.cs" />
+    <Compile Include="UI\NoWheelScrollRect.cs" />
+    <Compile Include="UI\NumberSuffix\NumberSuffixViewDescription.cs" />
+    <Compile Include="UI\NumberSuffix\NumberSuffixViewDescriptions.cs" />
+    <Compile Include="UI\Paginator\IPaginatorModel.cs" />
+    <Compile Include="UI\Paginator\PageIndicatorInputUpdater.cs" />
+    <Compile Include="UI\Paginator\PageIndicatorView.cs" />
+    <Compile Include="UI\Paginator\PaginatorView.cs" />
+    <Compile Include="UI\Paginator\PaginatorViewUpdater.cs" />
+    <Compile Include="UI\Ping\Ping.cs" />
+    <Compile Include="UI\Ping\PingExtensions.cs" />
+    <Compile Include="UI\Ping\PingViewDescriptions.cs" />
+    <Compile Include="UI\PitchGridLayoutGroup.cs" />
+    <Compile Include="UI\Plural\TPSOPluralFormatter.cs" />
+    <Compile Include="UI\PointerButtonView.cs" />
+    <Compile Include="UI\PointerHoverButtonView.cs" />
+    <Compile Include="UI\PointerMoveView.cs" />
+    <Compile Include="UI\ProceduralFrame.cs" />
+    <Compile Include="UI\QualitySettingsView.cs" />
+    <Compile Include="UI\RadioGroupInputUpdater.cs" />
+    <Compile Include="UI\RadioGroupView.cs" />
+    <Compile Include="UI\RadioGroupViewUpdater.cs" />
+    <Compile Include="UI\RebuildLayoutOnTextChange.cs" />
+    <Compile Include="UI\RectChangeListener.cs" />
+    <Compile Include="UI\RegenerationBarView.cs" />
+    <Compile Include="UI\RtpcSoundSliderView.cs" />
+    <Compile Include="UI\ScrollWheelActionUpdater.cs" />
+    <Compile Include="UI\ScrollWheelView.cs" />
+    <Compile Include="UI\SegmentedHealthBarView.cs" />
+    <Compile Include="UI\ShearedText.cs" />
+    <Compile Include="UI\ShortenedProxyTextSetter.cs" />
+    <Compile Include="UI\SizeFitter.cs" />
+    <Compile Include="UI\SlicedFilledImage.cs" />
+    <Compile Include="UI\SliderView.cs" />
+    <Compile Include="UI\Source\IndexSource.cs" />
+    <Compile Include="UI\StateGraphicColorStyle.cs" />
+    <Compile Include="UI\StateGraphicInfoColorStyle.cs" />
+    <Compile Include="UI\StepperView.cs" />
+    <Compile Include="UI\SubmitInputFieldActionUpdater.cs" />
+    <Compile Include="UI\SwipeView.cs" />
+    <Compile Include="UI\TaxPointGlobalNotificationView.cs" />
+    <Compile Include="UI\Text.cs" />
+    <Compile Include="UI\TextHyperlinkView.cs" />
+    <Compile Include="UI\TextLabel.cs" />
+    <Compile Include="UI\TextLabelUtils.cs" />
+    <Compile Include="UI\TextUtils.cs" />
+    <Compile Include="UI\TimeSetDescription.cs" />
+    <Compile Include="UI\TimestampToDateTimeAttribute.cs" />
+    <Compile Include="UI\TMPInputFieldTpso.cs" />
+    <Compile Include="UI\TMP_UpdatableDropdown.cs" />
+    <Compile Include="UI\ToggleStateView.cs" />
+    <Compile Include="UI\TotalSecondDateView.cs" />
+    <Compile Include="UI\TouchPointerActionUpdater.cs" />
+    <Compile Include="UI\TPSOTimeFormatter.cs" />
+    <Compile Include="UI\TwoBarsView.cs" />
+    <Compile Include="UI\UiAnimatorId.cs" />
+    <Compile Include="UI\UiGraphGridView.cs" />
+    <Compile Include="UI\UiGraphLineView.cs" />
+    <Compile Include="UI\UiGraphSeparatorView.cs" />
+    <Compile Include="UI\UiGraphTooltipView.cs" />
+    <Compile Include="UI\UiGraphView.cs" />
+    <Compile Include="UI\UnderlineRenderer.cs" />
+    <Compile Include="UI\ValueChangeInputFieldActionUpdater.cs" />
+    <Compile Include="UI\WrapLayoutGroup.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\UiState\StatePitchGridLayoutGroup.cs" />
+    <Compile Include="Utils\UiState\StatePitchGridLayoutGroupInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{6F482390-891B-4F40-B333-694FBDA99B0B}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>AnalyticsWindows</AssemblyName>
+    <TargetFrameworkIdentifier>.NETStandard</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevToDev.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\DevToDev.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevToDev.Analytics">
+      <HintPath>E:\git\Rob\cod\Assemblies\DevToDev.Analytics.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>E:\git\Rob\cod\Assemblies\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AnalyticsWindows\Analytics\Platform\Windows\Dependencies\DependenciesInjectModule.cs" />
+    <Compile Include="AnalyticsWindows\Analytics\Platform\Windows\Dependencies\DependenciesLoader.cs" />
+    <Compile Include="AnalyticsWindows\Analytics\Platform\Windows\Logger\UnityLogStreamer.cs" />
+    <Compile Include="AnalyticsWindows\Analytics\Platform\Windows\Providers\UnityApplicationProvider.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\AppConfigManager.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteConfig.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteConfigChangeResult.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteConfigChangeResultExtension.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteConfigCollection.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteConfigReceiveResult.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteConfigSource.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteConfigSourceExtension.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteConfigValue.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\DTDRemoteReceiveConfigResultExtension.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\IDTDConfigListenerWrapper.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\IDTDRemoteConfig.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\IDTDRemoteConfigCollectionProvider.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\IDTDRemoteConfigListener.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\IUserCountingListener.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\Platform\Windows\ConfigListenerWrapper.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\Platform\Windows\PlatformRemoteConfig.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\Platform\Windows\RemoteConfigCollectionProvider.cs" />
+    <Compile Include="DevToDev\Analytics\ABTest\RemoteConfigManager.cs" />
+    <Compile Include="DevToDev\Analytics\DTDAccrualType.cs" />
+    <Compile Include="DevToDev\Analytics\DTDAnalytics.cs" />
+    <Compile Include="DevToDev\Analytics\DTDAnalyticsConfiguration.cs" />
+    <Compile Include="DevToDev\Analytics\DTDCustomEventParameters.cs" />
+    <Compile Include="DevToDev\Analytics\DTDFinishProgressionEventParameters.cs" />
+    <Compile Include="DevToDev\Analytics\DTDGender.cs" />
+    <Compile Include="DevToDev\Analytics\DTDIdentifiersListener.cs" />
+    <Compile Include="DevToDev\Analytics\DTDLogLevel.cs" />
+    <Compile Include="DevToDev\Analytics\DTDReferralProperty.cs" />
+    <Compile Include="DevToDev\Analytics\DTDSocialNetwork.cs" />
+    <Compile Include="DevToDev\Analytics\DTDStartProgressionEventParameters.cs" />
+    <Compile Include="DevToDev\Analytics\DTDTrackingStatus.cs" />
+    <Compile Include="DevToDev\Analytics\DTDUserCard.cs" />
+    <Compile Include="DevToDev\Analytics\Internal\Core\AnalyticsPlatformFactory.cs" />
+    <Compile Include="DevToDev\Analytics\Internal\Core\AnalyticsProxy.cs" />
+    <Compile Include="DevToDev\Analytics\Internal\Core\CoreModule.cs" />
+    <Compile Include="DevToDev\Analytics\Internal\Resources\ValidationLogs.cs" />
+    <Compile Include="DevToDev\Analytics\Internal\Restrictions\Bounder.cs" />
+    <Compile Include="DevToDev\Analytics\Internal\Restrictions\ValidationRules.cs" />
+    <Compile Include="DevToDev\Analytics\Internal\Restrictions\Validator.cs" />
+    <Compile Include="DevToDev\Analytics\Parameters\SDKInfo.cs" />
+    <Compile Include="DevToDev\Analytics\Parameters\VersionParameters.cs" />
+    <Compile Include="DevToDev\Analytics\Platform\IPlatformAnalytics.cs" />
+    <Compile Include="DevToDev\Analytics\Platform\IPlatformUserCard.cs" />
+    <Compile Include="DevToDev\Analytics\Platform\Windows\Analytics.cs" />
+    <Compile Include="DevToDev\Analytics\Platform\Windows\UserCard.cs" />
+    <Compile Include="DevToDev\Analytics\Platform\Windows\Utils\NativeConverter.cs" />
+    <Compile Include="DevToDev\Analytics\Storages\Data\AppConfigRecord.cs" />
+    <Compile Include="DevToDev\Analytics\Storages\Data\RemoteConfigRecord.cs" />
+    <Compile Include="DevToDev\Analytics\Storages\FileStorage.cs" />
+    <Compile Include="DevToDev\Analytics\Storages\GenericStorageExtensions.cs" />
+    <Compile Include="DevToDev\Analytics\Storages\IGenericStorage.cs" />
+    <Compile Include="DevToDev\Analytics\UserCardProxy.cs" />
+    <Compile Include="DevToDev\Extensions\DictionaryExtension.cs" />
+    <Compile Include="DevToDev\Migration\DTDMigrator.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\Adler.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\BlockState.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\CompressionLevel.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\CompressionMode.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\CompressionStrategy.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\CRC32.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\CrcCalculatorStream.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\DeflateFlavor.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\DeflateManager.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\DeflateStream.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\FlushType.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\GZipStream.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\InflateBlocks.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\InflateCodes.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\InflateManager.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\InfTree.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\InternalConstants.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\InternalInflateConstants.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\Iso8859Dash1Encoding.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\ParallelDeflateOutputStream.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\Path2.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\SharedUtils.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\StaticTree.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\Tree.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\WorkItem.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\ZlibBaseStream.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\ZlibCodec.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\ZlibConstants.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\ZlibException.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\ZlibStream.cs" />
+    <Compile Include="DevToDev\Migration\Gzip\ZlibStreamFlavor.cs" />
+    <Compile Include="DevToDev\Migration\Helpers\GZipHelper.cs" />
+    <Compile Include="DevToDev\Migration\Helpers\GZipHelperPlatform.cs" />
+    <Compile Include="DevToDev\Migration\Helpers\IPacker.cs" />
+    <Compile Include="DevToDev\Migration\Helpers\IUnPacker.cs" />
+    <Compile Include="DevToDev\Migration\Migrator.cs" />
+    <Compile Include="DevToDev\Migration\NetworkStorageData.cs" />
+    <Compile Include="DevToDev\Migration\Platform\IPlatformMigrator.cs" />
+    <Compile Include="DevToDev\Migration\Platform\IPlatformStoragePathProvider.cs" />
+    <Compile Include="DevToDev\Migration\Platform\IPlatformStorageProvider.cs" />
+    <Compile Include="DevToDev\Migration\Platform\IStorageWriter.cs" />
+    <Compile Include="DevToDev\Migration\Platform\IUserStorageReader.cs" />
+    <Compile Include="DevToDev\Migration\Platform\UserStorageReader.cs" />
+    <Compile Include="DevToDev\Migration\Platform\WSA\Migrator.cs" />
+    <Compile Include="DevToDev\Migration\Platform\WSA\StoragePathProvider.cs" />
+    <Compile Include="DevToDev\Migration\Platform\WSA\StorageProvider.cs" />
+    <Compile Include="DevToDev\Migration\Platform\WSA\StorageWriter.cs" />
+    <Compile Include="DevToDev\Migration\UserStorageMigrationData.cs" />
+    <Compile Include="DevToDev\Purchases\DTDPurchases.cs" />
+    <Compile Include="DevToDev\Purchases\Internal\Platform\IPlatformPurchases.cs" />
+    <Compile Include="DevToDev\UserCard\Internal\Core\UserCardPlatformFactory.cs" />
+    <Compile Include="DevToDev\Utils\AsyncOperationDispatcher.cs" />
+    <Compile Include="DevToDev\Utils\IDeserializer.cs" />
+    <Compile Include="DevToDev\Utils\IJsonConverter.cs" />
+    <Compile Include="DevToDev\Utils\IValidator.cs" />
+    <Compile Include="DevToDev\Utils\Logger\DTDUnityLogger.cs" />
+    <Compile Include="DevToDev\Utils\Logger\ELogLevel.cs" />
+    <Compile Include="DevToDev\Utils\Logs\LogHelper.cs" />
+    <Compile Include="DevToDev\Utils\WebGLStorageSync.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

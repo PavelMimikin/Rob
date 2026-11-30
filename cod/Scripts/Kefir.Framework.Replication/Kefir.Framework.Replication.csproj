@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{DAEC53CE-1FDC-4ED2-8A0E-2FFD7E275E2D}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Kefir.Framework.Replication</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Kefir.Framework.Value">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Value.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Framework\Replication\Clock\IReplicationClock.cs" />
+    <Compile Include="Framework\Replication\Clock\IReplicationClockControl.cs" />
+    <Compile Include="Framework\Replication\Clock\ReplicationClock.cs" />
+    <Compile Include="Framework\Replication\Collection\IndexedQueue.cs" />
+    <Compile Include="Framework\Replication\Collection\RefList.cs" />
+    <Compile Include="Framework\Replication\DataObserverBuilder\DataObserverBuilder.cs" />
+    <Compile Include="Framework\Replication\DataObserverBuilder\IDataObserverBuilder.cs" />
+    <Compile Include="Framework\Replication\DataObserver\CompositeDataObserver.cs" />
+    <Compile Include="Framework\Replication\DataObserver\DataObserver.cs" />
+    <Compile Include="Framework\Replication\DataObserver\DictionaryDataObserver.cs" />
+    <Compile Include="Framework\Replication\DataObserver\IDataObserver.cs" />
+    <Compile Include="Framework\Replication\DataObserver\IDataObserverListener.cs" />
+    <Compile Include="Framework\Replication\DataObserver\IDataObserverNode.cs" />
+    <Compile Include="Framework\Replication\DataObserver\ListDataObserver.cs" />
+    <Compile Include="Framework\Replication\DataObserver\PrimitiveDataObserver.cs" />
+    <Compile Include="Framework\Replication\DataObserver\SetDataObserver.cs" />
+    <Compile Include="Framework\Replication\Data\CompositeData.cs" />
+    <Compile Include="Framework\Replication\Data\Dictionary\DictionaryData.cs" />
+    <Compile Include="Framework\Replication\Data\Dictionary\IDictionaryData.cs" />
+    <Compile Include="Framework\Replication\Data\IData.cs" />
+    <Compile Include="Framework\Replication\Data\List\IListData.cs" />
+    <Compile Include="Framework\Replication\Data\List\ListData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\BasePrimitiveData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\BoolData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\ByteArrayData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\ByteData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\DoubleData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\FloatData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\IntData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\IPrimitiveData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\LongData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\NullablePrimitiveData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\PrimitiveData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\ReferenceData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\ShortData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\StringData.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\Vector2Data.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\Vector3Data.cs" />
+    <Compile Include="Framework\Replication\Data\Primitive\Vector4Data.cs" />
+    <Compile Include="Framework\Replication\Data\ReferenceMap\IReferenceMapData.cs" />
+    <Compile Include="Framework\Replication\Data\ReferenceMap\ReferenceMapData.cs" />
+    <Compile Include="Framework\Replication\Data\ReferenceMap\ReferenceMapDataEnumerator.cs" />
+    <Compile Include="Framework\Replication\Data\Set\ISetData.cs" />
+    <Compile Include="Framework\Replication\Data\Set\SetData.cs" />
+    <Compile Include="Framework\Replication\Enumerable\Enumerable.cs" />
+    <Compile Include="Framework\Replication\EnumItem\EnumItem.cs" />
+    <Compile Include="Framework\Replication\EnumItem\IEnumItem.cs" />
+    <Compile Include="Framework\Replication\Enum\Enum.cs" />
+    <Compile Include="Framework\Replication\Enum\EnumEnumerator.cs" />
+    <Compile Include="Framework\Replication\Enum\IEnum.cs" />
+    <Compile Include="Framework\Replication\Enum\ReadOnlyEnum.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\BoolPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\BoundedPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\ByteArrayPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\BytePrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\DoublePrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\FloatPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\IntPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\IPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\LongPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\ReferencePrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\SequencePrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\ShortPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\StringPrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\Vector2PrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\Vector3PrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\PrimitiveSerializer\Vector4PrimitiveSerializer.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Dictionary\ChangedItems.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Dictionary\IDictionaryDataObserverProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Dictionary\IObservedNodeListener.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Dictionary\ObservedNode.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Dictionary\RemovedKey.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Dictionary\RemovedKeys.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\ICompositeDataObserverProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\IListDataObserverProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Set\ISetDataObserverProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Set\Items.cs" />
+    <Compile Include="Framework\Replication\Provider\DataObserver\Set\ObservedNode.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\DictionaryDataProviderAddedHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\DictionaryDataProviderClearedHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\DictionaryDataProviderRemovedHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\ICompositeDataProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\IDictionaryDataProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\IListDataProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\IPrimitiveDataProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\ISetDataProvider.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\ListDataProviderAddedHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\ListDataProviderClearedHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\ListDataProviderRemovedHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\PrimitiveDataProviderChangedHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\SetDataProviderAddedHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\SetDataProviderClearingHandler.cs" />
+    <Compile Include="Framework\Replication\Provider\Data\SetDataProviderRemovedHandler.cs" />
+    <Compile Include="Framework\Replication\Serializer\Binary\Diff\DiffBinaryContext.cs" />
+    <Compile Include="Framework\Replication\Serializer\Binary\Diff\DiffBinarySerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Binary\Diff\IDiffBinarySerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Binary\Read\FromBinarySerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Binary\Read\IReadBinarySerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Binary\Read\UpdateBinarySerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Binary\Write\IWriteBinarySerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Binary\Write\WriteBinarySerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Stream\Write\IWriteStreamSerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Stream\Write\WriteStreamSerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Value\Read\IReadValueSerializer.cs" />
+    <Compile Include="Framework\Replication\Serializer\Value\Read\ReadValueSerializer.cs" />
+    <Compile Include="Framework\Replication\Visitor\DataObserver\IInDataObserverVisitor.cs" />
+    <Compile Include="Framework\Replication\Visitor\DataObserver\IInOutDataObserverVisitor.cs" />
+    <Compile Include="Framework\Replication\Visitor\DataObserver\IOutDataObserverVisitor.cs" />
+    <Compile Include="Framework\Replication\Visitor\Data\IInDataVisitor.cs" />
+    <Compile Include="Framework\Replication\Visitor\Data\IInOutDataVisitor.cs" />
+    <Compile Include="Framework\Replication\Visitor\Data\IOutDataVisitor.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

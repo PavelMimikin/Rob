@@ -1,0 +1,27 @@
+using Framework.Replication.Data;
+using Framework.Replication.Data.Primitive;
+using Framework.Replication.Enum;
+using Models.References.HideObject;
+
+namespace Models.ClientNotification.ClientNotificationData
+{
+	public class StopHidingClientNotificationData : CompositeData, IPrimitiveData<ClientNotification.StopHiding>, IData
+	{
+		private readonly IPrimitiveData<LocationHideObjectDescription> _hideObject;
+
+		public ClientNotification.StopHiding Value
+		{
+			get
+			{
+				return null;
+			}
+			set
+			{
+			}
+		}
+
+		public StopHidingClientNotificationData(ReadOnlyEnum<LocationHideObjectDescription> hideObjectDescriptions)
+		{
+		}
+	}
+}

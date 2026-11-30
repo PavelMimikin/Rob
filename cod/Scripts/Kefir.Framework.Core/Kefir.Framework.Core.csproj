@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{069678DD-6003-4D9E-A285-36B276897063}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Kefir.Framework.Core</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Framework\Core\Async\Async.cs" />
+    <Compile Include="Framework\Core\BinaryBuffer\PooledBinaryWriter.cs" />
+    <Compile Include="Framework\Core\BinaryBuffer\SpanReader.cs" />
+    <Compile Include="Framework\Core\BinaryStream\BinaryReadStream.cs" />
+    <Compile Include="Framework\Core\BinaryStream\BinaryStreamUtil.cs" />
+    <Compile Include="Framework\Core\BinaryStream\BinaryWriteStream.cs" />
+    <Compile Include="Framework\Core\BinaryStream\IBinaryReadStream.cs" />
+    <Compile Include="Framework\Core\BinaryStream\IBinaryWriteStream.cs" />
+    <Compile Include="Framework\Core\BinaryStream\IPooledBinaryWriteStream.cs" />
+    <Compile Include="Framework\Core\BinaryStream\PooledBinaryWriteStream.cs" />
+    <Compile Include="Framework\Core\BufferProvider\IBufferProvider.cs" />
+    <Compile Include="Framework\Core\BufferProvider\IPooledBufferProvider.cs" />
+    <Compile Include="Framework\Core\BufferProvider\PooledBufferProvider.cs" />
+    <Compile Include="Framework\Core\Collections\ReadOnly.cs" />
+    <Compile Include="Framework\Core\Either\IEither.cs" />
+    <Compile Include="Framework\Core\Either\Left.cs" />
+    <Compile Include="Framework\Core\Either\Right.cs" />
+    <Compile Include="Framework\Core\Extension\DeferredExtension.cs" />
+    <Compile Include="Framework\Core\Extension\MemoryOwnerExtension.cs" />
+    <Compile Include="Framework\Core\Extension\TaskExtension.cs" />
+    <Compile Include="Framework\Core\File\File.cs" />
+    <Compile Include="Framework\Core\File\IFile.cs" />
+    <Compile Include="Framework\Core\Identified\Identified.cs" />
+    <Compile Include="Framework\Core\Identified\IIdentified.cs" />
+    <Compile Include="Framework\Core\Maybe\Maybe.cs" />
+    <Compile Include="Framework\Core\MemoryOwner\ArrayMemoryOwner.cs" />
+    <Compile Include="Framework\Core\MemoryOwner\MemoryOwner.cs" />
+    <Compile Include="Framework\Core\MemoryOwner\SlicedMemoryOwner.cs" />
+    <Compile Include="Framework\Core\Now\INow.cs" />
+    <Compile Include="Framework\Core\Now\ISetNow.cs" />
+    <Compile Include="Framework\Core\Now\RealNow.cs" />
+    <Compile Include="Framework\Core\Now\SetNow.cs" />
+    <Compile Include="Framework\Core\Queue\IQueue.cs" />
+    <Compile Include="Framework\Core\Queue\IQueueReader.cs" />
+    <Compile Include="Framework\Core\Queue\IQueueWriter.cs" />
+    <Compile Include="Framework\Core\Queue\ThreadSafeQueue.cs" />
+    <Compile Include="Framework\Core\SynchronizationContext\IActionQueue.cs" />
+    <Compile Include="Framework\Core\SynchronizationContext\ISynchronizationContext.cs" />
+    <Compile Include="Framework\Core\SynchronizationContext\SynchronizationContext.cs" />
+    <Compile Include="Framework\Core\Timers\ITimers.cs" />
+    <Compile Include="Framework\Core\Timers\IUpdateTimers.cs" />
+    <Compile Include="Framework\Core\Timers\TimerComparer.cs" />
+    <Compile Include="Framework\Core\Timers\Timers.cs" />
+    <Compile Include="Framework\Core\Timer\ITimer.cs" />
+    <Compile Include="Framework\Core\Timer\ITimerInfo.cs" />
+    <Compile Include="Framework\Core\Timer\Timer.cs" />
+    <Compile Include="Framework\Core\Unit\Unit.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

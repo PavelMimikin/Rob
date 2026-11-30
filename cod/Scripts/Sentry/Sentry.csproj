@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{86830BDC-FCF0-4910-AB7C-3EC41745A93A}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Sentry</AssemblyName>
+    <TargetFrameworkIdentifier>.NETStandard</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="Sentry.System.Text.Json">
+      <HintPath>E:\git\Rob\cod\Assemblies\Sentry.System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Sentry.System.Collections.Immutable">
+      <HintPath>E:\git\Rob\cod\Assemblies\Sentry.System.Collections.Immutable.dll</HintPath>
+    </Reference>
+    <Reference Include="Sentry.System.Reflection.Metadata">
+      <HintPath>E:\git\Rob\cod\Assemblies\Sentry.System.Reflection.Metadata.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Sentry.Microsoft.Bcl.AsyncInterfaces">
+      <HintPath>E:\git\Rob\cod\Assemblies\Sentry.Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Runtime.Serialization.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="--z__ReadOnlySingleElementList.cs" />
+    <Compile Include="ArgumentNullExceptionExtensions.cs" />
+    <Compile Include="Ben\Demystifier\Constants.cs" />
+    <Compile Include="EnumerableExtensions.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="PolyfillExtensions.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SentryExceptionExtensions.cs" />
+    <Compile Include="Sentry\AttachmentType.cs" />
+    <Compile Include="Sentry\AttributeReader.cs" />
+    <Compile Include="Sentry\BaggageHeader.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\BlockingMonitor.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\DetectBlockingSynchronizationContext.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\DetectionSource.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\IBlockingMonitor.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\IRecursionTracker.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\ITaskBlockingListenerState.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\StaticRecursionTracker.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\StaticTaskBlockingListenerState.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\SuppressBlockingDetection.cs" />
+    <Compile Include="Sentry\Ben\BlockingDetector\TaskBlockingListener.cs" />
+    <Compile Include="Sentry\BindableSentryOptions.cs" />
+    <Compile Include="Sentry\Breadcrumb.cs" />
+    <Compile Include="Sentry\BreadcrumbLevel.cs" />
+    <Compile Include="Sentry\ByteAttachmentContent.cs" />
+    <Compile Include="Sentry\CaptureFeedbackResult.cs" />
+    <Compile Include="Sentry\CheckInStatus.cs" />
+    <Compile Include="Sentry\CompilerServices\BuildProperties.cs" />
+    <Compile Include="Sentry\CrashType.cs" />
+    <Compile Include="Sentry\DeduplicateMode.cs" />
+    <Compile Include="Sentry\DefaultSentryScopeStateProcessor.cs" />
+    <Compile Include="Sentry\Dsn.cs" />
+    <Compile Include="Sentry\DsnAttribute.cs" />
+    <Compile Include="Sentry\DynamicSamplingContext.cs" />
+    <Compile Include="Sentry\DynamicSamplingContextExtensions.cs" />
+    <Compile Include="Sentry\EventLikeExtensions.cs" />
+    <Compile Include="Sentry\Extensibility\BaseRequestPayloadExtractor.cs" />
+    <Compile Include="Sentry\Extensibility\DefaultRequestPayloadExtractor.cs" />
+    <Compile Include="Sentry\Extensibility\DiagnosticLoggerExtensions.cs" />
+    <Compile Include="Sentry\Extensibility\DisabledHub.cs" />
+    <Compile Include="Sentry\Extensibility\FormRequestPayloadExtractor.cs" />
+    <Compile Include="Sentry\Extensibility\HubAdapter.cs" />
+    <Compile Include="Sentry\Extensibility\IBackgroundWorker.cs" />
+    <Compile Include="Sentry\Extensibility\IDiagnosticLogger.cs" />
+    <Compile Include="Sentry\Extensibility\IExceptionFilter.cs" />
+    <Compile Include="Sentry\Extensibility\IHttpRequest.cs" />
+    <Compile Include="Sentry\Extensibility\INetworkStatusListener.cs" />
+    <Compile Include="Sentry\Extensibility\IRequestPayloadExtractor.cs" />
+    <Compile Include="Sentry\Extensibility\ISentryEventExceptionProcessor.cs" />
+    <Compile Include="Sentry\Extensibility\ISentryEventProcessor.cs" />
+    <Compile Include="Sentry\Extensibility\ISentryEventProcessorExtensions.cs" />
+    <Compile Include="Sentry\Extensibility\ISentryEventProcessorWithHint.cs" />
+    <Compile Include="Sentry\Extensibility\ISentryStackTraceFactory.cs" />
+    <Compile Include="Sentry\Extensibility\ISentryTransactionProcessor.cs" />
+    <Compile Include="Sentry\Extensibility\ISentryTransactionProcessorExtensions.cs" />
+    <Compile Include="Sentry\Extensibility\ISentryTransactionProcessorWithHint.cs" />
+    <Compile Include="Sentry\Extensibility\ITransport.cs" />
+    <Compile Include="Sentry\Extensibility\RequestBodyExtractionDispatcher.cs" />
+    <Compile Include="Sentry\Extensibility\RequestSize.cs" />
+    <Compile Include="Sentry\Extensibility\SentryEventExceptionProcessor.cs" />
+    <Compile Include="Sentry\Extensibility\SentryStackTraceFactory.cs" />
+    <Compile Include="Sentry\FileAttachmentContent.cs" />
+    <Compile Include="Sentry\Force\Crc32\Crc32Algorithm.cs" />
+    <Compile Include="Sentry\Force\Crc32\SafeProxy.cs" />
+    <Compile Include="Sentry\GlobalSessionManager.cs" />
+    <Compile Include="Sentry\GraphQLContentExtractor.cs" />
+    <Compile Include="Sentry\GraphQLHttpRequestException.cs" />
+    <Compile Include="Sentry\GraphQLRequestContent.cs" />
+    <Compile Include="Sentry\HasExtraExtensions.cs" />
+    <Compile Include="Sentry\HasTagsExtensions.cs" />
+    <Compile Include="Sentry\HintTypes.cs" />
+    <Compile Include="Sentry\HttpHeadersExtensions.cs" />
+    <Compile Include="Sentry\HttpStatusCodeRange.cs" />
+    <Compile Include="Sentry\HttpStatusCodeRangeExtensions.cs" />
+    <Compile Include="Sentry\Http\HttpTransportBase.cs" />
+    <Compile Include="Sentry\Http\ISentryHttpClientFactory.cs" />
+    <Compile Include="Sentry\Http\SpotlightHttpTransport.cs" />
+    <Compile Include="Sentry\HubExtensions.cs" />
+    <Compile Include="Sentry\IAttachmentContent.cs" />
+    <Compile Include="Sentry\IBaseTracer.cs" />
+    <Compile Include="Sentry\IEventLike.cs" />
+    <Compile Include="Sentry\IHasData.cs" />
+    <Compile Include="Sentry\IHasExtra.cs" />
+    <Compile Include="Sentry\IHasTags.cs" />
+    <Compile Include="Sentry\IHub.cs" />
+    <Compile Include="Sentry\Infrastructure\ConsoleAndTraceDiagnosticLogger.cs" />
+    <Compile Include="Sentry\Infrastructure\ConsoleDiagnosticLogger.cs" />
+    <Compile Include="Sentry\Infrastructure\DiagnosticId.cs" />
+    <Compile Include="Sentry\Infrastructure\DiagnosticLogger.cs" />
+    <Compile Include="Sentry\Infrastructure\FileDiagnosticLogger.cs" />
+    <Compile Include="Sentry\Infrastructure\ISystemClock.cs" />
+    <Compile Include="Sentry\Infrastructure\SystemClock.cs" />
+    <Compile Include="Sentry\Infrastructure\TraceDiagnosticLogger.cs" />
+    <Compile Include="Sentry\InstructionAddressAdjustment.cs" />
+    <Compile Include="Sentry\Instrumenter.cs" />
+    <Compile Include="Sentry\Integrations\AppDomainProcessExitIntegration.cs" />
+    <Compile Include="Sentry\Integrations\AppDomainUnhandledExceptionIntegration.cs" />
+    <Compile Include="Sentry\Integrations\AutoSessionTrackingIntegration.cs" />
+    <Compile Include="Sentry\Integrations\GlobalRootScopeIntegration.cs" />
+    <Compile Include="Sentry\Integrations\ISdkIntegration.cs" />
+    <Compile Include="Sentry\Integrations\ISentryTracingIntegration.cs" />
+    <Compile Include="Sentry\Integrations\UnobservedTaskExceptionIntegration.cs" />
+    <Compile Include="Sentry\Internal\AotHelper.cs" />
+    <Compile Include="Sentry\Internal\AppDomainAdapter.cs" />
+    <Compile Include="Sentry\Internal\ApplicationVersionLocator.cs" />
+    <Compile Include="Sentry\Internal\AutoClearingList.cs" />
+    <Compile Include="Sentry\Internal\BackgroundWorker.cs" />
+    <Compile Include="Sentry\Internal\BackpressureMonitor.cs" />
+    <Compile Include="Sentry\Internal\BackpressureMonitorExtensions.cs" />
+    <Compile Include="Sentry\Internal\BatchBuffer.cs" />
+    <Compile Include="Sentry\Internal\BatchBufferAddStatus.cs" />
+    <Compile Include="Sentry\Internal\BatchProcessor.cs" />
+    <Compile Include="Sentry\Internal\ClientReport.cs" />
+    <Compile Include="Sentry\Internal\ClientReportRecorder.cs" />
+    <Compile Include="Sentry\Internal\ConcurrentBagLite.cs" />
+    <Compile Include="Sentry\Internal\ConcurrentQueueLite.cs" />
+    <Compile Include="Sentry\Internal\Constants.cs" />
+    <Compile Include="Sentry\Internal\ContextWriter.cs" />
+    <Compile Include="Sentry\Internal\DataCategory.cs" />
+    <Compile Include="Sentry\Internal\DebugStackTrace.cs" />
+    <Compile Include="Sentry\Internal\DefaultSentryMetricEmitter.cs" />
+    <Compile Include="Sentry\Internal\DefaultSentryStructuredLogger.cs" />
+    <Compile Include="Sentry\Internal\DelegateEventProcessor.cs" />
+    <Compile Include="Sentry\Internal\DelegateTransactionProcessor.cs" />
+    <Compile Include="Sentry\Internal\DelimitedPrefixOrPatternMatcher.cs" />
+    <Compile Include="Sentry\Internal\DisabledSentryMetricEmitter.cs" />
+    <Compile Include="Sentry\Internal\DisabledSentryStructuredLogger.cs" />
+    <Compile Include="Sentry\Internal\DiscardReason.cs" />
+    <Compile Include="Sentry\Internal\DiscardReasonWithCategory.cs" />
+    <Compile Include="Sentry\Internal\Disposable.cs" />
+    <Compile Include="Sentry\Internal\DuplicateEventDetectionEventProcessor.cs" />
+    <Compile Include="Sentry\Internal\EmailValidator.cs" />
+    <Compile Include="Sentry\Internal\Enricher.cs" />
+    <Compile Include="Sentry\Internal\ExceptionHandlingSynchronizationContext.cs" />
+    <Compile Include="Sentry\Internal\ExceptionTypeFilter.cs" />
+    <Compile Include="Sentry\Internal\Extensions\ClientReportExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\CollectionsExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\DictionaryExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\DisposableExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\EnumExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\HashExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\HttpClientExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\JsonExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\MiscExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\PEDebugImageData.cs" />
+    <Compile Include="Sentry\Internal\Extensions\PEDebugImageDataExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\PEReaderExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\ReadOnlyDictionaryExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\SentryJsonContext.cs" />
+    <Compile Include="Sentry\Internal\Extensions\StreamExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\StringExtensions.cs" />
+    <Compile Include="Sentry\Internal\Extensions\UriExtensions.cs" />
+    <Compile Include="Sentry\Internal\FileSystemBase.cs" />
+    <Compile Include="Sentry\Internal\FnvHash.cs" />
+    <Compile Include="Sentry\Internal\GarbageCollectionMonitor.cs" />
+    <Compile Include="Sentry\Internal\GraphQL\GraphQLRequestContentReader.cs" />
+    <Compile Include="Sentry\Internal\GrowableArray.cs" />
+    <Compile Include="Sentry\Internal\HashableGrowableArray.cs" />
+    <Compile Include="Sentry\Internal\Http\CachingTransport.cs" />
+    <Compile Include="Sentry\Internal\Http\DefaultSentryHttpClientFactory.cs" />
+    <Compile Include="Sentry\Internal\Http\EnvelopeHttpContent.cs" />
+    <Compile Include="Sentry\Internal\Http\GzipBufferedRequestBodyHandler.cs" />
+    <Compile Include="Sentry\Internal\Http\GzipRequestBodyHandler.cs" />
+    <Compile Include="Sentry\Internal\Http\HttpTransport.cs" />
+    <Compile Include="Sentry\Internal\Http\LazyHttpTransport.cs" />
+    <Compile Include="Sentry\Internal\Http\RateLimit.cs" />
+    <Compile Include="Sentry\Internal\Http\RateLimitCategory.cs" />
+    <Compile Include="Sentry\Internal\Http\RetryAfterHandler.cs" />
+    <Compile Include="Sentry\Internal\Hub.cs" />
+    <Compile Include="Sentry\Internal\IAppDomain.cs" />
+    <Compile Include="Sentry\Internal\IClientReportRecorder.cs" />
+    <Compile Include="Sentry\Internal\ICloneable.cs" />
+    <Compile Include="Sentry\Internal\IEnumeration.cs" />
+    <Compile Include="Sentry\Internal\IExternalPropagationContext.cs" />
+    <Compile Include="Sentry\Internal\IFileSystem.cs" />
+    <Compile Include="Sentry\Internal\IGCImplementation.cs" />
+    <Compile Include="Sentry\Internal\IInternalScopeManager.cs" />
+    <Compile Include="Sentry\Internal\InAppExcludeRegexes.cs" />
+    <Compile Include="Sentry\Internal\InstallationIdHelper.cs" />
+    <Compile Include="Sentry\Internal\InterlockedBoolean.cs" />
+    <Compile Include="Sentry\Internal\IPing.cs" />
+    <Compile Include="Sentry\Internal\IReplaySession.cs" />
+    <Compile Include="Sentry\Internal\ISampleRandHelper.cs" />
+    <Compile Include="Sentry\Internal\IStackFrame.cs" />
+    <Compile Include="Sentry\Internal\IStringOrRegexMatcher.cs" />
+    <Compile Include="Sentry\Internal\ITransactionProfiler.cs" />
+    <Compile Include="Sentry\Internal\ITransactionProfilerFactory.cs" />
+    <Compile Include="Sentry\Internal\IUpdatable.cs" />
+    <Compile Include="Sentry\Internal\Json.cs" />
+    <Compile Include="Sentry\Internal\JsonConverters\IntPtrJsonConverter.cs" />
+    <Compile Include="Sentry\Internal\JsonConverters\IntPtrNullableJsonConverter.cs" />
+    <Compile Include="Sentry\Internal\JsonConverters\SentryJsonConverter.cs" />
+    <Compile Include="Sentry\Internal\JsonConverters\UIntPtrJsonConverter.cs" />
+    <Compile Include="Sentry\Internal\JsonConverters\UIntPtrNullableJsonConverter.cs" />
+    <Compile Include="Sentry\Internal\MainExceptionProcessor.cs" />
+    <Compile Include="Sentry\Internal\MainSentryEventProcessor.cs" />
+    <Compile Include="Sentry\Internal\ModuleExtensions.cs" />
+    <Compile Include="Sentry\Internal\NoOpSpan.cs" />
+    <Compile Include="Sentry\Internal\NoOpTransaction.cs" />
+    <Compile Include="Sentry\Internal\ObjectExtensions.cs" />
+    <Compile Include="Sentry\Internal\OpenTelemetry\OtelSemanticConventions.cs" />
+    <Compile Include="Sentry\Internal\OpenTelemetry\OtelSpanAttributeConstants.cs" />
+    <Compile Include="Sentry\Internal\OpenTelemetry\OtelStatusTags.cs" />
+    <Compile Include="Sentry\Internal\OriginHelper.cs" />
+    <Compile Include="Sentry\Internal\PartialStream.cs" />
+    <Compile Include="Sentry\Internal\PiiExtensions.cs" />
+    <Compile Include="Sentry\Internal\PollingNetworkStatusListener.cs" />
+    <Compile Include="Sentry\Internal\PooledBuffer.cs" />
+    <Compile Include="Sentry\Internal\PrefixOrPatternMatcher.cs" />
+    <Compile Include="Sentry\Internal\ProcessInfo.cs" />
+    <Compile Include="Sentry\Internal\RandomValuesFactory.cs" />
+    <Compile Include="Sentry\Internal\ReadOnlyFileSystem.cs" />
+    <Compile Include="Sentry\Internal\ReadWriteFileSystem.cs" />
+    <Compile Include="Sentry\Internal\RealStackFrame.cs" />
+    <Compile Include="Sentry\Internal\RedactedHeaders.cs" />
+    <Compile Include="Sentry\Internal\ReplaySession.cs" />
+    <Compile Include="Sentry\Internal\SampleRandHelper.cs" />
+    <Compile Include="Sentry\Internal\SampleRandHelperAdapter.cs" />
+    <Compile Include="Sentry\Internal\ScopeObserver.cs" />
+    <Compile Include="Sentry\Internal\ScopeStack\AsyncLocalScopeStackContainer.cs" />
+    <Compile Include="Sentry\Internal\ScopeStack\GlobalScopeStackContainer.cs" />
+    <Compile Include="Sentry\Internal\ScopeStack\IScopeStackContainer.cs" />
+    <Compile Include="Sentry\Internal\SdkComposer.cs" />
+    <Compile Include="Sentry\Internal\SentryEventHelper.cs" />
+    <Compile Include="Sentry\Internal\SentryLock.cs" />
+    <Compile Include="Sentry\Internal\SentryLogBatchProcessor.cs" />
+    <Compile Include="Sentry\Internal\SentryMetricBatchProcessor.cs" />
+    <Compile Include="Sentry\Internal\SentryScopeManager.cs" />
+    <Compile Include="Sentry\Internal\SentryStopwatch.cs" />
+    <Compile Include="Sentry\Internal\SerializableExtensions.cs" />
+    <Compile Include="Sentry\Internal\SettingLocator.cs" />
+    <Compile Include="Sentry\Internal\Signal.cs" />
+    <Compile Include="Sentry\Internal\SynchronizedRandomValuesFactory.cs" />
+    <Compile Include="Sentry\Internal\SystemGCImplementation.cs" />
+    <Compile Include="Sentry\Internal\TcpPing.cs" />
+    <Compile Include="Sentry\Internal\ThreadPoolInfo.cs" />
+    <Compile Include="Sentry\Internal\ThreadsafeCounterDictionary.cs" />
+    <Compile Include="Sentry\Internal\TraceIgnoreStatusCodeTransactionProcessor.cs" />
+    <Compile Include="Sentry\Internal\TransactionExtensions.cs" />
+    <Compile Include="Sentry\Internal\UnsampledSpan.cs" />
+    <Compile Include="Sentry\Internal\UnsampledTransaction.cs" />
+    <Compile Include="Sentry\IScopeObserver.cs" />
+    <Compile Include="Sentry\ISentryClient.cs" />
+    <Compile Include="Sentry\ISentryFailedRequestHandler.cs" />
+    <Compile Include="Sentry\ISentryJsonSerializable.cs" />
+    <Compile Include="Sentry\ISentryScopeManager.cs" />
+    <Compile Include="Sentry\ISentryScopeStateProcessor.cs" />
+    <Compile Include="Sentry\ISentrySession.cs" />
+    <Compile Include="Sentry\ISentryUserFactory.cs" />
+    <Compile Include="Sentry\ISessionManager.cs" />
+    <Compile Include="Sentry\ISpan.cs" />
+    <Compile Include="Sentry\ISpanData.cs" />
+    <Compile Include="Sentry\ITransactionContext.cs" />
+    <Compile Include="Sentry\ITransactionData.cs" />
+    <Compile Include="Sentry\ITransactionTracer.cs" />
+    <Compile Include="Sentry\MeasurementUnit.cs" />
+    <Compile Include="Sentry\MetricHelper.cs" />
+    <Compile Include="Sentry\MetricsSummaryAggregator.cs" />
+    <Compile Include="Sentry\PersistedSessionUpdate.cs" />
+    <Compile Include="Sentry\PlatformAbstractions\DeviceInfo.cs" />
+    <Compile Include="Sentry\PlatformAbstractions\FrameworkInfo.cs" />
+    <Compile Include="Sentry\PlatformAbstractions\FrameworkInstallation.cs" />
+    <Compile Include="Sentry\PlatformAbstractions\FrameworkInstallationExtensions.cs" />
+    <Compile Include="Sentry\PlatformAbstractions\FrameworkProfile.cs" />
+    <Compile Include="Sentry\PlatformAbstractions\RuntimeInfo.cs" />
+    <Compile Include="Sentry\PlatformAbstractions\SentryRuntime.cs" />
+    <Compile Include="Sentry\PlatformAbstractions\SentryRuntimeExtensions.cs" />
+    <Compile Include="Sentry\Protocol\App.cs" />
+    <Compile Include="Sentry\Protocol\Browser.cs" />
+    <Compile Include="Sentry\Protocol\DebugImage.cs" />
+    <Compile Include="Sentry\Protocol\DebugMeta.cs" />
+    <Compile Include="Sentry\Protocol\Device.cs" />
+    <Compile Include="Sentry\Protocol\DeviceOrientation.cs" />
+    <Compile Include="Sentry\Protocol\Envelopes\AsyncJsonSerializable.cs" />
+    <Compile Include="Sentry\Protocol\Envelopes\Envelope.cs" />
+    <Compile Include="Sentry\Protocol\Envelopes\EnvelopeItem.cs" />
+    <Compile Include="Sentry\Protocol\Envelopes\ISerializable.cs" />
+    <Compile Include="Sentry\Protocol\Envelopes\JsonSerializable.cs" />
+    <Compile Include="Sentry\Protocol\Envelopes\StreamSerializable.cs" />
+    <Compile Include="Sentry\Protocol\Gpu.cs" />
+    <Compile Include="Sentry\Protocol\ITraceContext.cs" />
+    <Compile Include="Sentry\Protocol\Measurement.cs" />
+    <Compile Include="Sentry\Protocol\Mechanism.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\CodeLocations.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\CounterMetric.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\DistributionMetric.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\GaugeMetric.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\Metric.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\MetricResourceIdentifier.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\MetricsSummary.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\MetricType.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\MetricTypeExtensions.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\SetMetric.cs" />
+    <Compile Include="Sentry\Protocol\Metrics\SpanMetric.cs" />
+    <Compile Include="Sentry\Protocol\OperatingSystem.cs" />
+    <Compile Include="Sentry\Protocol\ProfileInfo.cs" />
+    <Compile Include="Sentry\Protocol\Response.cs" />
+    <Compile Include="Sentry\Protocol\Runtime.cs" />
+    <Compile Include="Sentry\Protocol\SampleProfile.cs" />
+    <Compile Include="Sentry\Protocol\SentryAttribute.cs" />
+    <Compile Include="Sentry\Protocol\SentryAttributes.cs" />
+    <Compile Include="Sentry\Protocol\SentryAttributeSerializer.cs" />
+    <Compile Include="Sentry\Protocol\SentryException.cs" />
+    <Compile Include="Sentry\Protocol\StructuredLog.cs" />
+    <Compile Include="Sentry\Protocol\Trace.cs" />
+    <Compile Include="Sentry\Protocol\TraceMetric.cs" />
+    <Compile Include="Sentry\Reflection\AssemblyExtensions.cs" />
+    <Compile Include="Sentry\ReportAssembliesMode.cs" />
+    <Compile Include="Sentry\Scope.cs" />
+    <Compile Include="Sentry\SdkVersion.cs" />
+    <Compile Include="Sentry\SentryAttachment.cs" />
+    <Compile Include="Sentry\SentryCheckIn.cs" />
+    <Compile Include="Sentry\SentryClient.cs" />
+    <Compile Include="Sentry\SentryClientExtensions.cs" />
+    <Compile Include="Sentry\SentryConstants.cs" />
+    <Compile Include="Sentry\SentryContexts.cs" />
+    <Compile Include="Sentry\SentryEvent.cs" />
+    <Compile Include="Sentry\SentryFailedRequestHandler.cs" />
+    <Compile Include="Sentry\SentryFeedback.cs" />
+    <Compile Include="Sentry\SentryGraphQLHttpFailedRequestHandler.cs" />
+    <Compile Include="Sentry\SentryGraphQLHttpMessageHandler.cs" />
+    <Compile Include="Sentry\SentryHint.cs" />
+    <Compile Include="Sentry\SentryHttpFailedRequestHandler.cs" />
+    <Compile Include="Sentry\SentryHttpMessageHandler.cs" />
+    <Compile Include="Sentry\SentryId.cs" />
+    <Compile Include="Sentry\SentryLevel.cs" />
+    <Compile Include="Sentry\SentryLog.cs" />
+    <Compile Include="Sentry\SentryLogLevel.cs" />
+    <Compile Include="Sentry\SentryLogLevelExtensions.cs" />
+    <Compile Include="Sentry\SentryMessage.cs" />
+    <Compile Include="Sentry\SentryMessageHandler.cs" />
+    <Compile Include="Sentry\SentryMetric.cs" />
+    <Compile Include="Sentry\SentryMetricEmitter.cs" />
+    <Compile Include="Sentry\SentryMetricType.cs" />
+    <Compile Include="Sentry\SentryMetricTypeExtensions.cs" />
+    <Compile Include="Sentry\SentryMonitorInterval.cs" />
+    <Compile Include="Sentry\SentryMonitorOptions.cs" />
+    <Compile Include="Sentry\SentryMonitorScheduleType.cs" />
+    <Compile Include="Sentry\SentryOptions.cs" />
+    <Compile Include="Sentry\SentryPackage.cs" />
+    <Compile Include="Sentry\SentryPropagationContext.cs" />
+    <Compile Include="Sentry\SentryRequest.cs" />
+    <Compile Include="Sentry\SentrySdk.cs" />
+    <Compile Include="Sentry\SentrySession.cs" />
+    <Compile Include="Sentry\SentrySpan.cs" />
+    <Compile Include="Sentry\SentryStackFrame.cs" />
+    <Compile Include="Sentry\SentryStackTrace.cs" />
+    <Compile Include="Sentry\SentryStructuredLogger.cs" />
+    <Compile Include="Sentry\SentryThread.cs" />
+    <Compile Include="Sentry\SentryTraceHeader.cs" />
+    <Compile Include="Sentry\SentryTransaction.cs" />
+    <Compile Include="Sentry\SentryUser.cs" />
+    <Compile Include="Sentry\SentryValues.cs" />
+    <Compile Include="Sentry\SessionEndStatus.cs" />
+    <Compile Include="Sentry\SessionUpdate.cs" />
+    <Compile Include="Sentry\SpanContext.cs" />
+    <Compile Include="Sentry\SpanDataExtensions.cs" />
+    <Compile Include="Sentry\SpanExtensions.cs" />
+    <Compile Include="Sentry\SpanId.cs" />
+    <Compile Include="Sentry\SpanStatus.cs" />
+    <Compile Include="Sentry\SpanStatusConverter.cs" />
+    <Compile Include="Sentry\SpanTracer.cs" />
+    <Compile Include="Sentry\StackTraceMode.cs" />
+    <Compile Include="Sentry\StartupTimeDetectionMode.cs" />
+    <Compile Include="Sentry\StreamAttachmentContent.cs" />
+    <Compile Include="Sentry\StringOrRegex.cs" />
+    <Compile Include="Sentry\StringOrRegexExtensions.cs" />
+    <Compile Include="Sentry\StringOrRegexTypeConverter.cs" />
+    <Compile Include="Sentry\SubstringOrPatternMatcher.cs" />
+    <Compile Include="Sentry\Threading\ScopedCountdownLock.cs" />
+    <Compile Include="Sentry\TransactionContext.cs" />
+    <Compile Include="Sentry\TransactionNameSource.cs" />
+    <Compile Include="Sentry\TransactionNameSourceExtensions.cs" />
+    <Compile Include="Sentry\TransactionSamplingContext.cs" />
+    <Compile Include="Sentry\TransactionTracer.cs" />
+    <Compile Include="Sentry\ViewHierarchy.cs" />
+    <Compile Include="Sentry\ViewHierarchyAttachment.cs" />
+    <Compile Include="Sentry\ViewHierarchyNode.cs" />
+    <Compile Include="Sentry\W3CTraceparentHeader.cs" />
+    <Compile Include="System\Collections\Generic\Enumerable\EnumerableIList.cs" />
+    <Compile Include="System\Collections\Generic\Enumerable\EnumeratorIList.cs" />
+    <Compile Include="System\Collections\Generic\Enumerable\IEnumerableIList.cs" />
+    <Compile Include="System\Collections\Immutable\ImmutableCollectionsPolyfill.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\AllowNullAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\DisallowNullAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\DoesNotReturnAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\DoesNotReturnIfAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\DynamicallyAccessedMembersAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\DynamicallyAccessedMemberTypes.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\DynamicDependencyAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\ExperimentalAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\MaybeNullAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\MaybeNullWhenAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\MemberNotNullAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\MemberNotNullWhenAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\NotNullAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\NotNullIfNotNullAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\NotNullWhenAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\RequiresDynamicCodeAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\RequiresUnreferencedCodeAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\SetsRequiredMembersAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\StringSyntaxAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\UnconditionalSuppressMessageAttribute.cs" />
+    <Compile Include="System\Diagnostics\CodeAnalysis\UnscopedRefAttribute.cs" />
+    <Compile Include="System\Diagnostics\EnhancedStackFrame.cs" />
+    <Compile Include="System\Diagnostics\EnhancedStackTrace.cs" />
+    <Compile Include="System\Diagnostics\ExceptionExtensions.cs" />
+    <Compile Include="System\Diagnostics\Internal\ILReader.cs" />
+    <Compile Include="System\Diagnostics\Internal\PortablePdbReader.cs" />
+    <Compile Include="System\Diagnostics\Internal\ReflectionHelper.cs" />
+    <Compile Include="System\Diagnostics\ResolvedMethod.cs" />
+    <Compile Include="System\Diagnostics\ResolvedParameter.cs" />
+    <Compile Include="System\Diagnostics\StackTraceHiddenAttribute.cs" />
+    <Compile Include="System\Diagnostics\StringBuilderExtentions.cs" />
+    <Compile Include="System\Diagnostics\TypeNameHelper.cs" />
+    <Compile Include="System\Diagnostics\UnreachableException.cs" />
+    <Compile Include="System\Diagnostics\ValueTupleResolvedParameter.cs" />
+    <Compile Include="System\HashCode.cs" />
+    <Compile Include="System\Index.cs" />
+    <Compile Include="System\Net\Http\SerializableHttpContent.cs" />
+    <Compile Include="System\Range.cs" />
+    <Compile Include="System\Reflection\NullabilityInfo.cs" />
+    <Compile Include="System\Reflection\NullabilityInfoContext.cs" />
+    <Compile Include="System\Reflection\NullabilityState.cs" />
+    <Compile Include="System\Runtime\CompilerServices\CallerArgumentExpressionAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\CompilerFeatureRequiredAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\DisableRuntimeMarshallingAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\ExtensionMarkerAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\InterpolatedStringHandlerArgumentAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\InterpolatedStringHandlerAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\IsByRefLikeAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\IsExternalInit.cs" />
+    <Compile Include="System\Runtime\CompilerServices\IsReadOnlyAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\ModuleInitializerAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\RequiredMemberAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\SkipLocalsInitAttribute.cs" />
+    <Compile Include="System\Runtime\InteropServices\SuppressGCTransitionAttribute.cs" />
+    <Compile Include="System\Runtime\InteropServices\UnmanagedCallersOnlyAttribute.cs" />
+    <Compile Include="System\Runtime\Versioning\ObsoletedOSPlatformAttribute.cs" />
+    <Compile Include="System\Runtime\Versioning\OSPlatformAttribute.cs" />
+    <Compile Include="System\Runtime\Versioning\SupportedOSPlatformAttribute.cs" />
+    <Compile Include="System\Runtime\Versioning\SupportedOSPlatformGuardAttribute.cs" />
+    <Compile Include="System\Runtime\Versioning\TargetPlatformAttribute.cs" />
+    <Compile Include="System\Runtime\Versioning\UnsupportedOSPlatformAttribute.cs" />
+    <Compile Include="System\Runtime\Versioning\UnsupportedOSPlatformGuardAttribute.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

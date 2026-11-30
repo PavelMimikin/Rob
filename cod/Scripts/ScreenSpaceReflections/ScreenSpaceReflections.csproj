@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{DAB96788-DB06-4199-8282-4C2F57F8039B}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>ScreenSpaceReflections</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule" />
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ShinySSRR\DebugView.cs" />
+    <Compile Include="ShinySSRR\DepthPrecision.cs" />
+    <Compile Include="ShinySSRR\ExcludeReflections.cs" />
+    <Compile Include="ShinySSRR\Misc.cs" />
+    <Compile Include="ShinySSRR\NormalSource.cs" />
+    <Compile Include="ShinySSRR\OcclusionSource.cs" />
+    <Compile Include="ShinySSRR\RaytracingPreset.cs" />
+    <Compile Include="ShinySSRR\Reflections.cs" />
+    <Compile Include="ShinySSRR\ReflectionStyle.cs" />
+    <Compile Include="ShinySSRR\ReflectionsWorkflow.cs" />
+    <Compile Include="ShinySSRR\Scope.cs" />
+    <Compile Include="ShinySSRR\ShaderParams.cs" />
+    <Compile Include="ShinySSRR\ShinyScreenSpaceRaytracedReflections.cs" />
+    <Compile Include="ShinySSRR\ShinySSRR.cs" />
+    <Compile Include="ShinySSRR\ShinyTansparentSupport.cs" />
+    <Compile Include="ShinySSRR\SkyboxBaker.cs" />
+    <Compile Include="ShinySSRR\SkyboxContributionPass.cs" />
+    <Compile Include="ShinySSRR\SkyboxReflectionMode.cs" />
+    <Compile Include="ShinySSRR\SkyboxResolution.cs" />
+    <Compile Include="ShinySSRR\SkyboxUpdateMode.cs" />
+    <Compile Include="ShinySSRR\SmoothnessMetallicPassSource.cs" />
+    <Compile Include="ShinySSRR\SmoothnessSource.cs" />
+    <Compile Include="ShinySSRR\SubMeshSettingsData.cs" />
+    <Compile Include="ShinySSRR\VignetteMode.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\ShinySSRR\Runtime\Extension\AdditionalProperties\ReflectionMaterialKeyword.cs" />
+    <Compile Include="Utils\ShinySSRR\Runtime\Extension\AdditionalProperties\ReflectionMaterialProperty.cs" />
+    <Compile Include="Utils\ShinySSRR\Runtime\Extension\AdditionalProperties\ReflectionMaterialPropertyType.cs" />
+    <Compile Include="Utils\ShinySSRR\Runtime\Extension\CarReflectionRenderersController.cs" />
+    <Compile Include="Utils\ShinySSRR\Runtime\Extension\ReflectionsExtension.cs" />
+    <Compile Include="Utils\ShinySSRR\Runtime\Extension\ShinyScreenSpaceRaytracedReflectionsExtension.cs" />
+    <Compile Include="Utils\ShinySSRR\Runtime\Extension\ShinySSRRExtension.cs" />
+    <Compile Include="Utils\ShinySSRR\Runtime\Extension\SSRPassExtension.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

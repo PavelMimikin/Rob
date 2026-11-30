@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{652B1164-DCDC-4129-84CD-1A91DCF4E2F7}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>DevToDev.Analytics</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevToDev.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\DevToDev.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Data.Sqlite" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DevToDev\Analytics\Providers\DisplayProvider.cs" />
+    <Compile Include="DevToDev\Analytics\Providers\LifecycleProvider.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\Convert\CoreConverter.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\Dependencies\DependenciesInjectModule.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\Dependencies\DependenciesLoader.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\Dependencies\Migration\UnityWindowsMigrationReader.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\Dependencies\Providers\DeviceProvider.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDAccrualType.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDAnalytics.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDAnalyticsConfiguration.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDCustomEventParameters.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDFinishProgressionEventParameters.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDGender.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDIdentifiersListener.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDLogLevel.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDReferralProperty.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDRemoteConfig.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDRemoteConfigChangeKey.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDRemoteConfigChangeResult.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDRemoteConfigCollection.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDRemoteConfigReceiveResult.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDRemoteConfigSource.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDRemoteConfigUpdate.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDRemoteConfigValue.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDSocialNetwork.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDStartProgressionEventParameters.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDTrackingStatus.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDUserCard.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\DTDUserCountingListener.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\IDTDRemoteConfigListener.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\Settings\StorageSettings.cs" />
+    <Compile Include="DevToDev\Analytics\UnityWrapper\Windows\Utils\NativeCollectionProvider.cs" />
+    <Compile Include="DevToDev\Analytics\Unity\IUnityMigrationDataParser.cs" />
+    <Compile Include="DevToDev\Analytics\Unity\Shared\UnityMigrationDataParser.cs" />
+    <Compile Include="DevToDev\Analytics\Unity\Shared\UnitySharedInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\DefaultTransportClient.cs" />
+    <Compile Include="DevToDev\Core\MicrosoftDataSQLite\Database.cs" />
+    <Compile Include="DevToDev\Core\MicrosoftDataSQLite\RecordsReader.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

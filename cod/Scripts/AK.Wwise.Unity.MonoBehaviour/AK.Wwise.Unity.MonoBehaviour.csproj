@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{813302F2-E8FC-4AB8-854C-DD42BCE54F64}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>AK.Wwise.Unity.MonoBehaviour</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AK.Wwise.Unity.API">
+      <HintPath>E:\git\Rob\cod\Assemblies\AK.Wwise.Unity.API.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.PhysicsModule" />
+    <Reference Include="AK.Wwise.Unity.API.WwiseTypes">
+      <HintPath>E:\git\Rob\cod\Assemblies\AK.Wwise.Unity.API.WwiseTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.Addressables">
+      <HintPath>E:\git\Rob\cod\Assemblies\AK.Wwise.Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule" />
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AkAmbient.cs" />
+    <Compile Include="AkAmbientLargeModePositioner.cs" />
+    <Compile Include="AkAudioListener.cs" />
+    <Compile Include="AkBank.cs" />
+    <Compile Include="AkDragDropTriggerHandler.cs" />
+    <Compile Include="AkEarlyReflections.cs" />
+    <Compile Include="AkEmitterObstructionOcclusion.cs" />
+    <Compile Include="AkEnvironment.cs" />
+    <Compile Include="AkEnvironmentPortal.cs" />
+    <Compile Include="AkEvent.cs" />
+    <Compile Include="AkEventCallbackData.cs" />
+    <Compile Include="AkEventCallbackMsg.cs" />
+    <Compile Include="AkGameObj.cs" />
+    <Compile Include="AkGameObjEnvironmentData.cs" />
+    <Compile Include="AkGameObjListenerList.cs" />
+    <Compile Include="AkGameObjPositionData.cs" />
+    <Compile Include="AkGameObjPositionOffsetData.cs" />
+    <Compile Include="AkGameObjPosOffsetData.cs" />
+    <Compile Include="AkInitializer.cs" />
+    <Compile Include="AkListenerDistanceProbe.cs" />
+    <Compile Include="AkMemBankLoader.cs" />
+    <Compile Include="AkMultiPosEvent.cs" />
+    <Compile Include="AkObstructionOcclusion.cs" />
+    <Compile Include="AkRadialEmitter.cs" />
+    <Compile Include="AkReverbZone.cs" />
+    <Compile Include="AkRoom.cs" />
+    <Compile Include="AkRoomAwareManager.cs" />
+    <Compile Include="AkRoomAwareObject.cs" />
+    <Compile Include="AkRoomDistanceBehaviorLabel.cs" />
+    <Compile Include="AkRoomManager.cs" />
+    <Compile Include="AkRoomPortal.cs" />
+    <Compile Include="AkRoomPortalObstruction.cs" />
+    <Compile Include="AkSoundEngineController.cs" />
+    <Compile Include="AkSpatialAudioDebugDraw.cs" />
+    <Compile Include="AkSpatialAudioEmitter.cs" />
+    <Compile Include="AkSpatialAudioListener.cs" />
+    <Compile Include="AkState.cs" />
+    <Compile Include="AkSurfaceReflector.cs" />
+    <Compile Include="AkSwitch.cs" />
+    <Compile Include="AkTerminator.cs" />
+    <Compile Include="AkTriggerBase.cs" />
+    <Compile Include="AkTriggerCollisionEnter.cs" />
+    <Compile Include="AkTriggerCollisionExit.cs" />
+    <Compile Include="AkTriggerDisable.cs" />
+    <Compile Include="AkTriggerEnable.cs" />
+    <Compile Include="AkTriggerEnter.cs" />
+    <Compile Include="AkTriggerExit.cs" />
+    <Compile Include="AkTriggerHandler.cs" />
+    <Compile Include="AkTriggerMouseDown.cs" />
+    <Compile Include="AkTriggerMouseEnter.cs" />
+    <Compile Include="AkTriggerMouseExit.cs" />
+    <Compile Include="AkTriggerMouseUp.cs" />
+    <Compile Include="AkWwiseTrigger.cs" />
+    <Compile Include="MultiPositionTypeLabel.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

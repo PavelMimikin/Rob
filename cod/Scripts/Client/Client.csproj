@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{40AAE9DA-D56B-4233-86C0-4B197F435BBC}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Client</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Models">
+      <HintPath>E:\git\Rob\cod\Assemblies\Models.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Ecs">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Ecs.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Replication">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Replication.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="Kefir.Framework.Rpc">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Rpc.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Http">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>E:\git\Rob\cod\Assemblies\System.Text.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClientCore\AckSnapshots\AckSnapshotsModel.cs" />
+    <Compile Include="ClientCore\AckSnapshots\SendAckSnapshotUpdater\ISendAckSnapshotUpdater.cs" />
+    <Compile Include="ClientCore\AckSnapshots\SendAckSnapshotUpdater\SendAckSnapshotUpdater.cs" />
+    <Compile Include="ClientCore\ApplyDataUpdater\ApplyDataUpdater.cs" />
+    <Compile Include="ClientCore\ApplyDataUpdater\IApplyDataUpdater.cs" />
+    <Compile Include="ClientCore\ApplyDataUpdater\ReceivedRequestsModel.cs" />
+    <Compile Include="ClientCore\Auth\AuthorizeOptions.cs" />
+    <Compile Include="ClientCore\BattleIncomingPackets\BattleDataPacket.cs" />
+    <Compile Include="ClientCore\BattleIncomingPackets\InitBattleIncomingPacket.cs" />
+    <Compile Include="ClientCore\BattleIncomingPackets\Model\BattleDataPacketsModel.cs" />
+    <Compile Include="ClientCore\BattleIncomingPackets\Model\IBattleDataPacketsModel.cs" />
+    <Compile Include="ClientCore\BattleIncomingPackets\UpdateDiffBattleIncomingPacket.cs" />
+    <Compile Include="ClientCore\BattleIncomingPackets\UpdateWholeBattleIncomingPacket.cs" />
+    <Compile Include="ClientCore\Builder\LocationBuilderModelPlotsUpdater.cs" />
+    <Compile Include="ClientCore\Builder\LocationPlotSpotsModelUpdater.cs" />
+    <Compile Include="ClientCore\Builder\LocationPlotSpotsUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotBuildingTerrainUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotCollidersUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotConstructionBlockingColliderUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotGarageSlotsColliderUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotGarageSlotsUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotMainBuildingVehicleSlotUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotOutbuildingVehicleSlotUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotVehicleSlotCollidersUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotVehicleSlotUpdater.cs" />
+    <Compile Include="ClientCore\Builder\PlotVehicleTrunkInteractionUpdater.cs" />
+    <Compile Include="ClientCore\Builder\SettlementConstructionCollidersUpdater.cs" />
+    <Compile Include="ClientCore\Builder\SettlementConstructionDamageZonesUpdater.cs" />
+    <Compile Include="ClientCore\CharacterSlotsModel\CharacterSlotsModelUpdater.cs" />
+    <Compile Include="ClientCore\CharacterSlotsModel\ClientCharacterSlotsModel.cs" />
+    <Compile Include="ClientCore\ClanBattle\ClanBattleUpdater.cs" />
+    <Compile Include="ClientCore\DataBackups\DataBackups.cs" />
+    <Compile Include="ClientCore\DataBackups\IDataBackups.cs" />
+    <Compile Include="ClientCore\DataModels\DataModels.cs" />
+    <Compile Include="ClientCore\DataModels\IDataModels.cs" />
+    <Compile Include="ClientCore\DataModel\DataModel.cs" />
+    <Compile Include="ClientCore\DataModel\IDataModel.cs" />
+    <Compile Include="ClientCore\DataTickModel\DataTickModel.cs" />
+    <Compile Include="ClientCore\DataTickModel\IDataTickModel.cs" />
+    <Compile Include="ClientCore\DataUpdatesModel\DataUpdatesModel.cs" />
+    <Compile Include="ClientCore\DataUpdatesModel\IDataUpdatesModel.cs" />
+    <Compile Include="ClientCore\DataUpdates\DataUpdates.cs" />
+    <Compile Include="ClientCore\DataUpdates\IDataUpdates.cs" />
+    <Compile Include="ClientCore\DataUpdate\DataUpdate.cs" />
+    <Compile Include="ClientCore\DataUpdate\IDataUpdate.cs" />
+    <Compile Include="ClientCore\DebugShots\IncomingDebugShotsModel\IIncomingDebugShotsModel.cs" />
+    <Compile Include="ClientCore\DebugShots\IncomingDebugShotsModel\IncomingDebugShotsModel.cs" />
+    <Compile Include="ClientCore\Extensions\CharactersRuntimeModelsExtensions.cs" />
+    <Compile Include="ClientCore\GhApiClient\GhApiClient.cs" />
+    <Compile Include="ClientCore\GhApiClient\IGhApiClient.cs" />
+    <Compile Include="ClientCore\Ghl\GameResponse.cs" />
+    <Compile Include="ClientCore\Ghl\LoginResponse.cs" />
+    <Compile Include="ClientCore\Http\HttpFail.cs" />
+    <Compile Include="ClientCore\Models\BattleEntityDataModels\BattleEntityDataModels.cs" />
+    <Compile Include="ClientCore\Models\BattleEntityDataModels\IBattleEntityDataModels.cs" />
+    <Compile Include="ClientCore\Models\CheatModel\CheatModel.cs" />
+    <Compile Include="ClientCore\Models\CheatModel\ICheatModel.cs" />
+    <Compile Include="ClientCore\Models\DelayedResponsesModel\DelayedResponse.cs" />
+    <Compile Include="ClientCore\Models\DelayedResponsesModel\DelayedResponsesModel.cs" />
+    <Compile Include="ClientCore\Models\DelayedResponsesModel\IDelayedResponsesModel.cs" />
+    <Compile Include="ClientCore\Models\PredictionWorldEntitiesModel\IPredictionWorldEntitiesModel.cs" />
+    <Compile Include="ClientCore\Models\PredictionWorldEntitiesModel\PredictionWorldEntitiesModel.cs" />
+    <Compile Include="ClientCore\Models\VehiclesCollisionsModel\IVehicleCollisionsWithBreakableCollidersModel.cs" />
+    <Compile Include="ClientCore\Models\VehiclesCollisionsModel\IVehiclesCollisionsModel.cs" />
+    <Compile Include="ClientCore\Models\VehiclesCollisionsModel\VehicleCollisionPointData.cs" />
+    <Compile Include="ClientCore\Models\VehiclesCollisionsModel\VehicleCollisionsWithBreakableCollidersModel.cs" />
+    <Compile Include="ClientCore\Models\VehiclesCollisionsModel\VehiclesCollisionsModel.cs" />
+    <Compile Include="ClientCore\Payments\PaymentError.cs" />
+    <Compile Include="ClientCore\PhysicsDebug\IncomingPhysicsDebugDataModel\IIncomingPhysicsDebugDataModel.cs" />
+    <Compile Include="ClientCore\PhysicsDebug\IncomingPhysicsDebugDataModel\IncomingPhysicsDebugDataModel.cs" />
+    <Compile Include="ClientCore\Physics\BroadPhase\BroadPhaseCallbacks\ClientShooterBroadPhaseCallback.cs" />
+    <Compile Include="ClientCore\Prediction\BattleInputCache\BattleInputCache.cs" />
+    <Compile Include="ClientCore\Prediction\BattleInputCache\IBattleInputCache.cs" />
+    <Compile Include="ClientCore\Prediction\BattleInputDataModel\BattleInputDataModel.cs" />
+    <Compile Include="ClientCore\Prediction\BattleInputDataModel\IBattleInputDataModel.cs" />
+    <Compile Include="ClientCore\Prediction\BattleInputUpdater\BattleInputUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\BattleInputUpdater\IBattleInputUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\ForceSendBattleInputUpdater\ForceSendInputUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\ForceSendBattleInputUpdater\IForceSendInputUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\PredictableWorld\IPredictableWorld.cs" />
+    <Compile Include="ClientCore\Prediction\PredictableWorld\PredictableWorld.cs" />
+    <Compile Include="ClientCore\Prediction\PredictedInputsModelUpdater\IPredictedInputsModelUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\PredictedInputsModelUpdater\PredictedInputsModelUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\PredictedInputsModel\IPredictedInputsModel.cs" />
+    <Compile Include="ClientCore\Prediction\PredictedInputsModel\PredictedInputsModel.cs" />
+    <Compile Include="ClientCore\Prediction\PredictionSimulationModel.cs" />
+    <Compile Include="ClientCore\Prediction\PredictionSimulationTimeline.cs" />
+    <Compile Include="ClientCore\Prediction\PredictionSimulation\IPredictionSimulation.cs" />
+    <Compile Include="ClientCore\Prediction\PredictionSimulation\PredictionSimulation.cs" />
+    <Compile Include="ClientCore\Prediction\SendBattleInputUpdater\ISendBattleInputUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\SendBattleInputUpdater\SendBattleInputUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\SimulateNewTickUpdater\ISimulateNewTickUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\SimulateNewTickUpdater\SimulateNewTickUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\SimulatePreviousTicksUpdater\ISimulatePreviousTicksUpdater.cs" />
+    <Compile Include="ClientCore\Prediction\SimulatePreviousTicksUpdater\SimulatePreviousTicksUpdater.cs" />
+    <Compile Include="ClientCore\ReadClientNotificationSerializer\IReadClientNotificationSerializer.cs" />
+    <Compile Include="ClientCore\ReadClientNotificationSerializer\ReadClientNotificationSerializer.cs" />
+    <Compile Include="ClientCore\ReadyForUpdates\ReadyForUpdatesModel.cs" />
+    <Compile Include="ClientCore\ReadyForUpdates\SendReadyForUpdatesUpdater.cs" />
+    <Compile Include="ClientCore\References\VehiclesCollisionPointsDescription.cs" />
+    <Compile Include="ClientCore\ReplicationDebug\DebugBattleReplicationModel.cs" />
+    <Compile Include="ClientCore\ReplicationDebug\DebugReplicationExtensions.cs" />
+    <Compile Include="ClientCore\ReplicationDebug\Percentile.cs" />
+    <Compile Include="ClientCore\ReplicationDebug\ReplicationSequencesModel.cs" />
+    <Compile Include="ClientCore\Replication\CachedDataUpdater\CachedDataUpdater.cs" />
+    <Compile Include="ClientCore\Replication\CachedDataUpdater\ICachedDataUpdater.cs" />
+    <Compile Include="ClientCore\Replication\LocationDescriptionEntitiesDataModel\ILocationDescriptionEntitiesDataModel.cs" />
+    <Compile Include="ClientCore\Replication\LocationDescriptionEntitiesDataModel\LocationDescriptionEntitiesDataModel.cs" />
+    <Compile Include="ClientCore\Replication\ReadBattleEntitiesSerializer\IReadBattleEntitiesSerializer.cs" />
+    <Compile Include="ClientCore\Replication\ReadBattleEntitiesSerializer\ReadBattleEntitiesSerializer.cs" />
+    <Compile Include="ClientCore\Replication\ReadCharacterSerializer\IReadCharacterSerializer.cs" />
+    <Compile Include="ClientCore\Replication\ReadCharacterSerializer\ReadCharacterSerializer.cs" />
+    <Compile Include="ClientCore\Replication\ReadPlayerSerializer\IReadPlayerSerializer.cs" />
+    <Compile Include="ClientCore\Replication\ReadPlayerSerializer\ReadPlayerSerializer.cs" />
+    <Compile Include="ClientCore\Replication\ReplicatedEntitiesEventsData\EnteredEntityEventsData.cs" />
+    <Compile Include="ClientCore\Replication\ReplicatedEntitiesEventsData\IReplicatedEntitiesEventsData.cs" />
+    <Compile Include="ClientCore\Replication\ReplicatedEntitiesEventsData\LeftEntityEventData.cs" />
+    <Compile Include="ClientCore\Replication\ReplicatedEntitiesEventsData\ReplicatedEntitiesEventsData.cs" />
+    <Compile Include="ClientCore\SteamOps\ISteamOpsApiClient.cs" />
+    <Compile Include="ClientCore\SteamOps\Requests\CreateOrderRequest.cs" />
+    <Compile Include="ClientCore\SteamOps\Responses\DetailErrorResponse.cs" />
+    <Compile Include="ClientCore\SteamOps\Responses\OrderResponse.cs" />
+    <Compile Include="ClientCore\SteamOps\Responses\StoreInfoResponse.cs" />
+    <Compile Include="ClientCore\SteamOps\Responses\StoreUserInfo.cs" />
+    <Compile Include="ClientCore\Systems\BattleCharacterStaminaClientSystem.cs" />
+    <Compile Include="ClientCore\Systems\CarAnyPredictionSavePhysicsAndTickDataSystem.cs" />
+    <Compile Include="ClientCore\Systems\CarAnyPredictionUpdatePhysicsAndTickDataSystem.cs" />
+    <Compile Include="ClientCore\Systems\CarVsCarCollisionClientSystem.cs" />
+    <Compile Include="ClientCore\Systems\CharacterControllerPhysicsPredictionSystem.cs" />
+    <Compile Include="ClientCore\Systems\ClearVehicleBreakableCollidersCollisionSystem.cs" />
+    <Compile Include="ClientCore\Systems\ClearVehiclesCollisionSystem.cs" />
+    <Compile Include="ClientCore\Systems\CollectVehicleCollisionsWithBreakableCollidersSystem.cs" />
+    <Compile Include="ClientCore\Systems\CollectVehiclesCollisionsSystem.cs" />
+    <Compile Include="ClientCore\Systems\HelicopterAnyPredictionSavePhysicsAndTickDataSystem.cs" />
+    <Compile Include="ClientCore\Systems\HelicopterAnyPredictionUpdatePhysicsAndTickDataSystem.cs" />
+    <Compile Include="ClientCore\Time\ClientServerShiftModel.cs" />
+    <Compile Include="ClientCore\Time\StopwatchNow.cs" />
+    <Compile Include="ClientCore\Time\TimeBuffer\Model\ITimeBufferModel.cs" />
+    <Compile Include="ClientCore\Time\TimeBuffer\Model\TimeBufferModel.cs" />
+    <Compile Include="ClientCore\Time\TimeBuffer\Updater\ITimeBufferModelUpdater.cs" />
+    <Compile Include="ClientCore\Time\TimeBuffer\Updater\TimeBufferModelUpdater.cs" />
+    <Compile Include="ClientCore\Time\TimeInitArgsModel\ITimeInitArgsModel.cs" />
+    <Compile Include="ClientCore\Time\TimeInitArgsModel\TimeInitArgsModel.cs" />
+    <Compile Include="ClientCore\Time\TimeInputEventsModel\ITimeInputEventsModel.cs" />
+    <Compile Include="ClientCore\Time\TimeInputEventsModel\TimeInputData.cs" />
+    <Compile Include="ClientCore\Time\TimeInputEventsModel\TimeInputEventsModel.cs" />
+    <Compile Include="ClientCore\Time\TimeModel.cs" />
+    <Compile Include="ClientCore\Time\TimeUpdateEventsModel\ITimeUpdateEventsModel.cs" />
+    <Compile Include="ClientCore\Time\TimeUpdateEventsModel\TimeUpdateData.cs" />
+    <Compile Include="ClientCore\Time\TimeUpdateEventsModel\TimeUpdateEventsModel.cs" />
+    <Compile Include="ClientCore\Time\TimeUpdater\ITimeUpdater.cs" />
+    <Compile Include="ClientCore\Time\TimeUpdater\IUserTimeUpdater.cs" />
+    <Compile Include="ClientCore\Time\TimeUpdater\TimeUpdater.cs" />
+    <Compile Include="ClientCore\Time\TimeUpdater\UserTimeUpdater.cs" />
+    <Compile Include="ClientCore\Time\UserTimeModel.cs" />
+    <Compile Include="ClientCore\UpdatedEntitiesModel\IUpdatedEntitiesModel.cs" />
+    <Compile Include="ClientCore\UpdatedEntitiesModel\UpdatedEntitiesModel.cs" />
+    <Compile Include="ClientCore\Updaters\UpdateCharactersRuntimeModelsUpdater.cs" />
+    <Compile Include="ClientCore\Updaters\UpdateVehiclesRuntimeModelsUpdater.cs" />
+    <Compile Include="ClientCore\UrlSelectors\IUrlSelector.cs" />
+    <Compile Include="ClientCore\UrlSelectors\RoundUrlSelector.cs" />
+    <Compile Include="ClientCore\Utils\AverageValue\AverageValue.cs" />
+    <Compile Include="ClientCore\Utils\AverageValue\IAverageValue.cs" />
+    <Compile Include="ClientCore\Utils\CountAverageValue\CountAverageValue.cs" />
+    <Compile Include="ClientCore\Utils\CountAverageValue\ICountAverageValue.cs" />
+    <Compile Include="ClientCore\Utils\IClientUpdater.cs" />
+    <Compile Include="ClientCore\Utils\SmoothValue\ISmoothValue.cs" />
+    <Compile Include="ClientCore\Utils\SmoothValue\SmoothValue.cs" />
+    <Compile Include="Client\Models\LocationBuilderPlotsCollidersModel\ILocationBuilderPlotsCollidersModel.cs" />
+    <Compile Include="Client\Models\LocationBuilderPlotsCollidersModel\LocationBuilderPlotsCollidersModel.cs" />
+    <Compile Include="Client\Models\LocationBuilderPlotsDamageZonesModel\ILocationBuilderPlotsDamageZonesModel.cs" />
+    <Compile Include="Client\Models\LocationBuilderPlotsDamageZonesModel\LocationBuilderPlotsDamageZonesModel.cs" />
+    <Compile Include="Client\Models\LocationBuilderPlotSlotCollidersModel\ILocationBuilderPlotSlotCollidersModel.cs" />
+    <Compile Include="Client\Models\LocationBuilderPlotSlotCollidersModel\LocationBuilderPlotSlotCollidersModel.cs" />
+    <Compile Include="Client\Models\LocationBuilderPlotSlotDamageZonesModel\ILocationBuilderPlotSlotDamageZonesModel.cs" />
+    <Compile Include="Client\Models\LocationBuilderPlotSlotDamageZonesModel\LocationBuilderPlotSlotDamageZonesModel.cs" />
+    <Compile Include="Client\Models\SettlementHelperModel\ClientSettlementHelperModel.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

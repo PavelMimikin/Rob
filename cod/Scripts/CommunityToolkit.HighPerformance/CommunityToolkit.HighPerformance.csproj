@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{CD00A252-8FDD-4A89-8331-0E55DAFF9F50}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>CommunityToolkit.HighPerformance</AssemblyName>
+    <TargetFrameworkIdentifier>.NETStandard</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v2.1</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CommunityToolkit\HighPerformance\ArrayExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\ArrayPoolBufferWriterExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\ArrayPoolExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\BoolExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Box.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\BoxExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\AllocationMode.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\ArrayPoolBufferWriter.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\IBuffer.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\Internals\ArrayMemoryManager.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\Internals\Interfaces\IMemoryManager.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\Internals\ProxyMemoryManager.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\Internals\RawObjectMemoryManager.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\Internals\StringMemoryManager.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\MemoryBufferWriter.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\MemoryOwner.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\SpanOwner.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\StringPool.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Buffers\Views\MemoryDebugView.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Enumerables\ReadOnlyRefEnumerable.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Enumerables\ReadOnlySpanEnumerable.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Enumerables\ReadOnlySpanTokenizer.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Enumerables\RefEnumerable.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Enumerables\SpanEnumerable.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Enumerables\SpanTokenizer.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\HashCodeExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\BitHelper.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\HashCode.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\IAction.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\IAction2D.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\IInAction.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\Internals\BitOperations.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\Internals\RefEnumerableHelper.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\Internals\RuntimeHelpers.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\Internals\SpanHelper.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\IRefAction.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\ObjectMarshal.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Helpers\ParallelHelper.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\IBufferWriterExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\IMemoryOwnerExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Memory2D.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\MemoryExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Memory\Internals\OverflowHelper.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Memory\Internals\ThrowHelper.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Memory\Views\MemoryDebugView2D.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\ReadOnlyMemory2D.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\ReadOnlyMemoryExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\ReadOnlySequenceExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\ReadOnlySpan2D.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\ReadOnlySpanExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Span2D.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\SpanExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\SpinLockExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\StreamExtensions.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\ArrayBufferWriterOwner.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\ArrayOwner.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\IBufferWriterOwner.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\IBufferWriterStream.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\IMemoryOwnerStream.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\ISpanOwner.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\MemoryManagerOwner.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\MemoryStream.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\Streams\ReadOnlySequenceStream.cs" />
+    <Compile Include="CommunityToolkit\HighPerformance\StringExtensions.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NativeIntegerAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\RequiresLocationAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\SkipLocalsInitAttribute.cs" />
+    <Compile Include="ThisAssembly.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

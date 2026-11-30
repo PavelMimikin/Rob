@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{EBE645ED-C0B8-4930-AED9-FE57A84A617E}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>DevToDev.Core</AssemblyName>
+    <TargetFrameworkIdentifier>.NETStandard</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>E:\git\Rob\cod\Assemblies\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DevToDev\Core\External\CoreInjectIdentifiers.cs" />
+    <Compile Include="DevToDev\Core\External\CoreInjectKernel.cs" />
+    <Compile Include="DevToDev\Core\External\CoreInjectModule.cs" />
+    <Compile Include="DevToDev\Core\External\CoreModulesMediator.cs" />
+    <Compile Include="DevToDev\Core\External\Dependencies\Database\IDatabase.cs" />
+    <Compile Include="DevToDev\Core\External\Dependencies\Providers\IApplicationProvider.cs" />
+    <Compile Include="DevToDev\Core\External\Dependencies\Providers\IDeviceProvider.cs" />
+    <Compile Include="DevToDev\Core\External\Dependencies\Providers\IDisplayProvider.cs" />
+    <Compile Include="DevToDev\Core\External\Dependencies\Providers\ILifecycleProvider.cs" />
+    <Compile Include="DevToDev\Core\External\Dependencies\Settings\IStorageSettings.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\ABTests\ERemoteConfigChangeResult.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\ABTests\ERemoteConfigReceiveResult.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\ABTests\ERemoteConfigSource.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\ABTests\ERemoteConfigSourceExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\ABTests\IABTestsModule.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\ABTests\RemoteConfigCollection.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\ABTests\RemoteConfigValue.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\Analytics\EAccrualType.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\Analytics\EReferralProperty.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\Analytics\IAnalyticsModule.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\AntiCheat\EReceiptStatus.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\AntiCheat\IAntiCheatModule.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\AntiCheat\VerifyResponse.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\Logging\ELogLevel.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\Logging\ILoggingModule.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\Manage\IManageModule.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\UserCard\IUserCardModule.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\UserCard\UserCardKeyDescription.cs" />
+    <Compile Include="DevToDev\Core\External\Modules\UserCard\UserCardKeys.cs" />
+    <Compile Include="DevToDev\Core\External\Resources\DebugLogs.cs" />
+    <Compile Include="DevToDev\Core\External\Resources\DevelopLogs.cs" />
+    <Compile Include="DevToDev\Core\External\Resources\ErrorLogs.cs" />
+    <Compile Include="DevToDev\Core\External\Resources\ExceptionMessages.cs" />
+    <Compile Include="DevToDev\Core\External\Resources\InfoLogs.cs" />
+    <Compile Include="DevToDev\Core\External\Resources\TestingLogs.cs" />
+    <Compile Include="DevToDev\Core\External\Resources\ValidationLogs.cs" />
+    <Compile Include="DevToDev\Core\External\Resources\WarningLogs.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Compression\ICompressor.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Compression\ZstdCompressor.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Converter.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Dispatcher\IMainThreadDispatcher.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Encryption\Encrypter.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Encryption\IEncryptor.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Ensure.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\ERoundingType.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\ArrayExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\DictionaryExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\EnumerableExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\JArrayExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\JObjectExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\StringBuilderExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\StringExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\TimerExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Extensions\TypeExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Bindings\Binding.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Bindings\BindingBuilder.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Bindings\BindingIdentifier.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Bindings\BindingScopes.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Bindings\BindingTypes.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Bindings\IBinding.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Bindings\IBindingBuilder.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Exceptions\ActivationException.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Exceptions\ExceptionFormatter.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Exceptions\InjectException.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\IInjectKernel.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\IInjectModule.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Infrastructure\BindingIdentifiersEqualityComparer.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\InjectKernel.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\InjectModule.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\IReleasable.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Syntax\IBindingInSyntax.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Syntax\IBindingRoot.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Syntax\IBindingSyntax.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Syntax\IBindingToSyntax.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Syntax\IFluentSyntax.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Syntax\IResolutionRoot.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Inject\Syntax\ResolutionExtensions.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\JsonHelper.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Queue\ITaskQueue.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Queue\TaskPriority.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Queue\TaskQueue.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Queue\TaskQueueExtension.cs" />
+    <Compile Include="DevToDev\Core\External\Tools\Time.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\ABTestsInvolvedExperiment.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\ABTestsSuitableExperiment.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Api.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Backend.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\BackendsInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\BackendUserCard.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Content\ContentData.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Content\ContentInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Content\IContentData.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\ErrorJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\HostResolver.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\HostSwitchResult.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\HostSwitchResultKind.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\IBackend.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Identifiers.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\IHostResolver.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTestsInvolvedExperimentJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTestsInvolvedExperimentsJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\ABTestsComparisonJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\ABTestsConditionsTypeJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\ABTestsConditionsTypeJsonExtension.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\ABTestsExperimentConditionJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\ABTestsExperimentJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\ABTestsExperimentParameterJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\ABTestsUserProperties.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\ExpirationDateConverter.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ABTests\RemoteConfigJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\ContentBuilder.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\IContentBuilder.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\Identification\RetryAfterJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\Identification\SBSStatus.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\Identification\UserDataJson.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\IJsonParser.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Json\JsonParser.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Package.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\RequestContents\RequestContent.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\ABTests\ABTestsInvolvedExperimentsResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\ABTests\ABTestsRemoteConfigResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\BaseResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Certificate\BaseCertificateResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Certificate\FailureCertificateResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Certificate\SuccessCertificateResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Config\BaseConfig.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Config\ErrorConfig.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Config\ExcludeEvents.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Config\ResultConfig.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\ErrorResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Identification\IdentificationDoNotRetryResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\ReceiptValidation\BaseReceiptValidationResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\ReceiptValidation\FailureReceiptValidationResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\ReceiptValidation\SuccessReceiptValidationResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Report\BaseReportResult.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Report\FailureReportResult.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\Report\SuccessReportResult.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Responses\SuccessResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Backends\Versions.cs" />
+    <Compile Include="DevToDev\Core\Internal\Controllers\ControllersInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Controllers\EventsController.cs" />
+    <Compile Include="DevToDev\Core\Internal\Controllers\IEventsController.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Constants\ABTests\ABTestsExperimentAudienceKeys.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Constants\ABTests\ABTestsExperimentAudienceKeysExtension.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Constants\ABTests\ABTestsExperimentConditionsKeys.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Constants\ABTests\ABTestsExperimentConditionsKeysExtension.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Constants\SDKConstants.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\ABTestsAudienceStateEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\ABTestsComparisonEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\ABTestsConditionTypes.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\ABTestsExperimentConditionEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\ABTestsExperimentMarkerEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\ABTestsExperimentMaskEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\ABTestsExperimentParameterEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\ABTestsUserPropertiesEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\AudienceLocalData.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\RemoteConfigDefaultsEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\ABTests\RemoteConfigParametersEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\CurrencyAccrualsEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\AdImpressionEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\AliveEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\CheaterEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\CurrencyAccrualEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\CurrentBalanceEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\CustomEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\DeviceInfoEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\IEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\LevelUpEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\PeopleEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\ProgressionEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\PushOpenedEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\PushReceivedEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\PushTokenEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\RealCurrencyPaymentEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\ReferralEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\SessionStartEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\SocialConnectEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\SocialPostEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\TesterEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\TrackingStatusEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\TutorialEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\UserEngagementEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\Events\VirtualCurrencyPaymentEventEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\LocationEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entities\PackageEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entries\Analytics\DeviceType.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Entries\Analytics\SdkToolsEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\EventsConstants.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Models\ABTests\ABTestsExperimentEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Models\ABTests\ABTestsExperimentStateEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Models\ABTests\ABTestsProjectEntity.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Models\ABTests\RemoteConfigDiff.cs" />
+    <Compile Include="DevToDev\Core\Internal\Domain\Models\ABTests\RemoteConfigParameters.cs" />
+    <Compile Include="DevToDev\Core\Internal\Logs\DefaultLogStreamer.cs" />
+    <Compile Include="DevToDev\Core\Internal\Logs\ILogStreamer.cs" />
+    <Compile Include="DevToDev\Core\Internal\Logs\Log.cs" />
+    <Compile Include="DevToDev\Core\Internal\Logs\LogMessageHandler.cs" />
+    <Compile Include="DevToDev\Core\Internal\Managers\ABTestsManager.cs" />
+    <Compile Include="DevToDev\Core\Internal\Managers\CoppaManager.cs" />
+    <Compile Include="DevToDev\Core\Internal\Managers\IABTestsManager.cs" />
+    <Compile Include="DevToDev\Core\Internal\Managers\ICoppaManager.cs" />
+    <Compile Include="DevToDev\Core\Internal\Managers\IStateManager.cs" />
+    <Compile Include="DevToDev\Core\Internal\Managers\ManagersInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Managers\StateManager.cs" />
+    <Compile Include="DevToDev\Core\Internal\Migrations\DeviceMigrationData.cs" />
+    <Compile Include="DevToDev\Core\Internal\Migrations\ISdkMigration.cs" />
+    <Compile Include="DevToDev\Core\Internal\Migrations\ISdkMigrationReader.cs" />
+    <Compile Include="DevToDev\Core\Internal\Migrations\ISdkMigrationWriter.cs" />
+    <Compile Include="DevToDev\Core\Internal\Migrations\MigrationsInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Migrations\SdkMigration.cs" />
+    <Compile Include="DevToDev\Core\Internal\Migrations\SdkMigrationWriter.cs" />
+    <Compile Include="DevToDev\Core\Internal\Migrations\UserMigrationData.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\ABTests\ABTestLogic.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\ABTests\ABTestsInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Analytics\AnalyticsInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Analytics\Logic\ILogicAnalyticsModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Analytics\Logic\LogicAnalyticsModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Analytics\Queue\IQueueAnalyticsModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Analytics\Queue\QueueAnalyticsModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Analytics\Restriction\CurrencyValidator.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Analytics\Restriction\IRestrictionAnalyticsModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Analytics\Restriction\RestrictionAnalyticsModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\AntiCheat\AntiCheatInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\AntiCheat\AntiCheatModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Logging\LoggingInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Logging\LoggingModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Manage\ManageInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\Manage\ManageModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\UserCard\Logic\ILogicUserCardModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\UserCard\Logic\LogicUserCardModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\UserCard\Queue\IQueueUserCardModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\UserCard\Queue\QueueUserCardModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\UserCard\Restriction\IRestrictionUserCardModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\UserCard\Restriction\RestrictionUserCardModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Modules\UserCard\UserCardInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\BaseRequestContent.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\INetwork.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Internal\Request.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Internal\RequestBuilder.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Internal\RequestMethod.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\IRequest.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\IRequestBuilder.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Network.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\NetworksInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Platform\IPlatformHttpClient.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Platform\IPlatformHttpRequest.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Platform\PlatformHttpClient.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Platform\PlatformHttpRequest.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Platform\PlatformHttpRequestSendDelegate.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\RequestHeader.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Response.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\ResponseStatusCode.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\TransportClient\HttpMethod.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\TransportClient\HttpRequest.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\TransportClient\HttpResponse.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\TransportClient\IHttpTransportClient.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Utils\IUriBuilder.cs" />
+    <Compile Include="DevToDev\Core\Internal\Networks\Utils\UriBuilder.cs" />
+    <Compile Include="DevToDev\Core\Internal\Parameters\ConfigurationParameters.cs" />
+    <Compile Include="DevToDev\Core\Internal\Parameters\RestrictionParameters.cs" />
+    <Compile Include="DevToDev\Core\Internal\Parameters\TimeParameters.cs" />
+    <Compile Include="DevToDev\Core\Internal\Parameters\VersionParameters.cs" />
+    <Compile Include="DevToDev\Core\Internal\Platforms\ApplicationInfo.cs" />
+    <Compile Include="DevToDev\Core\Internal\Platforms\DeviceInfo.cs" />
+    <Compile Include="DevToDev\Core\Internal\Platforms\DisplayInfo.cs" />
+    <Compile Include="DevToDev\Core\Internal\Platforms\IPlatform.cs" />
+    <Compile Include="DevToDev\Core\Internal\Platforms\Platform.cs" />
+    <Compile Include="DevToDev\Core\Internal\Platforms\PlatformInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\RemoteConfigStorage\IRemoteConfigStorage.cs" />
+    <Compile Include="DevToDev\Core\Internal\RemoteConfigStorage\RemoteConfigConst.cs" />
+    <Compile Include="DevToDev\Core\Internal\RemoteConfigStorage\RemoteConfigStorage.cs" />
+    <Compile Include="DevToDev\Core\Internal\Restrictions\Bounder.cs" />
+    <Compile Include="DevToDev\Core\Internal\Restrictions\IBounder.cs" />
+    <Compile Include="DevToDev\Core\Internal\Restrictions\IValidator.cs" />
+    <Compile Include="DevToDev\Core\Internal\Restrictions\RestrictionsInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Restrictions\Validator.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\ABTestsTasksService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\IABTestsTasksService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\IInvolvedExperimentsService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\InvolvedExperimentsService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\IRemoteConfigService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\ISuitableExperimentsService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\IUserConfigService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\RemoteConfigService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\SuitableExperimentsService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ABTests\UserConfigService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Base\IStateService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Base\StateService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\ActivityService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\ApplicationService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\ConfigsService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\CurrencyAccrualService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\DeviceService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\EventService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IActivityService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IApplicationService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IConfigService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\ICurrencyAccrualService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IDeviceService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IEventService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\ILevelResourceService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IPeopleService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IProjectService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IReportService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\ITimerService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\IUserService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\LevelResourceService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\PeopleService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\ProjectService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\ReportService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\SdkVersions.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\TimerService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\Implementations\UserService.cs" />
+    <Compile Include="DevToDev\Core\Internal\Services\ServicesInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Database\IRecordsReader.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\DbModel.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\DbRepository.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\DbStorage.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\CurrencyAccrualEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\CurrencyAccrualInfoEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\DeviceIdentifiersEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\EventEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\LevelResourceEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\PackageEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\ProjectEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\RealCurrencyPaymentMarkEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\ResourceType.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\TutorialStepMarkEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\UserEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\UserParameterEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Entries\UserParametersInfoEntry.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\IRepository.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\IStorage.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Migration\IMigrator.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\Migration\Migrator.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\RepositoriesInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Storages\StoragesInjectModule.cs" />
+    <Compile Include="DevToDev\Core\Internal\Tools\CustomTimerTask.cs" />
+    <Compile Include="DevToDev\Core\Internal\Tools\Error.cs" />
+    <Compile Include="DevToDev\Core\Internal\Tools\ICustomTimerTask.cs" />
+    <Compile Include="DevToDev\Core\Internal\Tools\VersionComparer.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\Runtime\CompilerServices\IsReadOnlyAttribute.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

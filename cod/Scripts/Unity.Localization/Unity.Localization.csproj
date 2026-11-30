@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{789730DE-8D9C-4A5F-97E5-3AB4AC40B3F4}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Unity.Localization</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Unity.ResourceManager">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.ResourceManager.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.UIElementsModule" />
+    <Reference Include="UnityEngine.PropertiesModule" />
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>E:\git\Rob\cod\Assemblies\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Xml.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule" />
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnityEngine\Localization\AddressablesInterface.cs" />
+    <Compile Include="UnityEngine\Localization\AddressHelper.cs" />
+    <Compile Include="UnityEngine\Localization\AssetAddress.cs" />
+    <Compile Include="UnityEngine\Localization\AsyncOperationUtility.cs" />
+    <Compile Include="UnityEngine\Localization\CallbackArray.cs" />
+    <Compile Include="UnityEngine\Localization\Components\LocalizeAudioClipEvent.cs" />
+    <Compile Include="UnityEngine\Localization\Components\LocalizedAssetBehaviour.cs" />
+    <Compile Include="UnityEngine\Localization\Components\LocalizedAssetEvent.cs" />
+    <Compile Include="UnityEngine\Localization\Components\LocalizedGameObjectEvent.cs" />
+    <Compile Include="UnityEngine\Localization\Components\LocalizedMonoBehaviour.cs" />
+    <Compile Include="UnityEngine\Localization\Components\LocalizeSpriteEvent.cs" />
+    <Compile Include="UnityEngine\Localization\Components\LocalizeStringEvent.cs" />
+    <Compile Include="UnityEngine\Localization\Components\LocalizeTextureEvent.cs" />
+    <Compile Include="UnityEngine\Localization\DisplayNameAttribute.cs" />
+    <Compile Include="UnityEngine\Localization\EditorPropertyDriver.cs" />
+    <Compile Include="UnityEngine\Localization\Events\UnityEventAudioClip.cs" />
+    <Compile Include="UnityEngine\Localization\Events\UnityEventGameObject.cs" />
+    <Compile Include="UnityEngine\Localization\Events\UnityEventSprite.cs" />
+    <Compile Include="UnityEngine\Localization\Events\UnityEventString.cs" />
+    <Compile Include="UnityEngine\Localization\Events\UnityEventTexture.cs" />
+    <Compile Include="UnityEngine\Localization\IPreloadRequired.cs" />
+    <Compile Include="UnityEngine\Localization\Locale.cs" />
+    <Compile Include="UnityEngine\Localization\LocaleIdentifier.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizationBehaviour.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedAsset.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedAssetBase.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedAssetTable.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedAudioClip.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedFont.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedGameObject.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedMaterial.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedMesh.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedObject.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedReference.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedSprite.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedString.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedStringTable.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedTable.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedTexture.cs" />
+    <Compile Include="UnityEngine\Localization\LocalizedTmpFont.cs" />
+    <Compile Include="UnityEngine\Localization\LocalVariable.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\AssetTypeMetadata.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\Comment.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\EntryOverrideType.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\ExcludeEntryFromExport.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\FallbackLocale.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\IEntryOverride.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\IMetadata.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\IMetadataCollection.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\ISharedMetadata.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\MetadataAttribute.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\MetadataCollection.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\MetadataType.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\MetadataTypeAttribute.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\PlatformOverride.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\PreloadAssetTableMetadata.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\SharedTableCollectionMetadata.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\SharedTableEntryMetadata.cs" />
+    <Compile Include="UnityEngine\Localization\Metadata\SmartFormatTag.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\GetLocalizedStringOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\GetTableEntryOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\InitializationOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\LoadAllTablesOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\LoadAssetOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\LoadSubAssetOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\LoadTableOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\LocalizationGroupOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\PreloadDatabaseOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\PreloadLocaleOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\PreloadTablesOperation.cs" />
+    <Compile Include="UnityEngine\Localization\Operations\WaitForCurrentOperationAsyncOperationBase.cs" />
+    <Compile Include="UnityEngine\Localization\Platform\Android\AdaptiveIcon.cs" />
+    <Compile Include="UnityEngine\Localization\Platform\Android\AdaptiveIconsInfo.cs" />
+    <Compile Include="UnityEngine\Localization\Platform\Android\AppInfo.cs" />
+    <Compile Include="UnityEngine\Localization\Platform\Android\LegacyIconsInfo.cs" />
+    <Compile Include="UnityEngine\Localization\Platform\Android\RoundIconsInfo.cs" />
+    <Compile Include="UnityEngine\Localization\Platform\iOS\AppInfo.cs" />
+    <Compile Include="UnityEngine\Localization\PlaymodeState.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\CustomTrackedObjectAttribute.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\GameObjectLocalizer.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\JsonSerializerTrackedObject.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedLayoutGroup.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedMeshFilter.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedMonoBehaviourObject.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedObject.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedRectTransform.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedTmpDropdown.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedTransform.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedUGuiDropdown.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedObjects\TrackedUGuiGraphic.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\ArraySizeTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\BoolTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\ByteTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\CharTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\DoubleTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\EnumTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\FloatTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\IntTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\IStringProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\ITrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\ITrackedPropertyRemoveVariant.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\ITrackedPropertyValue.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\LocalizedAssetProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\LocalizedStringProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\LongTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\SByteTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\ShortTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\StringTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\TrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\UIntTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\ULongTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\UnityObjectProperty.cs" />
+    <Compile Include="UnityEngine\Localization\PropertyVariants\TrackedProperties\UShortTrackedProperty.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\Accenter.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\CharacterSubstitutor.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\Encapsulator.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\Expander.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\IPseudoLocalizationMethod.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\Message.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\MessageFragment.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\Mirror.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\PreserveTags.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\PseudoLocale.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\ReadOnlyMessageFragment.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\TypicalCharacterSets.cs" />
+    <Compile Include="UnityEngine\Localization\Pseudo\WritableMessageFragment.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\AsynchronousBehaviour.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\CommandLineLocaleSelector.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\FallbackBehavior.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\IInitialize.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\ILocalesProvider.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\IReset.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\IStartupLocaleSelector.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\ITablePostprocessor.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\ITableProvider.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\LocalesProvider.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\LocalizationSettings.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\LocalizedAssetDatabase.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\LocalizedDatabase.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\LocalizedStringDatabase.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\MissingTranslationBehavior.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\PlayerPrefLocaleSelector.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\PreloadBehavior.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\SpecificLocaleSelector.cs" />
+    <Compile Include="UnityEngine\Localization\Settings\SystemLocaleSelector.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Extensions\FormatterBase.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Extensions\IFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Extensions\IFormatterLiteralExtractor.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Extensions\IFormattingInfo.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Extensions\ISelectorInfo.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Extensions\ISource.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Formatting\DataNotReadyException.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Formatting\FormatCache.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Formatting\FormatDetails.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Formatting\FormattingException.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Formatting\FormattingInfo.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Output\IOutput.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Output\StringOutput.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Output\TextWriterOutput.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Parsing\Format.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Parsing\FormatItem.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Parsing\LiteralText.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Parsing\Parser.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Parsing\ParsingErrorEventArgs.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Parsing\ParsingErrors.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Parsing\Placeholder.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Parsing\Selector.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Settings\CaseSensitivityType.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Settings\ErrorAction.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Core\Settings\SmartSettings.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\ChooseFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\ConditionalFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\CustomPluralRuleProvider.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\DefaultFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\DefaultSource.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\DictionarySource.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\GlobalVariablesSource.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\IsMatchFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\ListFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\PersistentVariablesSource.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\PluralLocalizationFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\ReflectionSource.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\SubStringFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\TemplateFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\TimeFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\ValueTupleSource.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\XElementFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Extensions\XmlSource.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\FormatCachePool.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\FormatDetailsPool.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\FormatItemPool.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\FormattingErrorEventArgs.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\FormattingInfoPool.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\BoolGlobalVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\FloatGlobalVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\GlobalVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\GlobalVariablesGroup.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\IGlobalVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\IGlobalVariableValueChanged.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\IntGlobalVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\IVariableGroup.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\NestedGlobalVariablesGroup.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\GlobalVariables\StringGlobalVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Net\Utilities\SystemTime.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\ParsingErrorsPool.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\BoolVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\ByteVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\DoubleVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\FloatVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\IMetadataVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\IntVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\IVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\IVariableGroup.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\IVariableValueChanged.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\LongVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\NestedVariablesGroup.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\ObjectVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\SByteVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\ShortVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\StringVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\UIntVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\ULongVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\UShortVariable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\Variable.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\VariableNameValuePair.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\PersistentVariables\VariablesGroupAsset.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Smart.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\SmartExtensions.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\SmartFormatter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\SmartFormatterLiteralCharacterExtractor.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\SplitListPool.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\StringOutputPool.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Utilities\CommonLanguagesTimeTextInfo.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Utilities\FormatDelegate.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Utilities\PluralRules.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Utilities\TimeSpanFormatOptions.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Utilities\TimeSpanFormatOptionsConverter.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Utilities\TimeSpanUtility.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Utilities\TimeTextInfo.cs" />
+    <Compile Include="UnityEngine\Localization\SmartFormat\Utilities\TupleExtensions.cs" />
+    <Compile Include="UnityEngine\Localization\StringBuilderPool.cs" />
+    <Compile Include="UnityEngine\Localization\StringExtensionMethods.cs" />
+    <Compile Include="UnityEngine\Localization\SystemLanguageConverter.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\AssetTable.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\AssetTableEntry.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\DetailedLocalizationTable.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\DistributedUIDGenerator.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\IKeyGenerator.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\LocalizationTable.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\MissingEntryAction.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\SequentialIDGenerator.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\SharedTableData.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\StringTable.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\StringTableEntry.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\TableEntry.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\TableEntryData.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\TableEntryReference.cs" />
+    <Compile Include="UnityEngine\Localization\Tables\TableReference.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{16A07BB0-D1E1-4F37-9D49-98834A8CE6A3}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>UiState</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.UIModule" />
+    <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Kefir.ColorTheme">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.ColorTheme.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Localization">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Localization.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="TweenAnimation">
+      <HintPath>E:\git\Rob\cod\Assemblies\TweenAnimation.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule" />
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\UiState\CanvasGroupStateInfo.cs" />
+    <Compile Include="Utils\UiState\EmptyStateElement.cs" />
+    <Compile Include="Utils\UiState\EnumInfoAttribute.cs" />
+    <Compile Include="Utils\UiState\EnumStateElement.cs" />
+    <Compile Include="Utils\UiState\GameObjectMultiple.cs" />
+    <Compile Include="Utils\UiState\LoadingStateElement.cs" />
+    <Compile Include="Utils\UiState\StateAnimation.cs" />
+    <Compile Include="Utils\UiState\StateAnimationInfo.cs" />
+    <Compile Include="Utils\UiState\StateAnimator.cs" />
+    <Compile Include="Utils\UiState\StateAnimatorInfo.cs" />
+    <Compile Include="Utils\UiState\StateBehaviour.cs" />
+    <Compile Include="Utils\UiState\StateBehaviourInfo.cs" />
+    <Compile Include="Utils\UiState\StateBehaviourInfoBase.cs" />
+    <Compile Include="Utils\UiState\StateButton.cs" />
+    <Compile Include="Utils\UiState\StateButtonInfo.cs" />
+    <Compile Include="Utils\UiState\StateCanvasGroup.cs" />
+    <Compile Include="Utils\UiState\StateCanvasGroupInfo.cs" />
+    <Compile Include="Utils\UiState\StateElement.cs" />
+    <Compile Include="Utils\UiState\StateElementBase.cs" />
+    <Compile Include="Utils\UiState\StateGameObject.cs" />
+    <Compile Include="Utils\UiState\StateGameObjectInfo.cs" />
+    <Compile Include="Utils\UiState\StateGameObjectMultiple.cs" />
+    <Compile Include="Utils\UiState\StateGameObjectMultipleInfo.cs" />
+    <Compile Include="Utils\UiState\StateGraphicColor.cs" />
+    <Compile Include="Utils\UiState\StateGraphicInfoBase.cs" />
+    <Compile Include="Utils\UiState\StateGraphicInfoColor.cs" />
+    <Compile Include="Utils\UiState\StateGridLayoutGroup.cs" />
+    <Compile Include="Utils\UiState\StateGridLayoutGroupInfo.cs" />
+    <Compile Include="Utils\UiState\StateGroup.cs" />
+    <Compile Include="Utils\UiState\StateImage.cs" />
+    <Compile Include="Utils\UiState\StateImageBase.cs" />
+    <Compile Include="Utils\UiState\StateImageInfo.cs" />
+    <Compile Include="Utils\UiState\StateImageInfoBase.cs" />
+    <Compile Include="Utils\UiState\StateImageSpriteInfo.cs" />
+    <Compile Include="Utils\UiState\StateIndex.cs" />
+    <Compile Include="Utils\UiState\StateIndexInfo.cs" />
+    <Compile Include="Utils\UiState\StateInfo.cs" />
+    <Compile Include="Utils\UiState\StateLayoutElement.cs" />
+    <Compile Include="Utils\UiState\StateLayoutElementInfo.cs" />
+    <Compile Include="Utils\UiState\StateLocalizeString.cs" />
+    <Compile Include="Utils\UiState\StateLocalizeStringInfo.cs" />
+    <Compile Include="Utils\UiState\StateName.cs" />
+    <Compile Include="Utils\UiState\StateNameInfo.cs" />
+    <Compile Include="Utils\UiState\StateRectTransform.cs" />
+    <Compile Include="Utils\UiState\StateRectTransformInfo.cs" />
+    <Compile Include="Utils\UiState\StateSharedMaterial.cs" />
+    <Compile Include="Utils\UiState\StateSharedMaterialInfo.cs" />
+    <Compile Include="Utils\UiState\StateSpriteImage.cs" />
+    <Compile Include="Utils\UiState\StateSpriteRenderer.cs" />
+    <Compile Include="Utils\UiState\StateSpriteRendererInfo.cs" />
+    <Compile Include="Utils\UiState\StateTextMeshPro.cs" />
+    <Compile Include="Utils\UiState\StateTextMeshProColor.cs" />
+    <Compile Include="Utils\UiState\StateTextMeshProColorInfo.cs" />
+    <Compile Include="Utils\UiState\StateTextMeshProInfo.cs" />
+    <Compile Include="Utils\UiState\StateTextMeshProStyleInfo.cs" />
+    <Compile Include="Utils\UiState\StateTextMeshStylePro.cs" />
+    <Compile Include="Utils\UiState\StateTransform.cs" />
+    <Compile Include="Utils\UiState\StateTransformInfo.cs" />
+    <Compile Include="Utils\UiState\StateTransformLocalScale.cs" />
+    <Compile Include="Utils\UiState\StateTransformLocalScaleInfo.cs" />
+    <Compile Include="Utils\UiState\StateTweenAnimation.cs" />
+    <Compile Include="Utils\UiState\StateTweenAnimationInfo.cs" />
+    <Compile Include="Utils\UiState\StateTypedImage.cs" />
+    <Compile Include="Utils\UiState\StateTypedImageInfo.cs" />
+    <Compile Include="Utils\UiState\UiExtension.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

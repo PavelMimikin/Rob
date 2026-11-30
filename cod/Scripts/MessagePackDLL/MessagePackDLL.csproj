@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{D0C6E56F-8A40-437C-9287-1268C17FFC5B}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>MessagePackDLL</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Runtime.Serialization.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\HashCode.cs" />
+    <Compile Include="System\Numerics\BitOperations.cs" />
+    <Compile Include="System\Reflection\MessagePackCustomAttributeExtensions.cs" />
+    <Compile Include="System\Reflection\ReflectionExtensions.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Array16Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Array32Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Bin16Bytes.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Bin16BytesSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Bin32Bytes.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Bin32BytesSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Bin8Bytes.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Bin8BytesSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Ext16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Ext16Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Ext32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Ext32Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Ext8.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Ext8DateTime.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Ext8Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\False.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixArrayHeader.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixByte.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixDouble.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt1.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt16Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt1Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt2.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt2Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt4.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt4DateTime.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt4Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt8.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt8DateTime.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixExt8Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixFloat.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixInt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixInt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixMapHeader.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixNegativeDouble.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixNegativeFloat.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixNegativeInt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixNegativeInt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixNegativeInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixSByte.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixString.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixStringSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixUInt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixUInt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\FixUInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Float32Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Float32Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Float64Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IArrayHeaderDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IBooleanDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IByteDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IBytesDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IBytesSegmentDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IDateTimeDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IDoubleDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IExtDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IExtHeaderDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IInt16Decoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IInt32Decoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IInt64Decoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IMapHeaderDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int16Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int16Int16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int16Int32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int16Int64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int16Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int32Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int32Int32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int32Int64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int32Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int64Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int64Int64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int64Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int8Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int8Int16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int8Int32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int8Int64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int8SByte.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Int8Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidArrayHeader.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidBoolean.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidByte.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidBytes.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidBytesSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidDateTime.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidDouble.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidExt.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidExtHeader.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidInt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidInt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidMapHeader.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidSByte.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidSingle.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidString.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidStringSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidUInt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidUInt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\InvalidUInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IReadNextDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ISByteDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ISingleDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IStringDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IStringSegmentDecoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IUInt16Decoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IUInt32Decoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\IUInt64Decoder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Map16Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Map32Header.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\NilBytes.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\NilBytesSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\NilString.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\NilStringSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext1.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext10.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext18.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext2.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext3.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext4.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext5.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext6.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNext9.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextArray.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextBin16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextBin32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextBin8.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextExt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextExt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextExt8.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextFixStr.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextMap.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextStr16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextStr32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\ReadNextStr8.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Str16String.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Str16StringSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Str32String.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Str32StringSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Str8String.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\Str8StringSegment.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\True.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt16Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt16Int16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt16Int32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt16Int64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt16Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt16UInt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt16UInt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt16UInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt32Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt32Int32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt32Int64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt32Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt32UInt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt32UInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt64Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt64Int64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt64Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt64UInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8Byte.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8Double.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8Int16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8Int32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8Int64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8Single.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8UInt16.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8UInt32.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Decoders\UInt8UInt64.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\ExtensionHeader.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\ExtensionResult.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Float32Bits.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Float64Bits.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\FormatterNotRegisteredException.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\FormatterResolverExtensions.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ArraySegmentFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\BitArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\BooleanArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\BooleanFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ByteArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ByteArraySegmentFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ByteFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\CharArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\CharFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\CollectionFormatterBase.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\CollectionHelpers.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\DateTimeArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\DateTimeFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\DateTimeOffsetFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\DecimalFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\DictionaryFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\DictionaryFormatterBase.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\DoubleArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\DoubleFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\EnumAsStringFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceByteBlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceInt16BlockArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceInt16BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceInt32BlockArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceInt32BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceInt64BlockArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceInt64BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceSByteBlockArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceSByteBlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceUInt16BlockArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceUInt16BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceUInt32BlockArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceUInt32BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceUInt64BlockArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ForceUInt64BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\FourDimentionalArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\GenericCollectionFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\GenericDictionaryFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\Grouping.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\GuidFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\HashSetFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\IgnoreFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\IMessagePackFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\Int16ArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\Int16Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\Int32ArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\Int32Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\Int64ArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\Int64Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\InterfaceCollectionFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\InterfaceDictionaryFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\InterfaceEnumerableFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\InterfaceGroupingFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\InterfaceListFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\InterfaceLookupFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\KeyValuePairFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\LinkedListFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ListFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\Lookup.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NativeDateTimeArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NativeDateTimeFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NilFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NonGenericDictionaryFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NonGenericInterfaceDictionaryFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NonGenericInterfaceListFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NonGenericListFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableBooleanFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableByteFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableCharFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableDateTimeFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableDoubleFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableForceByteBlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableForceInt16BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableForceInt32BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableForceInt64BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableForceSByteBlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableForceUInt16BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableForceUInt32BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableForceUInt64BlockFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableInt16Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableInt32Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableInt64Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableNilFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableSByteFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableSingleFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableStringArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableStringFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableUInt16Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableUInt32Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\NullableUInt64Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\OldSpecBinaryFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\OldSpecStringFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\PrimitiveObjectFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\QeueueFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ReadOnlyCollectionFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\SByteArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\SByteFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\SingleArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\SingleFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\SortedDictionaryFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\SortedListFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\StackFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\StaticNullableFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\StringBuilderFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\ThreeDimentionalArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\TimeSpanFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\TwoDimentionalArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\UInt16ArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\UInt16Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\UInt32ArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\UInt32Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\UInt64ArrayFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\UInt64Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\UriFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Formatters\VersionFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\IFormatterResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\IgnoreMemberAttribute.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\IMessagePackSerializationCallbackReceiver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\AnonymousDeserializeFunc.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\AnonymousSerializableFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\AnonymousSerializeFunc.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ArgumentField.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ArrayPool.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\AutomataDictionary.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\AutomataKeyGen.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\BufferPool.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\BuiltinResolverGetFormatterHelper.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ByteArrayComparer.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ByteArrayStringHashTable.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ContractlessStandardResolverAllowPrivateCore.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ContractlessStandardResolverCore.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\DateTimeConstants.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\DynamicAssembly.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\DynamicGenericResolverGetFormatterHelper.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\DynamicObjectTypeBuilder.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ExpressionUtility.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\GuidBits.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ILGeneratorExtensions.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\InternalMemoryPool.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\LZ4MemoryPool.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\MessagePackDynamicObjectResolverException.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\MessagePackDynamicUnionResolverException.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\NativeDateTimeResolverGetFormatterHelper.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ObjectSerializationInfo.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\OldSpecResolverGetFormatterHelper.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ReflectionExtensions.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\RuntimeTypeHandleEqualityComparer.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\StandardResolverAllowPrivateCore.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\StandardResolverCore.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\StandardResolverHelper.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Internal\ThreadsafeTypeKeyHashTable.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\KeyAttribute.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\LZ4MessagePackSerializer.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\LZ4\LZ4Codec.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\MessagePackBinary.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\MessagePackCode.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\MessagePackFormatterAttribute.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\MessagePackObjectAttribute.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\MessagePackRange.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\MessagePackSecurity.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\MessagePackSerializer.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\MessagePackType.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Nil.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\ReservedMessagePackExtensionTypeCode.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\AttributeFormatterResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\BuiltinResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\CompositeResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\ContractlessStandardResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\ContractlessStandardResolverAllowPrivate.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\DynamicContractlessObjectResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\DynamicContractlessObjectResolverAllowPrivate.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\DynamicEnumAsStringResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\DynamicEnumResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\DynamicGenericResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\DynamicObjectResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\DynamicObjectResolverAllowPrivate.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\DynamicUnionResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\NativeDateTimeResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\OldSpecResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\PrimitiveObjectResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\StandardResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Resolvers\StandardResolverAllowPrivate.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\SerializationConstructorAttribute.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\StringEncoding.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\TinyJsonException.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\TinyJsonReader.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\TinyJsonToken.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\UnionAttribute.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\AnimationCurveFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\BoundsFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\Color32Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\ColorFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\GradientAlphaKeyFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\GradientColorKeyFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\GradientFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\GradientModeFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\KeyframeFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\LayerMaskFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\Matrix4x4Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\QuaternionFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\RectFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\RectOffsetFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\UnityResolver.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\UnityResolveryResolverGetFormatterHelper.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\Vector2Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\Vector3Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\Vector4Formatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\Unity\WrapModeFormatter.cs" />
+    <Compile Include="Tripolygon\UModelerX\Runtime\MessagePack\ValueType.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

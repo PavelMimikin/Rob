@@ -1,0 +1,19 @@
+using System.Runtime.CompilerServices;
+
+namespace Epic.OnlineServices.RTC
+{
+	public struct Option
+	{
+		public Utf8String Key
+		{
+			[IsReadOnly]
+			get;
+			set; }
+
+		public Utf8String Value
+		{
+			[IsReadOnly]
+			get;
+			set; }
+	}
+}

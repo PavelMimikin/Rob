@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{908805FC-280F-4B3B-B8AC-048B3C407BB7}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>Realm</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Content">
+      <HintPath>E:\git\Rob\cod\Assemblies\Content.dll</HintPath>
+    </Reference>
+    <Reference Include="Global">
+      <HintPath>E:\git\Rob\cod\Assemblies\Global.dll</HintPath>
+    </Reference>
+    <Reference Include="Inputs">
+      <HintPath>E:\git\Rob\cod\Assemblies\Inputs.dll</HintPath>
+    </Reference>
+    <Reference Include="Network">
+      <HintPath>E:\git\Rob\cod\Assemblies\Network.dll</HintPath>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UiState">
+      <HintPath>E:\git\Rob\cod\Assemblies\UiState.dll</HintPath>
+    </Reference>
+    <Reference Include="Models">
+      <HintPath>E:\git\Rob\cod\Assemblies\Models.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Localization">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Localization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="TweenAnimation">
+      <HintPath>E:\git\Rob\cod\Assemblies\TweenAnimation.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Replication">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Replication.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule" />
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Value">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Value.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.API.WwiseTypes">
+      <HintPath>E:\git\Rob\cod\Assemblies\AK.Wwise.Unity.API.WwiseTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.ColorTheme">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.ColorTheme.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Tools.InspectorAttributes">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Tools.InspectorAttributes.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Game\Global\RealmScreenFactory.cs" />
+    <Compile Include="Game\MainMenu\KeyboardMouseRealmScreenContent.cs" />
+    <Compile Include="Game\MainMenu\TouchRealmScreenContent.cs" />
+    <Compile Include="Game\Realm\BuySettlement\BuySettlementDialogModel.cs" />
+    <Compile Include="Game\Realm\BuySettlement\BuySettlementDialogUpdater.cs" />
+    <Compile Include="Game\Realm\BuySettlement\BuySettlementInfoUpdater.cs" />
+    <Compile Include="Game\Realm\BuySettlement\BuySettlementInputHandler.cs" />
+    <Compile Include="Game\Realm\BuySettlement\BuySettlementModelUpdater.cs" />
+    <Compile Include="Game\Realm\BuySettlement\BuySettlementView.cs" />
+    <Compile Include="Game\Realm\BuySettlement\SettlementNameViewDescription.cs" />
+    <Compile Include="Game\Realm\ConfiscationPopupInfoUpdater.cs" />
+    <Compile Include="Game\Realm\ConfiscationPopupInputHandler.cs" />
+    <Compile Include="Game\Realm\ConfiscationPopupModel.cs" />
+    <Compile Include="Game\Realm\ConfiscationPopupTriggerUpdater.cs" />
+    <Compile Include="Game\Realm\ConfiscationPopupUpdater.cs" />
+    <Compile Include="Game\Realm\ConfiscationPopupView.cs" />
+    <Compile Include="Game\Realm\ConquestSector\Model\ConquestSectorDialogModel.cs" />
+    <Compile Include="Game\Realm\ConquestSector\Updater\ClanProtectorViewUpdater.cs" />
+    <Compile Include="Game\Realm\ConquestSector\Updater\ConquestSectorDialogInputHandler.cs" />
+    <Compile Include="Game\Realm\ConquestSector\Updater\ConquestSectorDialogModelUpdater.cs" />
+    <Compile Include="Game\Realm\ConquestSector\Updater\ConquestSectorDialogUpdater.cs" />
+    <Compile Include="Game\Realm\ConquestSector\Updater\ConquestSectorDialogViewUpdater.cs" />
+    <Compile Include="Game\Realm\ConquestSector\View\ConquestSectorBetsPhaseState.cs" />
+    <Compile Include="Game\Realm\ConquestSector\View\ConquestSectorConditionState.cs" />
+    <Compile Include="Game\Realm\ConquestSector\View\ConquestSectorDialogView.cs" />
+    <Compile Include="Game\Realm\Detail\RealmDetailModel.cs" />
+    <Compile Include="Game\Realm\Detail\RealmDetailModelUpdater.cs" />
+    <Compile Include="Game\Realm\Inputs\RealmOpenInputDialogUpdater.cs" />
+    <Compile Include="Game\Realm\Inputs\RealmTriggerredSelectionProcessUpdater.cs" />
+    <Compile Include="Game\Realm\Inputs\RealmUIViewInputLocationsUpdater.cs" />
+    <Compile Include="Game\Realm\KeyboardConfiscationPopupView.cs" />
+    <Compile Include="Game\Realm\KeyboardRealmInputHandler.cs" />
+    <Compile Include="Game\Realm\Locations\RealmLocationsUpdater.cs" />
+    <Compile Include="Game\Realm\Locations\RealmLocationUpdater.cs" />
+    <Compile Include="Game\Realm\Mail\RealmMailClaimAttachmentsStrategy.cs" />
+    <Compile Include="Game\Realm\MainMenu\RealmResidenceUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Camera\KeyboardMapCameraModelZoomUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapCameraLastScreenPositionModel.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapCameraModel.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapCameraModelDragUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapCameraSettingsViewDescription.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapCameraUtils.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapCameraView.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapCameraViewUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapSceneHoverInputUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapScenePositionUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Camera\MapSceneSelectionInputUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Camera\TouchMapCameraModelZoomUpdater.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmAdditionalMarkersUpdater.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmAdditionalMarkersView.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmHomeMarkersUpdater.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmHomeMarkerView.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmLocationMarkersUpdater.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmLocationMarkerView.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmMapMarker.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmMapMarkersModel.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmMarkerAttentionView.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmMarkerSelectionView.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmMarkersPositionUpdater.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmMarkerView.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmMemberMarkerView.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmSectorMarkersUpdater.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmSectorMarkerUpdater.cs" />
+    <Compile Include="Game\Realm\Map\HomeMarker\RealmSectorMarkerView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\CloseMovableInfoPanelDialogInputUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\ConquestSectorClickInputUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelDialogInputHandler.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelDialogPointerUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelDialogPoliceUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelDialogPositionUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelDialogPrisonUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelDialogSelectionsUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelDialogUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelEnableUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelLocationEnterUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelLocationViewUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelPartyBonusUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\InfoPanelTwoButtonsEnterUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\LocationCity.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\LocationTier.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Model\InfoPanelDialogModel.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Module\InfoPanelSettlementNameReportUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Module\InfoPanelTitleUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoDescriptionView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoModuleView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoPanelDialogView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoPanelIntentionUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoPartyBonusView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoPopulationView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoSettlementOwnerView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoTitleView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmInfoTwoButtonsEnterView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\RealmSelectionSoundUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Updater\Module\InfoPanelBuildingBonusUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Updater\Module\InfoPanelDefenderViewUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Updater\Module\InfoPanelDescriptionUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Updater\Module\InfoPanelLocationStateUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Updater\Module\InfoPanelPopulationUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\Updater\Module\InfoPanelSettlementOwnerUpdater.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\View\Module\RealmInfoBonusView.cs" />
+    <Compile Include="Game\Realm\Map\InfoPanel\View\Module\RealmInfoProtectView.cs" />
+    <Compile Include="Game\Realm\Map\KeyboardRealmUiView.cs" />
+    <Compile Include="Game\Realm\Map\Ownership\RealmMapOwnershipChangesModel.cs" />
+    <Compile Include="Game\Realm\Map\Ownership\RealmMapOwnershipModelUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Ownership\RealmMapOwnershipNotificationsUpdater.cs" />
+    <Compile Include="Game\Realm\Map\RealmHasHomeStateUpdater.cs" />
+    <Compile Include="Game\Realm\Map\RealmLocationPointerUpdater.cs" />
+    <Compile Include="Game\Realm\Map\RealmSectorNameUiView.cs" />
+    <Compile Include="Game\Realm\Map\RealmSectorNameUiViewUpdater.cs" />
+    <Compile Include="Game\Realm\Map\RealmStreamerModeMapResetUpdater.cs" />
+    <Compile Include="Game\Realm\Map\RealmUiView.cs" />
+    <Compile Include="Game\Realm\Map\Selection\RealmSelection.cs" />
+    <Compile Include="Game\Realm\Map\ServerName\RealmInfoView.cs" />
+    <Compile Include="Game\Realm\Map\ServerName\RealmInfoViewUpdater.cs" />
+    <Compile Include="Game\Realm\Map\TouchRealmUiView.cs" />
+    <Compile Include="Game\Realm\Map\Zoom\RealmDetailCanvasUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Zoom\RealmZoomSliderHandleUpdater.cs" />
+    <Compile Include="Game\Realm\Map\Zoom\RealmZoomView.cs" />
+    <Compile Include="Game\Realm\Map\Zoom\ZoomViewInputUpdater.cs" />
+    <Compile Include="Game\Realm\Money\RealmCryptoViewUpdater.cs" />
+    <Compile Include="Game\Realm\Money\RealmMoneyViewUpdater.cs" />
+    <Compile Include="Game\Realm\Notifications\Views\NewSettlementsUnlockedNotificationView.cs" />
+    <Compile Include="Game\Realm\Notifications\Views\RealmSectorConquestNotificationView.cs" />
+    <Compile Include="Game\Realm\Party\RealmPartyPanelUpdater.cs" />
+    <Compile Include="Game\Realm\Party\RealmPartyUpdater.cs" />
+    <Compile Include="Game\Realm\PopupDialogNotification\RealmNotificationsUpdater.cs" />
+    <Compile Include="Game\Realm\RealmChatRestrictionUpdater.cs" />
+    <Compile Include="Game\Realm\RealmLoadingModelUpdater.cs" />
+    <Compile Include="Game\Realm\RealmLocalizationKeys.cs" />
+    <Compile Include="Game\Realm\RealmModel.cs" />
+    <Compile Include="Game\Realm\RealmNotificationViewUpdater.cs" />
+    <Compile Include="Game\Realm\RealmScreenContent.cs" />
+    <Compile Include="Game\Realm\RealmScreenUpdater.cs" />
+    <Compile Include="Game\Realm\RealmScreenView.cs" />
+    <Compile Include="Game\Realm\RealmSuicideTimerModelUpdater.cs" />
+    <Compile Include="Game\Realm\RealmViewEnableUpdater.cs" />
+    <Compile Include="Game\Realm\Reputation\RealmReputationDialogUpdater.cs" />
+    <Compile Include="Game\Realm\ScreenContent\InputDeviceRealmScreenContent.cs" />
+    <Compile Include="Game\Realm\Sectors\HexSides.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmAdditionalSelection.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmAdditionalSelectionUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmBuildingCell.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmBuildingCellsUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmBuildingsSizeByZoomUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmBurnCellsView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmBurningCellsUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmBurningCellsViewUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmCell.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmCellsView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmCellView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmCellViewModel.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmDottedLineView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmDottedLineViewUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmGridView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmGridViewDescription.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmGridViewDescriptions.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmLocationView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmMapCanvas.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmNearestCameraSectorModelUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmPopulationDetailAnimationUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmPopulationView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSector.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSectorCenterUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSectorCenterView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSectorRoadView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSectorRoadViewUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSectorSettlementCellsUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSectorSettlementsUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSectorsUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSectorUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSelectionCellUpdater.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmSelectionCellView.cs" />
+    <Compile Include="Game\Realm\Sectors\RealmWorldCell.cs" />
+    <Compile Include="Game\Realm\SettlementBuilding\RealmBuildingsMarkerView.cs" />
+    <Compile Include="Game\Realm\SkinCenter\RealmSkinCenterDialogUpdater.cs" />
+    <Compile Include="Game\Realm\StreamerMode\RealmStreamerModeRules.cs" />
+    <Compile Include="Game\Realm\StreamerMode\StreamerModeRealmUpdater.cs" />
+    <Compile Include="Game\Realm\TimeState.cs" />
+    <Compile Include="Game\Realm\TopRealmUiView.cs" />
+    <Compile Include="Game\Realm\TouchRealmInputHandler.cs" />
+    <Compile Include="Game\Realm\Tutorial\RealmTutorialUpdater.cs" />
+    <Compile Include="Game\Realm\Tutorial\RealmTutorialViewUpdater.cs" />
+    <Compile Include="Game\Realm\UI\RealmHudActiveView.cs" />
+    <Compile Include="Game\Realm\UI\RealmHudActiveViewUpdater.cs" />
+    <Compile Include="Game\Realm\UI\TopRealmHudActiveView.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="Utils\ColliderDesigner\Scripts\Realm\SectorUtils.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

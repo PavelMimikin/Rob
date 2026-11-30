@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{151E5403-105E-48F3-93CB-EBFD60940E82}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <LangVersion>4</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>MainMenu</AssemblyName>
+    <TargetFrameworkIdentifier>.NETFramework</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Global">
+      <HintPath>E:\git\Rob\cod\Assemblies\Global.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Content">
+      <HintPath>E:\git\Rob\cod\Assemblies\Content.dll</HintPath>
+    </Reference>
+    <Reference Include="Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Inputs">
+      <HintPath>E:\git\Rob\cod\Assemblies\Inputs.dll</HintPath>
+    </Reference>
+    <Reference Include="Network">
+      <HintPath>E:\git\Rob\cod\Assemblies\Network.dll</HintPath>
+    </Reference>
+    <Reference Include="UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\git\Rob\cod\Assemblies\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Models">
+      <HintPath>E:\git\Rob\cod\Assemblies\Models.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Async">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Async.dll</HintPath>
+    </Reference>
+    <Reference Include="UiState">
+      <HintPath>E:\git\Rob\cod\Assemblies\UiState.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="Kefir.Framework.Http">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Framework.Core">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.API.WwiseTypes">
+      <HintPath>E:\git\Rob\cod\Assemblies\AK.Wwise.Unity.API.WwiseTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Localization">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Localization.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <HintPath>E:\git\Rob\cod\Assemblies\Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.dll</HintPath>
+    </Reference>
+    <Reference Include="Kefir.Tools.InspectorAttributes">
+      <HintPath>E:\git\Rob\cod\Assemblies\Kefir.Tools.InspectorAttributes.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Game\MainMenu\BattlePass\MainMenuBattlePassWidgetView.cs" />
+    <Compile Include="Game\MainMenu\BattlePass\MainMenuBattlePassWidgetViewUpdater.cs" />
+    <Compile Include="Game\MainMenu\CharacterVisibleUpdater.cs" />
+    <Compile Include="Game\MainMenu\EditNickname\EditNicknameUpdater.cs" />
+    <Compile Include="Game\MainMenu\EditNickname\EditNicknameView.cs" />
+    <Compile Include="Game\MainMenu\EditNickname\PlayerInfoModel.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdateAnnouncement.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdatesDialogInputHandler.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdatesDialogModel.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdatesDialogUpdater.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdatesDialogView.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdatesPanelView.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdatesScrollButtonsUpdater.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdatesScrollInputUpdater.cs" />
+    <Compile Include="Game\MainMenu\FutureUpdates\FutureUpdatesViewDescription.cs" />
+    <Compile Include="Game\MainMenu\HideMainMenuDialogUpdater.cs" />
+    <Compile Include="Game\MainMenu\InputDeviceMainMenuScreenContent.cs" />
+    <Compile Include="Game\MainMenu\KeyboardMouseMainMenuScreenContent.cs" />
+    <Compile Include="Game\MainMenu\MainMenuCleanMoneyViewUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuCryptoMoneyViewUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuCustomizationUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuDialogInputUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuDialogModel.cs" />
+    <Compile Include="Game\MainMenu\MainMenuDialogUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuDialogView.cs" />
+    <Compile Include="Game\MainMenu\MainMenuGlobalModel.cs" />
+    <Compile Include="Game\MainMenu\MainMenuInputActionUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuLoadingModelUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuLocalization.cs" />
+    <Compile Include="Game\MainMenu\MainMenuModalDialogFactory.cs" />
+    <Compile Include="Game\MainMenu\MainMenuModel.cs" />
+    <Compile Include="Game\MainMenu\MainMenuSceneView.cs" />
+    <Compile Include="Game\MainMenu\MainMenuScreenContent.cs" />
+    <Compile Include="Game\MainMenu\MainMenuScreenFactory.cs" />
+    <Compile Include="Game\MainMenu\MainMenuScreenUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuSelectedGenderViewUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuSoundStatesUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuTutorialUpdater.cs" />
+    <Compile Include="Game\MainMenu\MainMenuViewEnableUpdater.cs" />
+    <Compile Include="Game\MainMenu\MoneyPanelMoveToLeftDueToCloseButtonUpdater.cs" />
+    <Compile Include="Game\MainMenu\RealmLifetimeFootnoteUpdater.cs" />
+    <Compile Include="Game\MainMenu\RegionsPingUpdater.cs" />
+    <Compile Include="Game\MainMenu\Reputation\MainMenuReputationDialogUpdater.cs" />
+    <Compile Include="Game\MainMenu\ShopPacks\MainMenuShopPackCarouselItem.cs" />
+    <Compile Include="Game\MainMenu\ShopPacks\MainMenuShopPacksWidgetModelUpdater.cs" />
+    <Compile Include="Game\MainMenu\ShopPacks\MainMenuShopPacksWidgetView.cs" />
+    <Compile Include="Game\MainMenu\ShopPacks\MainMenuShopPacksWidgetViewUpdater.cs" />
+    <Compile Include="Game\MainMenu\SkinCenter\KeyboardMainMenuSkinCenterDialogInputHandler.cs" />
+    <Compile Include="Game\MainMenu\SkinCenter\MainMenuSkinCenterDialogUpdater.cs" />
+    <Compile Include="Game\MainMenu\SkinCenter\TouchMainMenuSkinCenterDialogInputHandler.cs" />
+    <Compile Include="Game\MainMenu\TouchMainMenuScreenContent.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

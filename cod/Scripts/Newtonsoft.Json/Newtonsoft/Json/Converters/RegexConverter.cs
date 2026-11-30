@@ -1,0 +1,59 @@
+using System;
+using System.Runtime.CompilerServices;
+using System.Text.RegularExpressions;
+using Newtonsoft.Json.Bson;
+
+namespace Newtonsoft.Json.Converters
+{
+	[NullableContext(1)]
+	[Nullable(0)]
+	public class RegexConverter : JsonConverter
+	{
+		private const string PatternName = "Pattern";
+
+		private const string OptionsName = "Options";
+
+		public override void WriteJson(JsonWriter writer, [Nullable(2)] object value, JsonSerializer serializer)
+		{
+		}
+
+		private bool HasFlag(RegexOptions options, RegexOptions flag)
+		{
+			return false;
+		}
+
+		private void WriteBson(BsonWriter writer, Regex regex)
+		{
+		}
+
+		private void WriteJson(JsonWriter writer, Regex regex, JsonSerializer serializer)
+		{
+		}
+
+		public override object ReadJson(JsonReader reader, Type objectType, [Nullable(2)] object existingValue, JsonSerializer serializer)
+		{
+			return null;
+		}
+
+		private object ReadRegexString(JsonReader reader)
+		{
+			return null;
+		}
+
+		private Regex ReadRegexObject(JsonReader reader, JsonSerializer serializer)
+		{
+			return null;
+		}
+
+		public override bool CanConvert(Type objectType)
+		{
+			return false;
+		}
+
+		[MethodImpl(MethodImplOptions.NoInlining)]
+		private bool IsRegex(Type objectType)
+		{
+			return false;
+		}
+	}
+}

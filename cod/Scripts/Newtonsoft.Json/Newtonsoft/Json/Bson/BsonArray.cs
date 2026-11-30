@@ -1,0 +1,32 @@
+using System.Collections;
+using System.Collections.Generic;
+
+namespace Newtonsoft.Json.Bson
+{
+	internal class BsonArray : BsonToken, IEnumerable<BsonToken>, IEnumerable
+	{
+		private readonly List<BsonToken> _children;
+
+		public override BsonType Type
+		{
+			get
+			{
+				return (BsonType)0;
+			}
+		}
+
+		public void Add(BsonToken token)
+		{
+		}
+
+		public IEnumerator<BsonToken> GetEnumerator()
+		{
+			return null;
+		}
+
+		IEnumerator IEnumerable.GetEnumerator()
+		{
+			return null;
+		}
+	}
+}

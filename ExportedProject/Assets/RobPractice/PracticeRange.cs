@@ -148,8 +148,11 @@ namespace Rob.Practice
             Vector3 viewport = Inspecting ? new Vector3(0.5f, 0.50f, depth) : new Vector3(0.77f, 0.16f, depth);
             weaponMount.position = view.ViewportToWorldPoint(viewport);
             weaponMount.localRotation = Inspecting ? Quaternion.Euler(-8f, yaw, 0f) : Quaternion.Euler(-6f, -27f, -5f);
-            float size = Inspecting ? 0.77f : 0.39f;
-            weaponMount.localScale = Vector3.one * (size * Mathf.Min(width, height * 1.55f));
+            float fill = Inspecting ? 0.77f : 0.39f;
+            float desiredSize = fill * Mathf.Min(width, height * 1.55f);
+            // Leave room for the tip when a long model rotates toward the camera.
+            float maxSize = (depth - 2f * view.nearClipPlane) / model.Radius;
+            weaponMount.localScale = Vector3.one * Mathf.Min(desiredSize, maxSize);
         }
 
         void Shoot(Vector2 pixel)

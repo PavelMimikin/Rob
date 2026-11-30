@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7329c8a1fed513aaf4cd6a16eb69bda, type: 3}
+  m_Name: JP7
+  m_EditorClassIdentifier:
+  parts:
+  - mesh: {fileID: 4300000, guid: f63548c917f43bc4f9788fba2164c02b, type: 2}
+    position: {x: 0, y: -0.0718, z: -0.009}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: 410f87668171d7c40bc78cac8755218c, type: 2}
+    position: {x: 0, y: -0.0718, z: -0.009}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: 6842a5be389736f4cb8bef67fbc8b615, type: 2}
+    position: {x: 0, y: -0.0718, z: -0.009}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: f1fe876604e204e44af559c57ea6a642, type: 2}
+    position: {x: 0, y: -0.0718, z: -0.009}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: b40b5557bd042674792b01befbd43c90, type: 2}
+    position: {x: 0, y: -0.0718, z: -0.009}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: eb002bf91bbd1e249bc12b0122d13a44, type: 2}
+    position: {x: 0, y: -0.0718, z: -0.009}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  paints:
+  - label: "01"
+    texture: {fileID: 2800000, guid: c2bcd3b4e7b202949bb677c318e5bda0, type: 3}
+  - label: "02"
+    texture: {fileID: 2800000, guid: 30d73661417995242bd6dc22e851b039, type: 3}
+  - label: "03"
+    texture: {fileID: 2800000, guid: 168b552bed681d64caa1ee0837be2c0c, type: 3}
+  - label: "04"
+    texture: {fileID: 2800000, guid: d7fffd6d70b5b0e4f9aec70e443336d5, type: 3}
+  - label: "05"
+    texture: {fileID: 2800000, guid: ce479778dd1000a4fa0896d45e15cf03, type: 3}
+  - label: "06"
+    texture: {fileID: 2800000, guid: 0a46452e2b67a314fb1bb925dab2eafd, type: 3}

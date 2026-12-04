@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7329c8a1fed513aaf4cd6a16eb69bda, type: 3}
+  m_Name: DP9
+  m_EditorClassIdentifier:
+  parts:
+  - mesh: {fileID: 4300000, guid: 4c4abdc215b253246907254a72fa849e, type: 2}
+    position: {x: 0, y: -0.08, z: -0.055}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: ffa2319c9e835eb4ba06cf349e7ffe1a, type: 2}
+    position: {x: 0, y: -0.08, z: -0.055}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: cdbd4aa0c1820db40b28ea193df90b13, type: 2}
+    position: {x: 0, y: -0.08, z: -0.055}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: cb88c9d1900d66043b21dd42903e628f, type: 2}
+    position: {x: 0, y: -0.08, z: -0.055}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  - mesh: {fileID: 4300000, guid: 328b8c23501f1c0408968604b11ff261, type: 2}
+    position: {x: 0, y: -0.08, z: -0.055}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    fixedTexture: {fileID: 0}
+  paints:
+  - label: "01"
+    texture: {fileID: 2800000, guid: 4d46cfcf79a750340bc73de67300fbaa, type: 3}
+  - label: "03"
+    texture: {fileID: 2800000, guid: bca51cd67b7d1074281cf64a0af90eb3, type: 3}
+  - label: "06"
+    texture: {fileID: 2800000, guid: c6f205ca4e3007042b7908627262580e, type: 3}
+  - label: "07"
+    texture: {fileID: 2800000, guid: 161bba357da497045939e1b65740a130, type: 3}
+  - label: "08"
+    texture: {fileID: 2800000, guid: 8c1f92d925ea38d408e07fc41f6e2950, type: 3}
+  - label: "09"
+    texture: {fileID: 2800000, guid: 0d180d778be9eda4ead213a91ab38eab, type: 3}
+  - label: "11"
+    texture: {fileID: 2800000, guid: fab3311be7881f84bb40641c81202a9a, type: 3}
